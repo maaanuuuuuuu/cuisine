@@ -20,7 +20,7 @@ nutrition:
   protein_g: 91
   carbs_g: 379
   fat_g: 128
-used_in_weeks: ["2026-W47"]
+used_in_weeks: []
 status: active
 ---
 
@@ -68,8 +68,10 @@ Les tortillas apportent l'énergie du repas, tandis que les **260 g de houmous**
 
 ## Utilisation
 
-- Prévu pour le déjeuner du **samedi 21 novembre 2026**, semaine **2026-W47**.
-- [[../weeks/2026-W47|2026-W47]]
+
+
+
+Recette retirée du planning 2026-W47 lors de sa révision du 16 novembre 2026.
 
 ## Notes Codex
 

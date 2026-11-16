@@ -7,52 +7,40 @@
       "name": "Fruits et légumes",
       "items": [
         {
+          "name": "Sauge fraîche",
+          "quantity": "4 g"
+        },
+        {
           "name": "Brocoli",
-          "quantity": "1 kg"
+          "quantity": "1050 g"
         },
         {
           "name": "Carottes",
-          "quantity": "1,6 kg"
-        },
-        {
-          "name": "Céleri-rave",
-          "quantity": "600 g"
+          "quantity": "1250 g"
         },
         {
           "name": "Champignons de Paris",
-          "quantity": "1,25 kg"
+          "quantity": "350 g"
         },
         {
-          "name": "Épinards frais",
-          "quantity": "300 g"
-        },
-        {
-          "name": "Panais",
-          "quantity": "500 g"
+          "name": "Chou blanc",
+          "quantity": "400 g"
         },
         {
           "name": "Poireaux",
-          "quantity": "1,2 kg"
+          "quantity": "950 g"
         },
         {
-          "name": "Pommes de terre à chair ferme",
-          "quantity": "1 kg"
+          "name": "Potimarron",
+          "quantity": "1600 g (Chair préparée : prévoir la marge des graines et parures)"
         },
         {
-          "name": "Betteraves cuites",
-          "quantity": "300 g"
-        },
-        {
-          "name": "Pommes croquantes",
-          "quantity": "300 g"
-        },
-        {
-          "name": "Poires mûres mais fermes",
-          "quantity": "300 g"
+          "name": "Pommes de terre",
+          "quantity": "700 g"
         },
         {
           "name": "Citron",
-          "quantity": "1"
+          "quantity": "2 pièces"
         }
       ]
     },
@@ -60,20 +48,8 @@
       "name": "Boulangerie",
       "items": [
         {
-          "name": "Pain complet",
-          "quantity": "320 g"
-        },
-        {
           "name": "Pain de campagne",
-          "quantity": "280 g (environ 8 tranches)"
-        },
-        {
-          "name": "Pains plats nature",
-          "quantity": "4 grands (400 g)"
-        },
-        {
-          "name": "Tortillas de blé nature",
-          "quantity": "16 (environ 880 g)"
+          "quantity": "250 g"
         }
       ]
     },
@@ -81,76 +57,57 @@
       "name": "Épicerie salée",
       "items": [
         {
-          "name": "Coquillettes semi-complètes",
-          "quantity": "360 g"
-        },
-        {
-          "name": "Gnocchis frais",
-          "quantity": "800 g"
-        },
-        {
-          "name": "Quinoa sec",
-          "quantity": "250 g"
-        },
-        {
-          "name": "Sarrasin décortiqué",
-          "quantity": "320 g"
-        },
-        {
-          "name": "Haricots blancs cuits",
-          "quantity": "800 g"
-        },
-        {
-          "name": "Haricots rouges en conserve",
-          "quantity": "480 g égouttés"
-        },
-        {
-          "name": "Lentilles corail sèches",
-          "quantity": "180 g"
-        },
-        {
-          "name": "Maïs doux en conserve",
-          "quantity": "200 g égoutté"
-        },
-        {
-          "name": "Pois cassés secs",
+          "name": "Feuilles de lasagnes sans précuisson",
           "quantity": "200 g"
         },
         {
-          "name": "Bouillon de légumes doux",
-          "quantity": "2,3 l"
+          "name": "Nouilles de blé",
+          "quantity": "300 g"
         },
         {
-          "name": "Houmous doux sans ail cru",
-          "quantity": "260 g"
+          "name": "Riz",
+          "quantity": "250 g"
         },
         {
-          "name": "Pesto doux sans ail cru",
-          "quantity": "90 g"
+          "name": "Maïs en conserve",
+          "quantity": "150 g (Poids égoutté)"
         },
         {
-          "name": "Concentré de tomate",
-          "quantity": "40 g"
+          "name": "Passata nature",
+          "quantity": "1650 g"
         },
         {
-          "name": "Fécule de maïs",
-          "quantity": "20 g"
+          "name": "Tomates concassées",
+          "quantity": "600 g"
         },
         {
-          "name": "Moutarde douce",
-          "quantity": "40 g"
-        },
-        {
-          "name": "Vinaigre de cidre",
-          "quantity": "20 ml"
-        },
-        {
-          "name": "Noix",
-          "quantity": "50 g"
+          "name": "Haricots rouges cuits",
+          "quantity": "500 g (Poids égoutté)"
         },
         {
           "name": "Huile d'olive",
-          "quantity": "environ 165 ml"
+          "quantity": "130 ml"
+        },
+        {
+          "name": "Sauce soja réduite en sel",
+          "quantity": "30 ml"
+        },
+        {
+          "name": "Cerneaux de noix",
+          "quantity": "40 g"
+        },
+        {
+          "name": "Châtaignes cuites",
+          "quantity": "250 g"
+        }
+      ]
+    },
+    {
+      "name": "Surgelé",
+      "items": [
+        {
+          "name": "Épinards hachés surgelés",
+          "quantity": "600 g"
         }
       ]
     },
@@ -158,48 +115,60 @@
       "name": "Frais",
       "items": [
         {
-          "name": "Œufs moyens",
-          "quantity": "8"
+          "name": "Œufs",
+          "quantity": "6 pièces"
+        },
+        {
+          "name": "Beurre",
+          "quantity": "30 g"
+        },
+        {
+          "name": "Crème fraîche",
+          "quantity": "350 g"
         },
         {
           "name": "Lait demi-écrémé",
-          "quantity": "600 ml"
+          "quantity": "200 ml"
         },
         {
-          "name": "Crème légère",
-          "quantity": "1,1 l"
+          "name": "Yaourt nature",
+          "quantity": "200 g"
         },
         {
-          "name": "Yaourt grec nature",
-          "quantity": "220 g"
+          "name": "Bûche de chèvre",
+          "quantity": "330 g"
         },
         {
-          "name": "Beurre doux",
-          "quantity": "10 g"
-        },
-        {
-          "name": "Cheddar doux râpé",
-          "quantity": "360 g"
-        },
-        {
-          "name": "Chèvre frais",
-          "quantity": "180 g"
-        },
-        {
-          "name": "Comté doux râpé",
-          "quantity": "320 g"
-        },
-        {
-          "name": "Feta douce",
-          "quantity": "380 g"
+          "name": "Comté",
+          "quantity": "260 g"
         },
         {
           "name": "Mozzarella",
-          "quantity": "950 g"
+          "quantity": "700 g"
         },
         {
-          "name": "Parmesan doux râpé",
-          "quantity": "60 g"
+          "name": "Ricotta",
+          "quantity": "250 g"
+        },
+        {
+          "name": "Gnocchis frais à poêler",
+          "quantity": "700 g"
+        },
+        {
+          "name": "Pâte brisée",
+          "quantity": "230 g"
+        },
+        {
+          "name": "Pâte à pizza",
+          "quantity": "1000 g"
+        },
+        {
+          "name": "Quenelles nature végétariennes",
+          "quantity": "600 g"
+        },
+        {
+          "name": "Tofu ferme nature",
+          "quantity": "400 g"
         }
       ]
     },
@@ -207,28 +176,32 @@
       "name": "Basiques et épices",
       "items": [
         {
-          "name": "Sel fin",
-          "quantity": ""
+          "name": "Sel",
+          "quantity": "12 g"
         },
         {
-          "name": "Poivre doux",
-          "quantity": ""
+          "name": "Cumin moulu",
+          "quantity": "4 g"
         },
         {
           "name": "Muscade moulue",
-          "quantity": ""
+          "quantity": "1 g"
+        },
+        {
+          "name": "Origan séché",
+          "quantity": "2 g"
+        },
+        {
+          "name": "Paprika fumé doux",
+          "quantity": "2 g"
         },
         {
           "name": "Thym séché",
-          "quantity": ""
+          "quantity": "1 g"
         },
         {
-          "name": "Paprika doux",
-          "quantity": ""
-        },
-        {
-          "name": "Cumin doux",
-          "quantity": ""
+          "name": "Farine de blé",
+          "quantity": "50 g"
         }
       ]
     }

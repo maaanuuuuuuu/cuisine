@@ -20,7 +20,7 @@ nutrition:
   protein_g: 120
   carbs_g: 416
   fat_g: 105
-used_in_weeks: ["2026-W47"]
+used_in_weeks: []
 status: active
 ---
 
@@ -66,5 +66,7 @@ Les pommes de terre apportent une base rassasiante, les lentilles corail fournis
 
 ## Utilisation
 
-- Prévu pour le dîner du jeudi de la semaine 2026-W47.
-- Réchauffer les parts couvertes 15 minutes à 160 °C, avec une cuillère d'eau ou de lait si le gratin paraît sec.
+
+
+
+Recette retirée du planning 2026-W47 lors de sa révision du 16 novembre 2026.

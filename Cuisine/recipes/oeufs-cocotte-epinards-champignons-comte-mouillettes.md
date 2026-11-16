@@ -20,7 +20,7 @@ nutrition:
   protein_g: 129
   carbs_g: 184
   fat_g: 143
-used_in_weeks: ["2026-W47"]
+used_in_weeks: []
 status: active
 ---
 
@@ -63,6 +63,7 @@ Les œufs et le comté apportent des protéines rassasiantes, les épinards et l
 
 ## Utilisation
 
-- Prévu pour le dîner du vendredi 20 novembre 2026, semaine `2026-W47`.
-- À servir chaud, idéalement juste après la cuisson des œufs.
-- Les mouillettes peuvent être préparées pendant que les légumes cuisent.
+
+
+
+Recette retirée du planning 2026-W47 lors de sa révision du 16 novembre 2026.

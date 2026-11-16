@@ -20,7 +20,7 @@ nutrition:
   protein_g: 99
   carbs_g: 382
   fat_g: 127
-used_in_weeks: ["2026-W47"]
+used_in_weeks: []
 status: active
 ---
 
@@ -64,9 +64,10 @@ Le sarrasin apporte des glucides complexes et des protéines végétales, tandis
 
 ## Utilisation
 
-- Prévu pour le dîner du mardi **2026-W47**, le **17 novembre 2026**.
-- Servir chaud, avec la feta séparée pour les palais les plus sensibles.
-- Se conserve jusqu’au lendemain au réfrigérateur ; réchauffer doucement avec un trait d’eau.
+
+
+
+Recette retirée du planning 2026-W47 lors de sa révision du 16 novembre 2026.
 
 ## Notes Codex
 

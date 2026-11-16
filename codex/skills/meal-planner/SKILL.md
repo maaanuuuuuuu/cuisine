@@ -37,7 +37,7 @@ Do not produce:
 4. Read `references/weekly-meal-archetypes.md` before planning or revising a week.
 5. Read `references/planning-output-contract.md` before producing the final answer.
 6. Create exactly the requested planning surface. By default for this project, plan 7 dinners plus 3 lunches on Wednesday, Saturday, and Sunday.
-7. For the 7 dinners, preserve the weekly archetype model by day unless the user explicitly asks to change a day.
+7. Assign meals freely across days, following the current preferences. The former fixed weekday archetypes have been withdrawn by the user; do not restore them from historical menus.
 8. Prefer practical vegetarian meals for 2 adults plus 2 young children.
 9. Treat existing recipes as history and inspiration. Do not optimize the plan around leftovers or existing recipe reuse unless the user explicitly asks for that.
 10. Create recipe briefs for planned meals that need a new recipe or substantial adaptation.
@@ -47,15 +47,15 @@ Do not produce:
 
 - Keep all meals vegetarian.
 - Use French recipe titles and user-facing meal names.
-- Follow the day-by-day meal archetypes: similar genre for the same day, varied dish each week.
-- Keep Wednesday especially simple and easy to execute.
+- Prioritize variety across successive weeks, not only within one week. Follow the review window, discovery rate and repetition preferences in `Cuisine/preferences.md`.
+- Keep meals simple across the week; no day has a mandatory dish family.
 - Favor seasonal, family-practical meals: not too spicy, not too many complex dishes, and easy to shop for.
 - Balance the week globally across vegetables, grains/starches, legumes, eggs, dairy/cheese, and lighter meals.
 - Do not require each individual meal to be perfectly balanced if the overall week is balanced.
 - Avoid recipes and ingredients listed in `Cuisine/avoid.md`.
-- Favor recipes and patterns from `Cuisine/favorites.md` when they still preserve variety.
+- Use `Cuisine/favorites.md` to distinguish established favorites, appealing ideas awaiting a first cooking, and low-priority options. An accepted suggestion is not proof of enjoyment after tasting.
 - Use `Cuisine/feedback.md` as durable taste and practicality signal.
-- Avoid repeating a recent recipe unless the user asks to reuse it.
+- Repeat exact recipes only within the user's current repetition preferences. Frequent use of an appreciated dish family still requires genuinely varied recipes, as specified in the preferences.
 - Include several quick meals for busy days.
 - Do not make leftovers a planning objective.
 - Do not hard-code detailed recipe constraints that belong in `Cuisine/preferences.md`, `Cuisine/feedback.md`, or `Cuisine/avoid.md`; read and apply them from those files.
@@ -69,7 +69,7 @@ If the user says something like "finalement ce planning ne me plait pas", "rempl
 1. Read the current week package or week file.
 2. Preserve unchanged meals.
 3. Replace only the requested meals unless the requested simplification requires a small global rebalance.
-4. Keep the same day archetype when replacing a meal, unless the user asks for a different style.
+4. Choose replacements using current tastes, practicality and inter-week variety; do not constrain them to the former day's dish family.
 5. Return an updated planning package with:
    - changed meals clearly marked;
    - obsolete recipe briefs omitted or marked as replaced;
@@ -86,7 +86,7 @@ Include:
 - proposed title and slug;
 - whether this is new, adapted, or explicitly reused;
 - portions;
-- day archetype;
+- chosen meal family in the compatibility field `day_archetype` (not a fixed weekday rule);
 - cuisine/style;
 - target total time and difficulty;
 - constraints from preferences, feedback, and avoid files;

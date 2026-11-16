@@ -20,7 +20,7 @@ nutrition:
   protein_g: 102
   carbs_g: 332
   fat_g: 123
-used_in_weeks: ["2026-W47"]
+used_in_weeks: []
 status: active
 ---
 
@@ -61,6 +61,7 @@ Les gnocchis apportent l'énergie rassasiante du repas, tandis que les 500 g de 
 
 ## Utilisation
 
-- Prévu pour le dîner du mercredi 18 novembre 2026 de la semaine `2026-W47`.
-- À servir seul pour un soir express, ou avec une petite salade verte si souhaité.
-- Le pesto choisi doit être explicitement sans ail cru ; un pesto doux au basilic convient très bien.
+
+
+
+Recette retirée du planning 2026-W47 lors de sa révision du 16 novembre 2026.

@@ -20,7 +20,7 @@ nutrition:
   protein_g: 135
   carbs_g: 416
   fat_g: 116
-used_in_weeks: ["2026-W47"]
+used_in_weeks: []
 status: active
 ---
 
@@ -64,9 +64,10 @@ Les coquillettes apportent l'énergie du dîner, tandis que les haricots blancs,
 
 ## Utilisation
 
-- Prévu pour le dîner du lundi de la semaine **2026-W47**.
-- Servir aussitôt, avec le cheddar restant à part pour que chacun dose selon son goût.
-- Les restes se conservent jusqu'à 2 jours au réfrigérateur. Réchauffer doucement avec un peu de lait ou d'eau pour détendre la sauce.
+
+
+
+Recette retirée du planning 2026-W47 lors de sa révision du 16 novembre 2026.
 
 ## Notes Codex
 

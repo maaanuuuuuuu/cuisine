@@ -20,7 +20,7 @@ nutrition:
   protein_g: 124
   carbs_g: 403
   fat_g: 82
-used_in_weeks: ["2026-W47"]
+used_in_weeks: []
 status: active
 ---
 
@@ -69,7 +69,10 @@ Les carottes et les panais apportent légumes, fibres et une douceur naturelle a
 
 ## Utilisation
 
-Prévu pour le dîner du **dimanche 22 novembre 2026**, semaine **2026-W47**. Le velouté peut être préparé quelques heures à l'avance et réchauffé doucement avec un peu d'eau chaude s'il épaissit. Aucun ail cru, oignon cru ni échalote crue n'est utilisé.
+
+
+
+Recette retirée du planning 2026-W47 lors de sa révision du 16 novembre 2026.
 
 ## Notes Codex
 

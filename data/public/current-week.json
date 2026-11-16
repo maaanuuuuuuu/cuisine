@@ -12,8 +12,8 @@
         {
           "type": "dinner",
           "type_label": "Dîner",
-          "recipe_slug": "coquillettes-cremeuses-brocoli-haricots-blancs-cheddar-doux",
-          "recipe_title": "Coquillettes crémeuses au brocoli, haricots blancs et cheddar doux"
+          "recipe_slug": "nouilles-sautees-tofu-carottes-chou",
+          "recipe_title": "Nouilles sautées au tofu, carottes et chou"
         }
       ]
     },
@@ -24,8 +24,8 @@
         {
           "type": "dinner",
           "type_label": "Dîner",
-          "recipe_slug": "sarrasin-cremeux-champignons-celeri-rave-roti-feta",
-          "recipe_title": "Sarrasin crémeux aux champignons, céleri-rave rôti et feta douce"
+          "recipe_slug": "pizza-blanche-poireaux-chevre-noix",
+          "recipe_title": "Pizza blanche aux poireaux, chèvre et noix"
         }
       ]
     },
@@ -36,14 +36,14 @@
         {
           "type": "lunch",
           "type_label": "Déjeuner",
-          "recipe_slug": "quesadillas-douces-haricots-rouges-mais-carottes-mozzarella",
-          "recipe_title": "Quesadillas douces aux haricots rouges, maïs, carottes et mozzarella"
+          "recipe_slug": "quenelles-tomate-brocoli-mozzarella",
+          "recipe_title": "Quenelles nature gratinées à la tomate, brocoli et mozzarella"
         },
         {
           "type": "dinner",
           "type_label": "Dîner",
-          "recipe_slug": "gnocchis-pesto-doux-brocoli-mozzarella",
-          "recipe_title": "Gnocchis au pesto doux, brocoli et mozzarella"
+          "recipe_slug": "chili-sin-carne-doux-fume-riz",
+          "recipe_title": "Chili sin carne doux et fumé, riz"
         }
       ]
     },
@@ -54,8 +54,8 @@
         {
           "type": "dinner",
           "type_label": "Dîner",
-          "recipe_slug": "gratin-pommes-terre-precuites-poireaux-lentilles-corail-comte",
-          "recipe_title": "Gratin de pommes de terre précuites, poireaux, lentilles corail et comté"
+          "recipe_slug": "quiche-carottes-chevre-cumin",
+          "recipe_title": "Quiche aux carottes, chèvre et cumin"
         }
       ]
     },
@@ -66,8 +66,8 @@
         {
           "type": "dinner",
           "type_label": "Dîner",
-          "recipe_slug": "oeufs-cocotte-epinards-champignons-comte-mouillettes",
-          "recipe_title": "Œufs cocotte aux épinards, champignons et comté, mouillettes"
+          "recipe_slug": "veloute-potimarron-chataignes-tartines-comte",
+          "recipe_title": "Velouté de potimarron et châtaignes, tartines au comté"
         }
       ]
     },
@@ -78,14 +78,14 @@
         {
           "type": "lunch",
           "type_label": "Déjeuner",
-          "recipe_slug": "wraps-houmous-doux-carottes-roties-pomme-feta",
-          "recipe_title": "Wraps de houmous doux, carottes rôties, pomme et feta"
+          "recipe_slug": "galettes-pommes-terre-poireaux-comte-yaourt",
+          "recipe_title": "Galettes de pommes de terre, poireaux et comté, sauce au yaourt"
         },
         {
           "type": "dinner",
           "type_label": "Dîner",
-          "recipe_slug": "flatbreads-poireaux-champignons-mozzarella",
-          "recipe_title": "Flatbreads aux poireaux fondants, champignons et mozzarella"
+          "recipe_slug": "pizza-brocoli-champignons-mozzarella",
+          "recipe_title": "Pizza maison au brocoli, champignons et mozzarella"
         }
       ]
     },
@@ -96,14 +96,14 @@
         {
           "type": "lunch",
           "type_label": "Déjeuner",
-          "recipe_slug": "salade-quinoa-betterave-poire-haricots-blancs-chevre-frais",
-          "recipe_title": "Salade de quinoa, betterave, poire, haricots blancs et chèvre frais"
+          "recipe_slug": "lasagnes-epinards-ricotta-tomate",
+          "recipe_title": "Lasagnes aux épinards et à la ricotta"
         },
         {
           "type": "dinner",
           "type_label": "Dîner",
-          "recipe_slug": "veloute-carottes-panais-pois-casses-tartines-cheddar-doux",
-          "recipe_title": "Velouté de carottes, panais et pois cassés, tartines au cheddar doux"
+          "recipe_slug": "gnocchis-potimarron-beurre-sauge",
+          "recipe_title": "Gnocchis dorés au potimarron et au beurre de sauge"
         }
       ]
     }

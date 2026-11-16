@@ -1,35 +1,18 @@
-# Weekly Meal Archetypes
+# Flexible Weekly Planning
 
-Use these archetypes as the default dinner model for Cuisine planning. The goal is not to repeat the exact same recipes every week, but to keep the same kind of meal on the same day.
+The filename is retained for existing callers. Since the user's revision of 16 November 2026, there are no fixed weekday dish archetypes. `Cuisine/preferences.md` is the source of truth for meal counts, tastes, discovery rate, repetition intervals and practical constraints.
 
-For the default Cuisine week, also include lunches on Wednesday, Saturday, and Sunday. Do not let Wednesday be only a lunch day: Wednesday dinner must be present and should stay simple.
+## Planning Approach
 
-## Dinner Archetypes
+- Read the recent weeks specified by the preferences and compare actual meal families, sauces and cooking methods. Moving familiar dishes to different weekdays or swapping one ingredient does not by itself provide variety across weeks.
+- Use the accepted ideas in `Cuisine/favorites.md` as a pool, not a new recurring schedule. Distinguish ideas the user wants to try from recipes positively evaluated after cooking, and keep tentative options lower priority.
+- Apply the current discovery and repetition preferences. A new recipe file is not necessarily a discovery for the household, and an approved idea may still be new to cook.
+- For recurring favorite families such as pizza, vary complete recipes: bases, toppings, vegetable and cheese proportions. No day is reserved for them.
+- Preserve all seven dinners and the requested lunches; Wednesday dinner must not be omitted. Keep meals practical on all days.
+- Balance the week globally and use seasonal ingredients accessible through the user's usual shopping context. Consult the avoid list for exact ingredient, preparation and format exclusions; do not generalize them beyond the feedback.
 
-| Day | Target genre | Example direction |
-| --- | --- | --- |
-| Monday | Creamy pasta or comforting pasta with a green vegetable mixed in | Coquillettes cremeuses au fromage with broccoli or peas |
-| Tuesday | Grain risotto / pilaf / one-pot grain bowl with mushrooms or seasonal roasted vegetables | Petit epeautre, bulgur, or barley risotto with mushrooms and roasted cabbage |
-| Wednesday | Very simple, easy, comforting family meal | Quenelles with mild tomato sauce and steamed carrots |
-| Thursday | Family gratin or oven dish built around vegetables, potatoes or greens, and mild cheese | Potato-spinach-goat cheese gratin, respecting project feedback for potato prep |
-| Friday | Eggs plus vegetables, preferably a complete but not heavy dish | Frittata with cherry tomatoes and roasted cauliflower |
-| Saturday | Homemade pizza, flatbread, savory tart, or convivial build-at-table meal | Homemade vegetable pizza with tomato, mozzarella, mushrooms, zucchini, optional olives apart |
-| Sunday | Soup, veloute, or light comfort meal plus tartines/toasts | Courgette-pea-feta veloute with gratineed tartines |
+## Revisions and Output
 
-## Lunch Archetypes
-
-| Day | Target genre |
-| --- | --- |
-| Wednesday lunch | Very quick lunch, reheatable or easy to assemble |
-| Saturday lunch | Simple lunch, flexible around family schedule |
-| Sunday lunch | Light lunch, not too much cooking before Sunday dinner |
-
-## Adaptation Rules
-
-- Keep the same genre for each dinner day unless the user asks otherwise.
-- Vary the exact vegetables, cheese, grains, and seasoning according to season and recent meals.
-- Prefer seasonal vegetables.
-- Keep child-friendliness high: mild flavors, familiar textures, optional toppings separated when helpful.
-- The week as a whole must be balanced; each individual meal may be simpler or more comfort-oriented.
-- Simplicity matters, especially Wednesday.
-- If the user rejects a generated plan, replace requested meals with simpler or closer-to-archetype options before changing the whole week.
+- Replace only the requested meals, except where the user has requested a broader revision. Select a replacement freely rather than preserving a historical day archetype.
+- Keep the existing JSON field names for downstream compatibility. `day_archetype` describes the selected meal family; `archetype_fit` explains fit with flexible planning and inter-week variety.
+- `weekly_archetypes_read` and `weekly_archetypes_checked` now refer to reading and applying this flexible-planning guidance, not checking a weekday template.

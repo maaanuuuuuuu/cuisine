@@ -20,7 +20,7 @@ nutrition:
   protein_g: 125
   carbs_g: 321
   fat_g: 133
-used_in_weeks: ["2026-W47"]
+used_in_weeks: []
 status: active
 ---
 
@@ -62,9 +62,10 @@ Les pains plats apportent l'énergie du repas, tandis que la mozzarella fournit 
 
 ## Utilisation
 
-- Prévu pour le dîner du samedi 21 novembre 2026, semaine 2026-W47.
-- Servir les morceaux de flatbread à table avec une salade verte facultative.
-- Les restes se réchauffent 6 à 8 minutes au four à 180 °C, plutôt qu'au micro-ondes, pour préserver le croustillant.
+
+
+
+Recette retirée du planning 2026-W47 lors de sa révision du 16 novembre 2026.
 
 ## Notes Codex
 

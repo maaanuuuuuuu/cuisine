@@ -197,16 +197,16 @@
 
 ## Semaine 2026-W47
 
-- [[coquillettes-cremeuses-brocoli-haricots-blancs-cheddar-doux|Coquillettes crémeuses au brocoli, haricots blancs et cheddar doux]]
-- [[sarrasin-cremeux-champignons-celeri-rave-roti-feta|Sarrasin crémeux aux champignons, céleri-rave rôti et feta douce]]
-- [[quesadillas-douces-haricots-rouges-mais-carottes-mozzarella|Quesadillas douces aux haricots rouges, maïs, carottes et mozzarella]]
-- [[gnocchis-pesto-doux-brocoli-mozzarella|Gnocchis au pesto doux, brocoli et mozzarella]]
-- [[gratin-pommes-terre-precuites-poireaux-lentilles-corail-comte|Gratin de pommes de terre précuites, poireaux, lentilles corail et comté]]
-- [[oeufs-cocotte-epinards-champignons-comte-mouillettes|Œufs cocotte aux épinards, champignons et comté, mouillettes]]
-- [[wraps-houmous-doux-carottes-roties-pomme-feta|Wraps de houmous doux, carottes rôties, pomme et feta]]
-- [[flatbreads-poireaux-champignons-mozzarella|Flatbreads aux poireaux fondants, champignons et mozzarella]]
-- [[salade-quinoa-betterave-poire-haricots-blancs-chevre-frais|Salade de quinoa, betterave, poire, haricots blancs et chèvre frais]]
-- [[veloute-carottes-panais-pois-casses-tartines-cheddar-doux|Velouté de carottes, panais et pois cassés, tartines au cheddar doux]]
+- [[nouilles-sautees-tofu-carottes-chou|Nouilles sautées au tofu, carottes et chou]]
+- [[pizza-blanche-poireaux-chevre-noix|Pizza blanche aux poireaux, chèvre et noix]]
+- [[quenelles-tomate-brocoli-mozzarella|Quenelles nature gratinées à la tomate, brocoli et mozzarella]]
+- [[chili-sin-carne-doux-fume-riz|Chili sin carne doux et fumé, riz]]
+- [[quiche-carottes-chevre-cumin|Quiche aux carottes, chèvre et cumin]]
+- [[veloute-potimarron-chataignes-tartines-comte|Velouté de potimarron et châtaignes, tartines au comté]]
+- [[galettes-pommes-terre-poireaux-comte-yaourt|Galettes de pommes de terre, poireaux et comté, sauce au yaourt]]
+- [[pizza-brocoli-champignons-mozzarella|Pizza maison au brocoli, champignons et mozzarella]]
+- [[lasagnes-epinards-ricotta-tomate|Lasagnes aux épinards et à la ricotta]]
+- [[gnocchis-potimarron-beurre-sauge|Gnocchis dorés au potimarron et au beurre de sauge]]
 
 ## Variantes remplacées dans la semaine 2026-W38
 

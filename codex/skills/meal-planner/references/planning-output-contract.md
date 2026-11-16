@@ -108,9 +108,10 @@ Return one fenced JSON object first. When invoked manually by a user, follow it 
 
 ## Field Rules
 
+- Keep the legacy archetype field names for compatibility. `day_archetype` describes the chosen meal family, without assigning it permanently to a weekday. `archetype_fit` explains the flexible distribution and variety compared with recent weeks. The two `weekly_archetypes_*` flags refer to the current flexible-planning reference.
 - `meal_type` must be `lunch` or `dinner`.
 - `recipe_status` must be `new`, `adapted`, or `reused`.
-- `recipe_needed` must usually be `true`. Set it to `false` only when the orchestrator or user explicitly asks to reuse an exact existing recipe that already has a usable recipe file.
+- Set `recipe_needed` to `false` for an exact existing recipe with a usable file when reuse is requested or permitted by the user's current repetition preferences. Use `true` for new recipes, substantial adaptations, or missing recipe files.
 - Every meal with `recipe_needed: true` must have exactly one matching object in `recipe_briefs`.
 - Every object in `recipe_briefs` must match a meal by `brief_id`.
 - Do not include `recipe_briefs` for unchanged exact reused recipes.

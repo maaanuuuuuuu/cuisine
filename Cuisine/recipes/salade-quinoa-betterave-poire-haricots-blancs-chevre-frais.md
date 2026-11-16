@@ -20,7 +20,7 @@ nutrition:
   protein_g: 103
   carbs_g: 305
   fat_g: 105
-used_in_weeks: ["2026-W47"]
+used_in_weeks: []
 status: active
 ---
 
@@ -61,5 +61,7 @@ Le quinoa et les haricots blancs apportent des glucides rassasiants, des protéi
 
 ## Utilisation
 
-- Prévue pour le déjeuner du dimanche 22 novembre 2026, semaine 2026-W47.
-- La salade peut être préparée à l'avance : conserver les poires, le chèvre frais et les noix séparément, puis les ajouter au dernier moment.
+
+
+
+Recette retirée du planning 2026-W47 lors de sa révision du 16 novembre 2026.
