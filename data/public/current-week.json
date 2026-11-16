@@ -1,16 +1,111 @@
 {
-  "week": "2026-W46",
-  "title": "Semaine 2026-W46",
-  "start_date": "2026-11-09",
-  "end_date": "2026-11-15",
+  "week": "2026-W47",
+  "title": "Semaine 2026-W47",
+  "start_date": "2026-11-16",
+  "end_date": "2026-11-22",
   "status": "planned",
   "days": [
-    {"label":"Lundi 2026-11-09","date":"2026-11-09","meals":[{"type":"dinner","type_label":"Dîner","recipe_slug":"pates-cremeuses-chou-kale-petits-pois-ricotta","recipe_title":"Pâtes crémeuses au chou kale, petits pois et ricotta"}]},
-    {"label":"Mardi 2026-11-10","date":"2026-11-10","meals":[{"type":"dinner","type_label":"Dîner","recipe_slug":"orzotto-champignons-panais-rotis-comte-doux","recipe_title":"Orzotto aux champignons, panais rôtis et comté doux"}]},
-    {"label":"Mercredi 2026-11-11","date":"2026-11-11","meals":[{"type":"lunch","type_label":"Déjeuner","recipe_slug":"croques-epinards-mozzarella-carottes-rapees","recipe_title":"Croques moelleux aux épinards, mozzarella et carottes râpées"},{"type":"dinner","type_label":"Dîner","recipe_slug":"ravioles-epinards-creme-douce-brocoli","recipe_title":"Ravioles aux épinards, crème douce et brocoli"}]},
-    {"label":"Jeudi 2026-11-12","date":"2026-11-12","meals":[{"type":"dinner","type_label":"Dîner","recipe_slug":"gratin-pommes-terre-precuites-chou-fleur-cheddar-doux","recipe_title":"Gratin de pommes de terre précuites, chou-fleur et cheddar doux"}]},
-    {"label":"Vendredi 2026-11-13","date":"2026-11-13","meals":[{"type":"dinner","type_label":"Dîner","recipe_slug":"frittata-carottes-rapees-petits-pois-mozzarella","recipe_title":"Frittata aux carottes râpées, petits pois et mozzarella"}]},
-    {"label":"Samedi 2026-11-14","date":"2026-11-14","meals":[{"type":"lunch","type_label":"Déjeuner","recipe_slug":"pitas-houmous-doux-betterave-feta-pomme","recipe_title":"Pitas au houmous doux, betterave, feta et pomme"},{"type":"dinner","type_label":"Dîner","recipe_slug":"tarte-fine-poireaux-fondants-ricotta-mozzarella","recipe_title":"Tarte fine aux poireaux fondants, ricotta et mozzarella"}]},
-    {"label":"Dimanche 2026-11-15","date":"2026-11-15","meals":[{"type":"lunch","type_label":"Déjeuner","recipe_slug":"salade-lentilles-carottes-roties-pomme-chevre-frais","recipe_title":"Salade de lentilles, carottes rôties, pomme et chèvre frais"},{"type":"dinner","type_label":"Dîner","recipe_slug":"veloute-butternut-carottes-lentilles-corail-tartines-comte","recipe_title":"Velouté de butternut, carottes et lentilles corail, tartines au comté"}]}
+    {
+      "label": "Lundi 2026-11-16",
+      "date": "2026-11-16",
+      "meals": [
+        {
+          "type": "dinner",
+          "type_label": "Dîner",
+          "recipe_slug": "coquillettes-cremeuses-brocoli-haricots-blancs-cheddar-doux",
+          "recipe_title": "Coquillettes crémeuses au brocoli, haricots blancs et cheddar doux"
+        }
+      ]
+    },
+    {
+      "label": "Mardi 2026-11-17",
+      "date": "2026-11-17",
+      "meals": [
+        {
+          "type": "dinner",
+          "type_label": "Dîner",
+          "recipe_slug": "sarrasin-cremeux-champignons-celeri-rave-roti-feta",
+          "recipe_title": "Sarrasin crémeux aux champignons, céleri-rave rôti et feta douce"
+        }
+      ]
+    },
+    {
+      "label": "Mercredi 2026-11-18",
+      "date": "2026-11-18",
+      "meals": [
+        {
+          "type": "lunch",
+          "type_label": "Déjeuner",
+          "recipe_slug": "quesadillas-douces-haricots-rouges-mais-carottes-mozzarella",
+          "recipe_title": "Quesadillas douces aux haricots rouges, maïs, carottes et mozzarella"
+        },
+        {
+          "type": "dinner",
+          "type_label": "Dîner",
+          "recipe_slug": "gnocchis-pesto-doux-brocoli-mozzarella",
+          "recipe_title": "Gnocchis au pesto doux, brocoli et mozzarella"
+        }
+      ]
+    },
+    {
+      "label": "Jeudi 2026-11-19",
+      "date": "2026-11-19",
+      "meals": [
+        {
+          "type": "dinner",
+          "type_label": "Dîner",
+          "recipe_slug": "gratin-pommes-terre-precuites-poireaux-lentilles-corail-comte",
+          "recipe_title": "Gratin de pommes de terre précuites, poireaux, lentilles corail et comté"
+        }
+      ]
+    },
+    {
+      "label": "Vendredi 2026-11-20",
+      "date": "2026-11-20",
+      "meals": [
+        {
+          "type": "dinner",
+          "type_label": "Dîner",
+          "recipe_slug": "oeufs-cocotte-epinards-champignons-comte-mouillettes",
+          "recipe_title": "Œufs cocotte aux épinards, champignons et comté, mouillettes"
+        }
+      ]
+    },
+    {
+      "label": "Samedi 2026-11-21",
+      "date": "2026-11-21",
+      "meals": [
+        {
+          "type": "lunch",
+          "type_label": "Déjeuner",
+          "recipe_slug": "wraps-houmous-doux-carottes-roties-pomme-feta",
+          "recipe_title": "Wraps de houmous doux, carottes rôties, pomme et feta"
+        },
+        {
+          "type": "dinner",
+          "type_label": "Dîner",
+          "recipe_slug": "flatbreads-poireaux-champignons-mozzarella",
+          "recipe_title": "Flatbreads aux poireaux fondants, champignons et mozzarella"
+        }
+      ]
+    },
+    {
+      "label": "Dimanche 2026-11-22",
+      "date": "2026-11-22",
+      "meals": [
+        {
+          "type": "lunch",
+          "type_label": "Déjeuner",
+          "recipe_slug": "salade-quinoa-betterave-poire-haricots-blancs-chevre-frais",
+          "recipe_title": "Salade de quinoa, betterave, poire, haricots blancs et chèvre frais"
+        },
+        {
+          "type": "dinner",
+          "type_label": "Dîner",
+          "recipe_slug": "veloute-carottes-panais-pois-casses-tartines-cheddar-doux",
+          "recipe_title": "Velouté de carottes, panais et pois cassés, tartines au cheddar doux"
+        }
+      ]
+    }
   ]
 }

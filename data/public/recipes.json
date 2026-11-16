@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-09",
+  "updated_at": "2026-11-16",
   "recipes": [
     {
       "slug": "assiettes-melon-mozzarella-tomates-pain-grille",
@@ -1200,6 +1200,121 @@
       ]
     },
     {
+      "slug": "coquillettes-cremeuses-brocoli-haricots-blancs-cheddar-doux",
+      "title": "Coquillettes crémeuses au brocoli, haricots blancs et cheddar doux",
+      "summary": "Le plat du lundi, c'était : des coquillettes très douces dans une sauce au cheddar, avec du brocoli bien tendre et des haricots blancs mixés pour une texture crémeuse et rassasiante.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 10,
+      "cook_time_minutes": 20,
+      "total_time_minutes": 30,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "pates",
+        "brocoli",
+        "rapide"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 3349,
+        "calories_per_serving": 837,
+        "protein_g": 135,
+        "carbs_g": 416,
+        "fat_g": 116
+      },
+      "used_in_weeks": [
+        "2026-W47"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Coquillettes semi-complètes",
+          "quantity": "360 g",
+          "calories": 1260,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Brocoli",
+          "quantity": "500 g",
+          "calories": 170,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Haricots blancs cuits et égouttés",
+          "quantity": "400 g",
+          "calories": 400,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Lait demi-écrémé",
+          "quantity": "300 ml",
+          "calories": 138,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Crème légère",
+          "quantity": "150 ml",
+          "calories": 450,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Cheddar doux râpé",
+          "quantity": "180 g",
+          "calories": 720,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Fécule de maïs",
+          "quantity": "20 g",
+          "calories": 76,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d'olive",
+          "quantity": "1 c. à soupe (15 ml)",
+          "calories": 135,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Muscade moulue, sel et poivre doux",
+          "quantity": "selon le goût",
+          "calories": 0,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Cuire les coquillettes et le brocoli",
+          "text": "Porte une grande casserole d'eau à ébullition et fais cuire 360 g de coquillettes semi-complètes selon le temps indiqué. Détaille les 500 g de brocoli en très petites fleurettes et ajoute-les dans l'eau des pâtes pendant les 5 dernières minutes. Réserve 250 ml d'eau de cuisson, puis égoutte les 360 g de coquillettes et les 500 g de brocoli."
+        },
+        {
+          "title": "Préparer la base crémeuse",
+          "text": "Rince et égoutte les 400 g de haricots blancs cuits. Mixe les 400 g de haricots blancs, les 300 ml de lait demi-écrémé, les 150 ml de crème légère et une pincée de muscade jusqu'à obtenir une crème lisse. Si le mélange paraît trop épais, ajoute 50 ml d'eau de cuisson réservée."
+        },
+        {
+          "title": "Épaissir la sauce",
+          "text": "Chauffe 1 c. à soupe (15 ml) d'huile d'olive dans une grande sauteuse à feu doux. Délaye les 20 g de fécule de maïs dans 50 ml d'eau de cuisson réservée, puis verse ce mélange et la crème de haricots blancs dans la sauteuse. Remue pendant 2 à 3 minutes, sans faire bouillir vivement, jusqu'à ce que la sauce nappe la cuillère."
+        },
+        {
+          "title": "Faire fondre le cheddar",
+          "text": "Coupe le feu et ajoute 140 g de cheddar doux râpé à la sauce chaude. Mélange jusqu'à ce que les 140 g de cheddar doux soient complètement fondus. Sale légèrement seulement après avoir goûté et ajoute un peu de poivre doux si souhaité."
+        },
+        {
+          "title": "Enrober et servir",
+          "text": "Ajoute les 360 g de coquillettes cuites et les 500 g de brocoli tendre dans la sauce. Mélange délicatement pendant 1 minute ; détends avec les 150 ml d'eau de cuisson réservée si nécessaire pour garder une sauce souple. Répartis dans les assiettes et propose les 40 g de cheddar doux râpé restants à part."
+        }
+      ]
+    },
+    {
       "slug": "croques-champignons-emmental-salade-carottes",
       "title": "Croques champignons, emmental et salade de carottes",
       "summary": "Le plat de mercredi, c'était des croques champignons-emmental bien fondants, servis avec une salade de carottes râpées citronnée. Les champignons sont précuits rapidement pour éviter de détremper le pain, et tout reste pensé pour un dîner familial végétarien très simple, doux et réconfortant.",
@@ -1818,6 +1933,108 @@
         {
           "title": "Assembler les fajitas",
           "text": "Pour chaque fajita, garnis 1 des 8 petites tortillas de blé avec une portion de la poêlée aux 400 g de haricots rouges et 450 g de poivrons, quelques cuillerées des 220 g de maïs doux, un peu des 300 g de tomates, une cuillerée de sauce aux 250 g de yaourt et une petite poignée des 100 g de fromage râpé. Replie la tortilla sans trop la charger ; si elle déborde, transforme-la en assiette à manger à la fourchette."
+        }
+      ]
+    },
+    {
+      "slug": "flatbreads-poireaux-champignons-mozzarella",
+      "title": "Flatbreads aux poireaux fondants, champignons et mozzarella",
+      "summary": "Le dîner convivial du samedi : quatre pains plats à garnir d'une fondue très douce de poireaux, de champignons et de mozzarella. Chacun peut choisir sa part et les enfants retrouvent des saveurs simples.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 25,
+      "total_time_minutes": 40,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "flatbread",
+        "samedi"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 2990,
+        "calories_per_serving": 748,
+        "protein_g": 125,
+        "carbs_g": 321,
+        "fat_g": 133
+      },
+      "used_in_weeks": [
+        "2026-W47"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Pains plats nature",
+          "quantity": "4 grands (400 g)",
+          "calories": 1100,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Poireaux",
+          "quantity": "600 g",
+          "calories": 180,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Champignons de Paris",
+          "quantity": "400 g",
+          "calories": 80,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Mozzarella",
+          "quantity": "400 g",
+          "calories": 1000,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Crème légère",
+          "quantity": "150 ml",
+          "calories": 450,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d'olive",
+          "quantity": "20 ml",
+          "calories": 180,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Thym séché, sel et poivre",
+          "quantity": "au goût",
+          "calories": 0,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prépare les légumes",
+          "text": "Préchauffe le four à 210 °C. Lave soigneusement les 600 g de poireaux, coupe-les en fines demi-rondelles, puis émince les 400 g de champignons de Paris. Râpe ou déchire les 400 g de mozzarella en petits morceaux."
+        },
+        {
+          "title": "Fais fondre les poireaux",
+          "text": "Chauffe 20 ml d'huile d'olive dans une grande poêle à feu doux. Ajoute les 600 g de poireaux avec 3 cuillères à soupe d'eau et une pincée de sel. Couvre et laisse fondre 12 à 15 minutes, en remuant de temps en temps : les poireaux doivent devenir très tendres sans colorer."
+        },
+        {
+          "title": "Ajoute les champignons",
+          "text": "Verse les 400 g de champignons dans la poêle avec les poireaux, ajoute 1 cuillère à café de thym séché et poursuis 6 à 8 minutes à feu moyen. Lorsque l'eau rendue est presque évaporée, incorpore les 150 ml de crème légère et laisse épaissir 2 minutes. Poivre doucement ; goûte avant de resaler."
+        },
+        {
+          "title": "Garnis les flatbreads",
+          "text": "Pose les 4 grands pains plats de 400 g sur deux plaques. Répartis la fondue de poireaux et champignons sur les 4 pains, puis ajoute les 400 g de mozzarella en gardant quelques morceaux à part si un enfant préfère une garniture plus simple."
+        },
+        {
+          "title": "Enfourne et sers",
+          "text": "Fais cuire les 4 flatbreads garnis 8 à 10 minutes à 210 °C, jusqu'à ce que la mozzarella soit fondue et que les bords soient dorés. Laisse reposer 2 minutes, coupe chaque flatbread en parts faciles à prendre et sers chaud."
         }
       ]
     },
@@ -2991,6 +3208,110 @@
         {
           "title": "Servir le déjeuner",
           "text": "Répartis les galettes maïs-courgette avec les 180 g de salade verte et la sauce préparée avec 250 g de yaourt nature, 15 ml de jus de citron et 10 g d'herbes fraîches. Pour les jeunes enfants, coupe les galettes en lanières et sers la sauce yaourt à côté pour qu'ils puissent tremper."
+        }
+      ]
+    },
+    {
+      "slug": "gnocchis-pesto-doux-brocoli-mozzarella",
+      "title": "Gnocchis au pesto doux, brocoli et mozzarella",
+      "summary": "Le dîner du mercredi, c'est un plat express et réconfortant : des gnocchis dorés, du brocoli bien tendre et une mozzarella fondante, liés par un pesto doux sans ail cru.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 10,
+      "cook_time_minutes": 15,
+      "total_time_minutes": 25,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "express",
+        "mercredi"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 2875,
+        "calories_per_serving": 719,
+        "protein_g": 102,
+        "carbs_g": 332,
+        "fat_g": 123
+      },
+      "used_in_weeks": [
+        "2026-W47"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Gnocchis frais",
+          "quantity": "800 g",
+          "calories": 1200,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Brocoli",
+          "quantity": "500 g",
+          "calories": 170,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Pesto doux sans ail cru",
+          "quantity": "90 g",
+          "calories": 430,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Mozzarella",
+          "quantity": "250 g",
+          "calories": 625,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Crème légère",
+          "quantity": "150 ml",
+          "calories": 450,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d'olive",
+          "quantity": "10 ml",
+          "calories": 90,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Eau de cuisson",
+          "quantity": "100 ml",
+          "calories": 0,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Sel fin et poivre doux",
+          "quantity": "selon le goût",
+          "calories": 0,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prépare le brocoli",
+          "text": "Coupe les 500 g de brocoli en petites fleurettes et rince-les. Fais cuire les 500 g de fleurettes dans une grande casserole d'eau frémissante légèrement salée pendant 5 minutes : elles doivent devenir tendres tout en gardant leur vert. Prélève 100 ml d'eau de cuisson, puis égoutte le brocoli."
+        },
+        {
+          "title": "Dore les gnocchis",
+          "text": "Fais chauffer 10 ml d'huile d'olive dans une grande sauteuse sur feu moyen-vif. Ajoute les 800 g de gnocchis frais et laisse-les dorer 6 à 7 minutes en les retournant doucement ; ils doivent être légèrement croustillants dehors et moelleux au centre."
+        },
+        {
+          "title": "Lie la sauce douce",
+          "text": "Baisse sur feu doux, puis ajoute dans la sauteuse les 90 g de pesto doux sans ail cru, les 150 ml de crème légère et les 100 ml d'eau de cuisson réservée. Mélange 1 minute avec les 800 g de gnocchis ; si la sauce semble épaisse, ajoute 1 ou 2 cuillères à soupe d'eau chaude."
+        },
+        {
+          "title": "Ajoute les légumes et le fromage",
+          "text": "Incorpore les 500 g de brocoli égoutté et mélange délicatement pendant 2 minutes pour le réchauffer sans l'écraser. Déchire les 250 g de mozzarella en petits morceaux, répartis-les sur les gnocchis, couvre 2 minutes hors du feu, puis poivre légèrement. Sers dès que les 250 g de mozzarella sont fondants."
         }
       ]
     },
@@ -5178,6 +5499,124 @@
       ]
     },
     {
+      "slug": "gratin-pommes-terre-precuites-poireaux-lentilles-corail-comte",
+      "title": "Gratin de pommes de terre précuites, poireaux, lentilles corail et comté",
+      "summary": "Un gratin doux et complet pour le jeudi : les pommes de terre sont précuites pour fondre sans mauvaise surprise, tandis que les lentilles corail rendent la garniture nourrissante et moelleuse.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 20,
+      "cook_time_minutes": 40,
+      "total_time_minutes": 60,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "gratin",
+        "automne"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 3024,
+        "calories_per_serving": 756,
+        "protein_g": 120,
+        "carbs_g": 416,
+        "fat_g": 105
+      },
+      "used_in_weeks": [
+        "2026-W47"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Pommes de terre à chair ferme",
+          "quantity": "1 kg",
+          "calories": 770,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Poireaux",
+          "quantity": "600 g",
+          "calories": 185,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Lentilles corail sèches",
+          "quantity": "180 g",
+          "calories": 630,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Crème légère",
+          "quantity": "250 ml",
+          "calories": 375,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Lait demi-écrémé",
+          "quantity": "300 ml",
+          "calories": 140,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Comté doux râpé",
+          "quantity": "180 g",
+          "calories": 720,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d'olive",
+          "quantity": "20 ml",
+          "calories": 180,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Moutarde douce",
+          "quantity": "20 g",
+          "calories": 14,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Muscade moulue, thym, sel et poivre",
+          "quantity": "selon le goût",
+          "calories": 10,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Précuis les pommes de terre",
+          "text": "Préchauffe le four à 190 °C. Lave 1 kg de pommes de terre, coupe-les en rondelles de 3 mm, puis fais-les cuire 10 minutes dans une grande casserole d'eau frémissante salée. Elles doivent commencer à s'attendrir sans se défaire. Égoutte soigneusement les 1 kg de rondelles."
+        },
+        {
+          "title": "Fais fondre les poireaux",
+          "text": "Pendant ce temps, rince et émince 600 g de poireaux. Fais chauffer 20 ml d'huile d'olive dans une grande poêle, ajoute les 600 g de poireaux avec 2 cuillères à soupe d'eau, puis couvre 10 minutes à feu doux. Remue une fois : les poireaux doivent être fondants et non colorés."
+        },
+        {
+          "title": "Cuisson des lentilles",
+          "text": "Verse 180 g de lentilles corail dans une petite casserole avec 540 ml d'eau. Fais cuire les 180 g de lentilles corail 10 minutes à feu doux jusqu'à ce qu'elles soient tendres et encore légèrement épaisses. Égoutte seulement s'il reste beaucoup d'eau."
+        },
+        {
+          "title": "Prépare la sauce douce",
+          "text": "Dans un bol, mélange 250 ml de crème légère, 300 ml de lait demi-écrémé, 20 g de moutarde douce, une pincée de muscade, 1 cuillère à café de thym séché, du sel et du poivre. Ajoute 120 g des 180 g de comté doux râpé à cette sauce."
+        },
+        {
+          "title": "Monte le gratin",
+          "text": "Répartis la moitié des 1 kg de pommes de terre précuites dans un plat huilé. Couvre avec les 600 g de poireaux fondants et les 180 g de lentilles corail cuites, puis ajoute le reste des pommes de terre. Verse uniformément la sauce au lait et à la crème, puis parsème les 60 g de comté doux râpé restants."
+        },
+        {
+          "title": "Fais gratiner",
+          "text": "Enfourne le plat 25 à 30 minutes à 190 °C, jusqu'à ce que les 60 g de comté soient dorés et que la pointe d'un couteau traverse les pommes de terre sans résistance. Laisse reposer 5 minutes : la sauce se stabilise et les parts se servent plus facilement."
+        }
+      ]
+    },
+    {
       "slug": "gratin-quinoa-epinards-tomates-comte",
       "title": "Gratin de quinoa, épinards, tomates et comté",
       "summary": "Le plat de jeudi, c'était un gratin familial végétarien au four : du quinoa précuit pour rester tendre, des épinards et des tomates revenus pour éviter l'excès d'eau, puis une crème douce au comté qui gratine sans devenir sèche. La clé est de ne pas enfourner le quinoa cru : il doit déjà être moelleux avant le montage.",
@@ -5864,6 +6303,114 @@
         {
           "title": "Servir le dîner",
           "text": "Sers les œufs brouillés préparés avec 8 œufs moyens, 550 g de courgettes, 100 g de fromage frais, 10 g de beurre doux et éventuellement 60 g d'emmental râpé avec les 320 g de tartines de pain de campagne, 60 g de fromage frais et 450 g de tomates. Pour les enfants, coupe les tartines en bandes et sers une part plus petite d'œufs brouillés si besoin."
+        }
+      ]
+    },
+    {
+      "slug": "oeufs-cocotte-epinards-champignons-comte-mouillettes",
+      "title": "Œufs cocotte aux épinards, champignons et comté, mouillettes",
+      "summary": "Un dîner du vendredi doux et complet : les œufs cuisent tranquillement sur des épinards et des champignons fondants, avec des mouillettes de pain complet pour saucer.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 20,
+      "total_time_minutes": 35,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "oeufs",
+        "vendredi"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 2768,
+        "calories_per_serving": 692,
+        "protein_g": 129,
+        "carbs_g": 184,
+        "fat_g": 143
+      },
+      "used_in_weeks": [
+        "2026-W47"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Œufs moyens",
+          "quantity": "8",
+          "calories": 576,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Épinards frais",
+          "quantity": "300 g",
+          "calories": 70,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Champignons de Paris",
+          "quantity": "350 g",
+          "calories": 80,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Crème légère",
+          "quantity": "200 ml",
+          "calories": 600,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Comté doux râpé",
+          "quantity": "140 g",
+          "calories": 574,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Pain complet",
+          "quantity": "320 g",
+          "calories": 800,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Beurre doux",
+          "quantity": "10 g",
+          "calories": 72,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Sel fin, poivre doux et muscade",
+          "quantity": "au goût",
+          "calories": 0,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prépare le four et les mouillettes",
+          "text": "Préchauffe le four à 180 °C. Coupe les 320 g de pain complet en mouillettes. Fais fondre les 10 g de beurre doux dans une grande poêle, ajoute les mouillettes et fais-les dorer 4 à 5 minutes à feu moyen en les retournant ; réserve-les sur une assiette."
+        },
+        {
+          "title": "Fais tomber les légumes",
+          "text": "Dans la même poêle, ajoute les 350 g de champignons de Paris émincés sans ajouter d'alliacée. Fais-les cuire 6 à 7 minutes, jusqu'à ce qu'ils aient rendu puis évaporé leur eau. Ajoute les 300 g d'épinards frais en deux fois et cuis encore 2 à 3 minutes, juste le temps qu'ils soient souples. Sale légèrement, poivre doucement et ajoute une petite pincée de muscade."
+        },
+        {
+          "title": "Répartis la base crémeuse",
+          "text": "Répartis les 350 g de champignons et les 300 g d'épinards dans quatre petits plats allant au four, ou dans un plat familial peu profond. Verse les 200 ml de crème légère sur les légumes, puis parsème les 140 g de comté doux râpé en gardant une fine couche de fromage visible sur le dessus."
+        },
+        {
+          "title": "Cuis les œufs",
+          "text": "Casse 2 œufs moyens dans chaque petit plat, soit les 8 œufs moyens au total. Enfourne 10 à 12 minutes à 180 °C : le blanc doit être pris, tandis que le jaune peut rester légèrement coulant. Pour des enfants qui préfèrent un jaune totalement pris, prolonge de 2 à 3 minutes et couvre les plats d'une feuille de papier cuisson si le comté colore trop vite."
+        },
+        {
+          "title": "Sers sans attendre",
+          "text": "Pose les mouillettes de 320 g de pain complet à côté des œufs cocotte. Les enfants peuvent tremper d'abord le pain dans la crème et le fromage, puis découvrir les légumes fondants petit à petit."
         }
       ]
     },
@@ -10630,6 +11177,122 @@
       ]
     },
     {
+      "slug": "quesadillas-douces-haricots-rouges-mais-carottes-mozzarella",
+      "title": "Quesadillas douces aux haricots rouges, maïs, carottes et mozzarella",
+      "summary": "Le déjeuner très rapide du mercredi : des tortillas dorées, garnies d'une préparation douce et peu humide aux haricots rouges, au maïs, aux carottes et à la mozzarella. Elles se découpent facilement en petits triangles et se réchauffent sans difficulté.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "lunch"
+      ],
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 10,
+      "total_time_minutes": 25,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "dejeuner",
+        "rapide",
+        "quesadillas",
+        "haricots-rouges"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 3007,
+        "calories_per_serving": 752,
+        "protein_g": 122,
+        "carbs_g": 372,
+        "fat_g": 106
+      },
+      "used_in_weeks": [
+        "2026-W47"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Tortillas de blé nature",
+          "quantity": "8 petites, soit environ 400 g",
+          "calories": 1180,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Haricots rouges en conserve, égouttés",
+          "quantity": "480 g",
+          "calories": 500,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Maïs doux en conserve, égoutté",
+          "quantity": "200 g",
+          "calories": 172,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Carottes",
+          "quantity": "350 g",
+          "calories": 140,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Mozzarella râpée ou finement émiettée",
+          "quantity": "300 g",
+          "calories": 750,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Yaourt grec nature",
+          "quantity": "100 g",
+          "calories": 130,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Concentré de tomate",
+          "quantity": "40 g",
+          "calories": 33,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d'olive",
+          "quantity": "10 ml",
+          "calories": 90,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Paprika doux, cumin doux, sel fin et poivre doux",
+          "quantity": "selon goût",
+          "calories": 12,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Préparer la garniture",
+          "text": "Égoutte et rince les 480 g de haricots rouges et les 200 g de maïs doux. Épluche puis râpe finement les 350 g de carottes. Écrase grossièrement la moitié des 480 g de haricots rouges à la fourchette : la garniture tiendra mieux sans devenir une purée lisse."
+        },
+        {
+          "title": "Lier sans mouiller",
+          "text": "Mélange les 480 g de haricots rouges, les 200 g de maïs, les 350 g de carottes râpées, les 100 g de yaourt grec et les 40 g de concentré de tomate. Assaisonne avec une petite pincée de sel, du paprika doux et une pointe de cumin doux. La préparation doit rester épaisse ; si elle rend un peu de jus, laisse-la reposer 2 minutes puis retire le liquide au fond du bol."
+        },
+        {
+          "title": "Garnir les tortillas",
+          "text": "Répartis la moitié des 300 g de mozzarella sur 4 petites tortillas de blé. Ajoute le mélange de 480 g de haricots rouges, 200 g de maïs et 350 g de carottes, puis couvre avec le reste des 300 g de mozzarella. Pose les 4 autres tortillas par-dessus et appuie doucement pour former 4 quesadillas bien plates."
+        },
+        {
+          "title": "Dorer doucement",
+          "text": "Fais chauffer les 10 ml d'huile d'olive dans une grande poêle à feu moyen-doux. Fais cuire les 4 quesadillas par fournées, 3 à 4 minutes de chaque côté. Retourne-les avec une grande spatule lorsque la tortilla est dorée et que les 300 g de mozzarella commencent à fondre ; un feu modéré évite que les tortillas brunissent avant que le fromage soit fondu."
+        },
+        {
+          "title": "Découper et servir",
+          "text": "Laisse reposer les 4 quesadillas 2 minutes, puis coupe chacune en 4 triangles. Sers 3 à 4 triangles aux adultes et 1 à 2 triangles aux enfants, avec les morceaux les moins grillés si besoin. Les triangles restants se conservent 24 heures au frais et se réchauffent 3 minutes à la poêle douce."
+        }
+      ]
+    },
+    {
       "slug": "quinoa-risotto-champignons-courge-parmesan-doux",
       "title": "Quinoa façon risotto aux champignons, courge et parmesan doux",
       "summary": "Le plat de mardi, c'est un quinoa façon risotto, doux et crémeux, avec des champignons dorés, des cubes de courge fondants et du parmesan ajouté hors du feu. La texture doit rester souple, entre un pilaf moelleux et un risotto familial facile à servir aux enfants. Pour 2 adultes + 2 jeunes enfants. Temps : 15 min de préparation + 30 min de cuisson, soit 45 min environ.",
@@ -12707,6 +13370,126 @@
       ]
     },
     {
+      "slug": "salade-quinoa-betterave-poire-haricots-blancs-chevre-frais",
+      "title": "Salade de quinoa, betterave, poire, haricots blancs et chèvre frais",
+      "summary": "Le déjeuner léger du dimanche : une salade douce et complète, dont les éléments peuvent être servis séparément aux enfants.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "lunch"
+      ],
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 15,
+      "total_time_minutes": 30,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "dejeuner",
+        "automne"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 2738,
+        "calories_per_serving": 685,
+        "protein_g": 103,
+        "carbs_g": 305,
+        "fat_g": 105
+      },
+      "used_in_weeks": [
+        "2026-W47"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Quinoa sec",
+          "quantity": "250 g",
+          "calories": 925,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Betteraves cuites",
+          "quantity": "300 g",
+          "calories": 129,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Poires mûres mais fermes",
+          "quantity": "300 g (2 petites)",
+          "calories": 171,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Haricots blancs cuits égouttés",
+          "quantity": "400 g",
+          "calories": 400,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Chèvre frais",
+          "quantity": "180 g",
+          "calories": 500,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Noix",
+          "quantity": "50 g",
+          "calories": 327,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d'olive",
+          "quantity": "30 ml",
+          "calories": 270,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Moutarde douce",
+          "quantity": "20 g",
+          "calories": 12,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Vinaigre de cidre",
+          "quantity": "20 ml",
+          "calories": 4,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Total du plat",
+          "quantity": "",
+          "calories": 2738,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Cuire le quinoa",
+          "text": "Rince 250 g de quinoa dans une passoire fine, puis verse-le dans une casserole avec 500 ml d'eau. Porte à frémissement, couvre et laisse cuire 12 à 15 minutes à feu doux, jusqu'à absorption de l'eau. Égrène les 250 g de quinoa avec une fourchette et laisse tiédir 5 minutes."
+        },
+        {
+          "title": "Préparer les éléments doux",
+          "text": "Coupe 300 g de betteraves cuites en petits dés. Rince et égoutte soigneusement 400 g de haricots blancs cuits. Coupe 300 g de poires en petits morceaux juste avant de dresser pour qu'elles restent fraîches. Émiette 180 g de chèvre frais et concasse 50 g de noix."
+        },
+        {
+          "title": "Faire une vinaigrette légère",
+          "text": "Dans un grand saladier, mélange 30 ml d'huile d'olive, 20 g de moutarde douce et 20 ml de vinaigre de cidre. Ajoute une pincée de sel et un peu de poivre, puis fouette jusqu'à obtenir une sauce homogène."
+        },
+        {
+          "title": "Assembler sans écraser",
+          "text": "Ajoute les 250 g de quinoa tiède, les 300 g de betteraves et les 400 g de haricots blancs dans le saladier. Mélange délicatement pour les enrober de vinaigrette. Incorpore les 300 g de poires, les 180 g de chèvre frais et les 50 g de noix juste avant de servir."
+        },
+        {
+          "title": "Adapter aux enfants",
+          "text": "Pour les enfants, propose une part de quinoa, de betterave, de poire et de chèvre frais séparément, avec les 50 g de noix concassées très finement ou réservées aux adultes. Si le quinoa semble sec après attente, ajoute 1 cuillère à soupe d'eau et mélange doucement."
+        }
+      ]
+    },
+    {
       "slug": "salade-quinoa-carottes-pomme-pois-chiches-feta",
       "title": "Salade de quinoa, carottes, pomme, pois chiches et feta douce",
       "summary": "Le déjeuner de samedi, c'était une salade de quinoa simple, douce et flexible, avec des carottes finement râpées, de la pomme, des pois chiches et de la feta douce. Elle se prépare en environ 25 minutes, peut être faite à l'avance, et reste adaptée aux jeunes enfants grâce aux textures tendres et aux crudités râpées très finement.",
@@ -13509,6 +14292,120 @@
         {
           "title": "Servir doux et moelleux",
           "text": "Goûte le sarrasin crémeux avec les 260 g de sarrasin, les 450 g de champignons, les 650 g d'aubergines rôties, les 80 g de crème fraîche légère optionnelle et les 110 g de feta douce incorporés avant de resaler, car les 850 ml de bouillon de légumes doux et les 160 g de feta douce apportent déjà du sel. Sers avec les 50 g de feta douce restants émiettés à part, pour que chacun dose son assiette."
+        }
+      ]
+    },
+    {
+      "slug": "sarrasin-cremeux-champignons-celeri-rave-roti-feta",
+      "title": "Sarrasin crémeux aux champignons, céleri-rave rôti et feta douce",
+      "summary": "Un plat de mardi doux et rassasiant : le céleri-rave rôtit pendant que le sarrasin devient crémeux dans un bouillon léger. La feta est ajoutée à la fin pour que chacun puisse doser son goût.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 30,
+      "total_time_minutes": 45,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "sarrasin",
+        "automne"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 3040,
+        "calories_per_serving": 815,
+        "protein_g": 99,
+        "carbs_g": 382,
+        "fat_g": 127
+      },
+      "used_in_weeks": [
+        "2026-W47"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Sarrasin décortiqué",
+          "quantity": "320 g",
+          "calories": 1100,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Céleri-rave",
+          "quantity": "600 g",
+          "calories": 250,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Champignons de Paris",
+          "quantity": "500 g",
+          "calories": 110,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Feta douce",
+          "quantity": "200 g",
+          "calories": 530,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Crème légère",
+          "quantity": "200 ml",
+          "calories": 360,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Parmesan doux râpé",
+          "quantity": "60 g",
+          "calories": 250,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "45 ml",
+          "calories": 400,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Bouillon de légumes doux",
+          "quantity": "1,1 l",
+          "calories": 30,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Thym séché, sel et poivre doux",
+          "quantity": "selon le goût",
+          "calories": 10,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Lance le céleri-rave",
+          "text": "Préchauffe le four à 210 °C. Épluche 600 g de céleri-rave, coupe-le en petits dés de 1,5 cm, puis mélange-les avec 25 ml d’huile d’olive, 1 cuillère à café de thym séché, une pincée de sel et un peu de poivre doux. Étale les dés sur une plaque et enfourne-les 25 à 30 minutes, en les retournant à mi-cuisson : ils doivent être tendres et dorés sur les bords."
+        },
+        {
+          "title": "Fais dorer les champignons",
+          "text": "Pendant ce temps, essuie et émince 500 g de champignons de Paris. Fais chauffer les 20 ml d’huile d’olive restants dans une grande sauteuse et cuis les 500 g de champignons à feu moyen-vif pendant 6 à 8 minutes, jusqu’à ce que leur eau se soit évaporée et qu’ils commencent à colorer."
+        },
+        {
+          "title": "Cuire le sarrasin doucement",
+          "text": "Verse 320 g de sarrasin décortiqué dans la sauteuse avec les champignons et remue 1 minute. Ajoute ensuite 1,1 l de bouillon de légumes doux chaud, couvre à moitié et laisse mijoter 15 à 18 minutes à feu doux. Remue deux ou trois fois : le sarrasin doit être tendre tout en gardant une légère mâche. S’il sèche avant d’être cuit, ajoute un petit verre d’eau chaude."
+        },
+        {
+          "title": "Rends le plat crémeux",
+          "text": "Quand le sarrasin est tendre, incorpore 200 ml de crème légère et 60 g de parmesan doux râpé. Mélange 2 minutes à feu doux, jusqu’à obtenir une texture souple et crémeuse. Goûte avant de saler, car le bouillon et le parmesan le sont déjà."
+        },
+        {
+          "title": "Assemble sans écraser",
+          "text": "Ajoute délicatement les 600 g de céleri-rave rôti au sarrasin crémeux. Émiette 200 g de feta douce sur le dessus, en gardant une petite partie à table si les enfants préfèrent moins de fromage. Sers tout de suite ; si le mélange épaissit en attendant, détends-le avec 2 à 3 cuillères à soupe d’eau chaude."
         }
       ]
     },
@@ -17350,6 +18247,122 @@
       ]
     },
     {
+      "slug": "veloute-carottes-panais-pois-casses-tartines-cheddar-doux",
+      "title": "Velouté de carottes, panais et pois cassés, tartines au cheddar doux",
+      "summary": "Le plat de dimanche, c'est un velouté doux et nourrissant, avec des pois cassés mixés très finement pour une texture rassurante. Les tartines au cheddar doux se servent à côté afin que chacun compose son bol à son rythme. Pour 2 adultes + 2 jeunes enfants. Temps : 15 min de préparation + 40 min de cuisson, soit environ 55 min.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 40,
+      "total_time_minutes": 55,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "diner",
+        "veloute",
+        "carottes",
+        "panais",
+        "pois-casses",
+        "tartines"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 2835,
+        "calories_per_serving": 709,
+        "protein_g": 124,
+        "carbs_g": 403,
+        "fat_g": 82
+      },
+      "used_in_weeks": [
+        "2026-W47"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Carottes",
+          "quantity": "600 g",
+          "calories": 246,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Panais",
+          "quantity": "500 g",
+          "calories": 375,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Pois cassés secs",
+          "quantity": "200 g",
+          "calories": 680,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Bouillon de légumes doux",
+          "quantity": "1,2 l",
+          "calories": 24,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Pain de campagne",
+          "quantity": "280 g, soit environ 8 tranches",
+          "calories": 700,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Cheddar doux râpé",
+          "quantity": "180 g",
+          "calories": 720,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d'olive",
+          "quantity": "10 g, soit 1 cuillère à soupe",
+          "calories": 90,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Thym séché, muscade douce, sel fin et poivre doux",
+          "quantity": "au goût",
+          "calories": 0,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Rincer et préparer",
+          "text": "Rince soigneusement 200 g de pois cassés secs dans une passoire. Épluche puis coupe 600 g de carottes et 500 g de panais en petits dés réguliers : ils cuiront plus vite et mixeront sans morceaux."
+        },
+        {
+          "title": "Démarrer en douceur",
+          "text": "Chauffe 10 g d'huile d'olive dans une grande casserole à feu moyen. Ajoute les 600 g de carottes, les 500 g de panais, les 200 g de pois cassés rincés, 1 cuillère à café de thym séché et une petite pincée de muscade douce. Remue 2 minutes avec les 10 g d'huile d'olive, sans laisser colorer les légumes."
+        },
+        {
+          "title": "Cuire jusqu'à ce que tout soit fondant",
+          "text": "Verse 1,2 l de bouillon de légumes doux sur les 600 g de carottes, les 500 g de panais et les 200 g de pois cassés. Porte à frémissement, couvre à moitié et cuis 35 à 40 minutes à feu doux. Remue une ou deux fois : les 200 g de pois cassés doivent s'écraser facilement entre deux doigts. Ajoute 100 ml d'eau chaude si le niveau baisse trop avant qu'ils soient tendres."
+        },
+        {
+          "title": "Gratiner les tartines",
+          "text": "Pendant les dernières minutes de cuisson, répartis les 180 g de cheddar doux râpé sur les 280 g de pain de campagne, soit environ 8 tranches. Fais gratiner les 8 tartines 6 à 8 minutes à 190 °C, jusqu'à ce que les 180 g de cheddar soient fondus et légèrement dorés. Laisse tiédir les tartines des enfants."
+        },
+        {
+          "title": "Mixer très lisse",
+          "text": "Hors du feu, mixe longuement les 600 g de carottes, les 500 g de panais, les 200 g de pois cassés et le 1,2 l de bouillon. Le velouté doit devenir parfaitement velouté ; ajoute 100 à 200 ml d'eau chaude s'il paraît trop épais, puis assaisonne avec du sel fin et du poivre doux."
+        },
+        {
+          "title": "Servir simplement",
+          "text": "Répartis le velouté de 600 g de carottes, 500 g de panais et 200 g de pois cassés dans deux grands bols et deux petits bols. Sers les 8 tartines au cheddar doux à côté : deux par adulte, une par enfant, puis garde les deux dernières pour compléter selon la faim."
+        }
+      ]
+    },
+    {
       "slug": "veloute-carottes-pommes-terre-lentilles-corail-tartines-comte",
       "title": "Velouté de carottes, pommes de terre et lentilles corail, tartines au comté",
       "summary": "Le plat de dimanche, c'est un velouté doux de carottes, pommes de terre et lentilles corail, accompagné de tartines au comté gratiné. Les lentilles cuisent avec les légumes et les tartines se préparent pendant que la soupe mijote. Pour 2 adultes + 2 jeunes enfants. Temps : 12 min de préparation + 23 min de cuisson et finition, soit environ 35 min, avec les tartines préparées pendant la cuisson du velouté. Prévoir quelques minutes supplémentaires si les légumes ne sont pas encore fondants.",
@@ -18555,6 +19568,121 @@
         {
           "title": "Rouler et servir",
           "text": "Replie les côtés de chaque tortilla sur sa garniture, puis roule les 8 wraps sans trop serrer. Coupe les 8 wraps en deux pour les adultes ; pour les enfants, coupe chaque portion en deux ou propose séparément une tortilla, du mélange de 350 g de carottes et 180 g de maïs, et des morceaux d'œuf. Sers dès que les 8 wraps sont roulés pour qu'ils restent souples."
+        }
+      ]
+    },
+    {
+      "slug": "wraps-houmous-doux-carottes-roties-pomme-feta",
+      "title": "Wraps de houmous doux, carottes rôties, pomme et feta",
+      "summary": "Le déjeuner flexible du samedi : des wraps tièdes et doux, garnis de carottes rôties, de houmous sans ail cru, de pomme croquante et de feta. Les enfants peuvent manger chaque élément séparément ou recevoir le wrap coupé en petits rouleaux.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "lunch"
+      ],
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 20,
+      "total_time_minutes": 35,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "dejeuner",
+        "wraps",
+        "rapide"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 3035,
+        "calories_per_serving": 759,
+        "protein_g": 91,
+        "carbs_g": 379,
+        "fat_g": 128
+      },
+      "used_in_weeks": [
+        "2026-W47"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Grandes tortillas de blé nature",
+          "quantity": "8, soit environ 480 g",
+          "calories": 1390,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Houmous doux sans ail cru",
+          "quantity": "260 g",
+          "calories": 625,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Carottes",
+          "quantity": "600 g",
+          "calories": 245,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Pommes croquantes",
+          "quantity": "300 g",
+          "calories": 155,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Feta douce",
+          "quantity": "180 g",
+          "calories": 475,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Yaourt grec nature",
+          "quantity": "120 g",
+          "calories": 145,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d'olive",
+          "quantity": "15 ml",
+          "calories": 135,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Jus de citron",
+          "quantity": "15 ml",
+          "calories": 4,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Paprika doux, thym séché, sel fin et poivre doux",
+          "quantity": "selon goût",
+          "calories": 0,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Rôtir les carottes",
+          "text": "Préchauffe le four à 200 °C. Épluche les 600 g de carottes, coupe-les en petits bâtonnets de 5 cm, puis mélange-les avec les 15 ml d'huile d'olive, 1 cuillère à café de paprika doux, 1/2 cuillère à café de thym séché et une petite pincée de sel. Étale les 600 g de carottes sur une plaque et enfourne 18 à 20 minutes, jusqu'à ce qu'elles soient tendres et légèrement dorées."
+        },
+        {
+          "title": "Préparer la sauce douce",
+          "text": "Mélange les 260 g de houmous doux sans ail cru, les 120 g de yaourt grec nature et les 15 ml de jus de citron. Poivre légèrement. La sauce doit être souple ; ajoute 1 cuillère à soupe d'eau si les 260 g de houmous sont trop fermes à étaler."
+        },
+        {
+          "title": "Préparer les garnitures fraîches",
+          "text": "Lave les 300 g de pommes, retire les trognons et coupe-les en fines allumettes. Émiette les 180 g de feta douce. Laisse les 300 g de pommes et les 180 g de feta dans deux petits bols : les enfants pourront choisir leur garniture."
+        },
+        {
+          "title": "Assouplir les tortillas",
+          "text": "Réchauffe les 8 grandes tortillas de blé 20 secondes au micro-ondes sous un linge légèrement humide, ou 30 secondes par face dans une poêle sèche. Cette étape évite que les 8 tortillas se fendent au moment de les rouler."
+        },
+        {
+          "title": "Garnir et rouler",
+          "text": "Étale environ 45 à 50 g de sauce au houmous sur chaque tortilla. Répartis les 600 g de carottes rôties, les 300 g de pomme et les 180 g de feta douce sur les 8 tortillas, puis roule-les sans trop serrer. Coupe les 8 wraps en deux ; pour les enfants, coupe chaque moitié en deux ou propose une tortilla avec les garnitures séparées."
         }
       ]
     },

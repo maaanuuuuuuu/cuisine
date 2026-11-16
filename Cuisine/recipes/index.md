@@ -195,6 +195,19 @@
 - [[tartines-houmous-doux-carottes-oeufs-durs|Tartines de houmous doux, carottes râpées et œufs durs]]
 - [[veloute-poireaux-carottes-lentilles-corail-tartines-comte|Velouté de poireaux, carottes et lentilles corail, tartines au comté]]
 
+## Semaine 2026-W47
+
+- [[coquillettes-cremeuses-brocoli-haricots-blancs-cheddar-doux|Coquillettes crémeuses au brocoli, haricots blancs et cheddar doux]]
+- [[sarrasin-cremeux-champignons-celeri-rave-roti-feta|Sarrasin crémeux aux champignons, céleri-rave rôti et feta douce]]
+- [[quesadillas-douces-haricots-rouges-mais-carottes-mozzarella|Quesadillas douces aux haricots rouges, maïs, carottes et mozzarella]]
+- [[gnocchis-pesto-doux-brocoli-mozzarella|Gnocchis au pesto doux, brocoli et mozzarella]]
+- [[gratin-pommes-terre-precuites-poireaux-lentilles-corail-comte|Gratin de pommes de terre précuites, poireaux, lentilles corail et comté]]
+- [[oeufs-cocotte-epinards-champignons-comte-mouillettes|Œufs cocotte aux épinards, champignons et comté, mouillettes]]
+- [[wraps-houmous-doux-carottes-roties-pomme-feta|Wraps de houmous doux, carottes rôties, pomme et feta]]
+- [[flatbreads-poireaux-champignons-mozzarella|Flatbreads aux poireaux fondants, champignons et mozzarella]]
+- [[salade-quinoa-betterave-poire-haricots-blancs-chevre-frais|Salade de quinoa, betterave, poire, haricots blancs et chèvre frais]]
+- [[veloute-carottes-panais-pois-casses-tartines-cheddar-doux|Velouté de carottes, panais et pois cassés, tartines au cheddar doux]]
+
 ## Variantes remplacées dans la semaine 2026-W38
 
 - [[gratin-brocoli-carottes-haricots-blancs-ricotta-comte|Gratin de brocoli, carottes, haricots blancs, ricotta et comté]]
