@@ -1,5 +1,18 @@
 # Index des recettes
 
+## Semaine 2026-W48
+
+- [[butternut-farcie-lentilles-champignons-feta|Butternut farcie aux lentilles, champignons et feta]]
+- [[couscous-vegetarien-carottes-navets-pois-chiches|Couscous végétarien aux carottes, navets et pois chiches]]
+- [[croques-comte-carottes-rapees-salade-douce|Croques au comté, carottes râpées et salade douce]]
+- [[curry-doux-chou-fleur-pois-chiches-lait-coco|Curry doux de chou-fleur et pois chiches au lait de coco]]
+- [[gaufres-patate-douce-poireaux-creme|Gaufres salées de patate douce, poireaux à la crème]]
+- [[gratin-pommes-terre-brocoli-haricots-blancs-cheddar|Gratin de pommes de terre, brocoli et haricots blancs au cheddar doux]]
+- [[parmentier-lentilles-champignons-carottes|Parmentier de lentilles aux champignons et carottes]]
+- [[pizza-tomate-potimarron-champignons-mozzarella|Pizza tomate au potimarron, champignons et mozzarella]]
+- [[quenelles-gratinees-tomate-mozzarella|Quenelles gratinées à la tomate et mozzarella]]
+- [[risotto-poireaux-champignons-comte|Risotto crémeux aux poireaux, champignons et comté]]
+
 ## Semaine 2026-W46
 
 - [[croques-epinards-mozzarella-carottes-rapees|Croques moelleux aux épinards, mozzarella et carottes râpées]]

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-16",
+  "updated_at": "2026-11-23",
   "recipes": [
     {
       "slug": "assiettes-melon-mozzarella-tomates-pain-grille",
@@ -1088,6 +1088,234 @@
       ]
     },
     {
+      "slug": "butternut-farcie-lentilles-champignons-feta",
+      "title": "Butternut farcie aux lentilles, champignons et feta",
+      "summary": "Le dîner du mardi : une courge rôtie presque toute seule au four, garnie de lentilles déjà cuites, de champignons doux et de feta. Pour couper la butternut sans forcer, la poser sur un torchon stable, retirer les deux extrémités puis la fendre dans la longueur avec un couteau bien aiguisé ; un adulte s’en charge.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 20,
+      "cook_time_minutes": 50,
+      "total_time_minutes": 70,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "four",
+        "lentilles",
+        "automne"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 2210,
+        "calories_per_serving": 553,
+        "protein_g": 89,
+        "carbs_g": 254,
+        "fat_g": 95
+      },
+      "used_in_weeks": [
+        "2026-W48"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Butternut",
+          "quantity": "1,2 kg",
+          "calories": 540,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Lentilles vertes cuites, égouttées",
+          "quantity": "400 g",
+          "calories": 420,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Champignons de Paris",
+          "quantity": "350 g",
+          "calories": 80,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Feta",
+          "quantity": "180 g",
+          "calories": 475,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Crème fraîche entière",
+          "quantity": "150 g",
+          "calories": 450,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Comté râpé",
+          "quantity": "80 g",
+          "calories": 330,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "2 c. à soupe",
+          "calories": 240,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Thym séché, paprika doux, sel et poivre",
+          "quantity": "selon le goût",
+          "calories": 15,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Lance la cuisson de la courge",
+          "text": "Préchauffe le four à 190 °C. Coupe 1,2 kg de butternut en deux dans la longueur, enlève les graines, puis badigeonne les faces coupées avec 1 cuillère à soupe d’huile d’olive. Pose les deux moitiés face coupée vers le bas sur une plaque et cuis-les 35 minutes : la pointe d’un couteau doit traverser la chair presque sans résistance."
+        },
+        {
+          "title": "Prépare la garniture",
+          "text": "Pendant ce temps, coupe 350 g de champignons en petits dés. Fais-les cuire 8 minutes dans 1 cuillère à soupe d’huile d’olive avec 1 cuillère à café de thym séché et 1/2 cuillère à café de paprika doux, jusqu’à ce qu’ils aient rendu leur eau. Ajoute 400 g de lentilles vertes cuites et égouttées puis 150 g de crème fraîche ; chauffe 3 minutes. Sale peu et poivre doucement."
+        },
+        {
+          "title": "Farcis les moitiés",
+          "text": "Sors les 1,2 kg de butternut du four et retourne-les avec précaution. Creuse légèrement chaque moitié à la cuillère en gardant une bordure de chair d’environ 1 cm, puis mélange la chair prélevée à la garniture de lentilles. Répartis la garniture dans les deux moitiés."
+        },
+        {
+          "title": "Gratine",
+          "text": "Émiette 180 g de feta sur la garniture, puis parsème 80 g de comté râpé. Remets les butternuts farcies au four 12 à 15 minutes à 190 °C, jusqu’à ce que le fromage soit fondu et doré. Si le dessus colore trop vite, couvre légèrement de papier cuisson."
+        },
+        {
+          "title": "Sers",
+          "text": "Laisse reposer les deux moitiés 5 minutes. Coupe chaque moitié en deux pour obtenir 4 portions ; les enfants peuvent manger la chair à la cuillère directement dans leur quartier de courge."
+        }
+      ]
+    },
+    {
+      "slug": "chili-sin-carne-doux-fume-riz",
+      "title": "Chili sin carne doux et fumé, riz",
+      "summary": "Un chili doux aux haricots rouges, carottes et maïs, parfumé au paprika fumé et servi avec du riz. Avant de commencer : choisis du paprika fumé doux, sans piment. Les poids des haricots et du maïs sont égouttés. Râpe les carottes si tu veux une cuisson particulièrement rapide. Pour 2 adultes + 2 jeunes enfants. Préparation : 15 min ; cuisson : 20 min ; total estimé : 35 min.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 20,
+      "total_time_minutes": 35,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "automne"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 2019,
+        "calories_per_serving": 505,
+        "protein_g": 67.4,
+        "carbs_g": 347.1,
+        "fat_g": 23.3
+      },
+      "used_in_weeks": [
+        "2026-W47"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Haricots rouges cuits",
+          "quantity": "500 g (poids égoutté)",
+          "calories": 550,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Carottes",
+          "quantity": "400 g",
+          "calories": 160,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Maïs en conserve",
+          "quantity": "150 g (poids égoutté)",
+          "calories": 135,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Tomates concassées",
+          "quantity": "600 g",
+          "calories": 150,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Riz",
+          "quantity": "250 g",
+          "calories": 888,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d'olive",
+          "quantity": "15 ml",
+          "calories": 124,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Cumin moulu",
+          "quantity": "2 g",
+          "calories": 6,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Paprika fumé doux",
+          "quantity": "2 g",
+          "calories": 6,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Sel",
+          "quantity": "2 g",
+          "calories": 0,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Eau",
+          "quantity": "150 ml (pour la sauce, hors cuisson du riz)",
+          "calories": 0,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prépare",
+          "text": "Rince et égoutte 500 g de haricots rouges et 150 g de maïs. Râpe grossièrement 400 g de carottes ou coupe-les en dés de 5 mm."
+        },
+        {
+          "title": "Démarre le chili",
+          "text": "Chauffe 15 ml d’huile dans une sauteuse et fais revenir les 400 g de carottes pendant 4 minutes. Ajoute 2 g de cumin et 2 g de paprika fumé doux, puis remue 30 secondes."
+        },
+        {
+          "title": "Fais mijoter",
+          "text": "Ajoute 600 g de tomates concassées, les 500 g de haricots, les 150 g de maïs, 150 ml d’eau et jusqu’à 2 g de sel. Couvre à moitié et laisse mijoter 15 à 20 minutes ; les carottes doivent être tendres et la sauce épaisse. Ajoute un peu d’eau si elle accroche."
+        },
+        {
+          "title": "Cuis le riz",
+          "text": "Pendant que le chili mijote, fais cuire 250 g de riz dans une casserole d’eau selon le paquet, puis égoutte."
+        },
+        {
+          "title": "Sers",
+          "text": "Répartis le riz et le chili. Écrase légèrement les haricots dans la sauce des portions enfants si nécessaire ; le paprika doit parfumer sans piquer."
+        }
+      ]
+    },
+    {
       "slug": "clafoutis-sale-tomates-mais-emmental",
       "title": "Clafoutis salé tomates, maïs et emmental",
       "summary": "Le plat de vendredi, c'est un clafoutis salé familial aux œufs, tomates cerises, maïs doux et emmental. Il se prépare comme une pâte à crêpes épaisse, cuit au four dans un plat unique, et donne un centre pris mais encore moelleux, facile à servir avec des crudités ou une salade.",
@@ -1309,6 +1537,230 @@
         {
           "title": "Enrober et servir",
           "text": "Ajoute les 360 g de coquillettes cuites et les 500 g de brocoli tendre dans la sauce. Mélange délicatement pendant 1 minute ; détends avec les 150 ml d'eau de cuisson réservée si nécessaire pour garder une sauce souple. Répartis dans les assiettes et propose les 40 g de cheddar doux râpé restants à part."
+        }
+      ]
+    },
+    {
+      "slug": "couscous-vegetarien-carottes-navets-pois-chiches",
+      "title": "Couscous végétarien aux carottes, navets et pois chiches",
+      "summary": "Le plat du dimanche, c'était un couscous doux et généreux, où les navets fondants et les pois chiches restent bien identifiables pour les enfants. Conseil : coupe les carottes et les navets en petits dés réguliers ; ils cuisent ainsi sans devenir une purée. Les raisins secs sont facultatifs et peuvent être servis à part.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "lunch"
+      ],
+      "prep_time_minutes": 20,
+      "cook_time_minutes": 20,
+      "total_time_minutes": 40,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "couscous",
+        "pois-chiches"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 2890,
+        "calories_per_serving": 720,
+        "protein_g": 92,
+        "carbs_g": 500,
+        "fat_g": 47
+      },
+      "used_in_weeks": [
+        "2026-W48"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Semoule moyenne",
+          "quantity": "350 g",
+          "calories": 1260,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Carottes",
+          "quantity": "400 g",
+          "calories": 165,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Navets",
+          "quantity": "350 g",
+          "calories": 100,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Courgette",
+          "quantity": "300 g",
+          "calories": 50,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Pois chiches cuits, égouttés",
+          "quantity": "480 g",
+          "calories": 720,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Tomates concassées",
+          "quantity": "400 g",
+          "calories": 80,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d'olive",
+          "quantity": "2 c. à soupe (30 ml)",
+          "calories": 270,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Raisins secs, facultatifs",
+          "quantity": "80 g",
+          "calories": 240,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Bouillon de légumes, cumin, paprika doux, sel et poivre",
+          "quantity": "au goût",
+          "calories": 15,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prépare les légumes",
+          "text": "Épluche et coupe les 400 g de carottes et les 350 g de navets en petits dés de 1 cm. Lave les 300 g de courgette et coupe-les en demi-rondelles. Rince et égoutte les 480 g de pois chiches cuits."
+        },
+        {
+          "title": "Fais mijoter la base douce",
+          "text": "Chauffe 2 c. à soupe d'huile d'olive dans une grande cocotte. Ajoute les 400 g de carottes, les 350 g de navets, les 300 g de courgette, 1 c. à café de cumin et 1 c. à café de paprika doux. Mélange 2 minutes, puis ajoute les 400 g de tomates concassées et 350 ml de bouillon de légumes. Couvre et laisse cuire 15 minutes à feu doux : les carottes et les navets doivent se laisser traverser par la pointe d'un couteau."
+        },
+        {
+          "title": "Ajoute les pois chiches",
+          "text": "Incorpore les 480 g de pois chiches cuits dans la cocotte et prolonge la cuisson 5 minutes. Goûte, puis ajoute un peu de sel et de poivre. Si la sauce épaissit trop, verse 2 à 3 c. à soupe d'eau chaude ; elle doit enrober les légumes sans les noyer."
+        },
+        {
+          "title": "Gonfle la semoule",
+          "text": "Verse les 350 g de semoule moyenne dans un grand saladier avec une pincée de sel. Couvre les 350 g de semoule avec 400 ml d'eau bouillante ou de bouillon, pose une assiette dessus et attends 5 minutes. Égrène la semoule avec une fourchette. Ajoute les 80 g de raisins secs seulement pour les personnes qui les apprécient."
+        },
+        {
+          "title": "Sers sans mélanger de force",
+          "text": "Répartis la semoule, les légumes et les pois chiches dans les assiettes. Propose un peu de bouillon tomate à côté : les enfants peuvent garder les éléments séparés tout en profitant de la sauce douce."
+        }
+      ]
+    },
+    {
+      "slug": "croques-comte-carottes-rapees-salade-douce",
+      "title": "Croques au comté, carottes râpées et salade douce",
+      "summary": "Le dîner du mercredi : des croques très rapides, garnis de comté fondant, avec une carotte râpée et une salade assaisonnée tout simplement. Garder la carotte à part est pratique pour les enfants qui préfèrent les éléments séparés.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 10,
+      "cook_time_minutes": 10,
+      "total_time_minutes": 20,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "express",
+        "mercredi"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 2105,
+        "calories_per_serving": 526,
+        "protein_g": 89,
+        "carbs_g": 235,
+        "fat_g": 91
+      },
+      "used_in_weeks": [
+        "2026-W48"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Pain de mie complet",
+          "quantity": "12 tranches (environ 420 g)",
+          "calories": 1030,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Comté râpé",
+          "quantity": "180 g",
+          "calories": 750,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Carottes",
+          "quantity": "300 g",
+          "calories": 120,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Salade verte",
+          "quantity": "120 g",
+          "calories": 20,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Yaourt nature",
+          "quantity": "125 g",
+          "calories": 80,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d'olive",
+          "quantity": "1 c. à soupe (10 ml)",
+          "calories": 90,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Moutarde douce",
+          "quantity": "1 c. à café (5 g)",
+          "calories": 10,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Jus de citron",
+          "quantity": "1 c. à soupe (15 ml)",
+          "calories": 5,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Total pour le plat",
+          "quantity": "",
+          "calories": 2105,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prépare la garniture",
+          "text": "Répartis les 180 g de comté râpé entre 6 tranches de pain de mie complet. Referme chaque croque avec les 6 autres tranches de pain de mie complet et presse légèrement."
+        },
+        {
+          "title": "Fais dorer les croques",
+          "text": "Fais cuire les 6 croques dans un appareil à croques ou dans une grande poêle antiadhésive, 4 à 5 minutes de chaque côté à feu moyen. Le pain doit être doré et les 180 g de comté bien fondants ; procède en deux fournées si nécessaire."
+        },
+        {
+          "title": "Râpe et assaisonne",
+          "text": "Râpe les 300 g de carottes dans un saladier. Mélange les 125 g de yaourt nature, la cuillère à café de moutarde douce et la cuillère à soupe de jus de citron, puis garde cette sauce douce à côté des carottes pour que chacun se serve."
+        },
+        {
+          "title": "Termine la salade",
+          "text": "Mélange les 120 g de salade verte avec la cuillère à soupe d'huile d'olive et une petite pincée de sel. Sers les croques chauds avec les carottes râpées et la salade."
         }
       ]
     },
@@ -1799,6 +2251,120 @@
         {
           "title": "Servir simplement",
           "text": "Coupe les 4 croques tomate-mozzarella en deux ou en triangles, puis sers-les avec la salade préparée avec 350 g de concombre, 100 g de tomates, 125 g de yaourt nature et 15 ml de jus de citron. Pour les jeunes enfants, laisse tiédir les morceaux contenant les 250 g de mozzarella fondue quelques minutes afin que le fromage ne soit pas trop chaud."
+        }
+      ]
+    },
+    {
+      "slug": "curry-doux-chou-fleur-pois-chiches-lait-coco",
+      "title": "Curry doux de chou-fleur et pois chiches au lait de coco",
+      "summary": "Un curry doux et crémeux, prêt avec des pois chiches en bocal et servi avec du riz. Avant de commencer : utilise une poudre de curry doux, sans piment, et garde le lait de coco entier pour une sauce ronde qui plaît aux enfants. Les fleurettes peuvent être petites pour cuire sans surveillance particulière. Pour 2 adultes + 2 jeunes enfants. Préparation : 15 min ; cuisson : 20 min ; total estimé : 35 min.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 20,
+      "total_time_minutes": 35,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "automne",
+        "sans-piment"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 2390,
+        "calories_per_serving": 598,
+        "protein_g": 64,
+        "carbs_g": 350,
+        "fat_g": 73
+      },
+      "used_in_weeks": [
+        "2026-W48"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Riz basmati",
+          "quantity": "250 g",
+          "calories": 890,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Chou-fleur",
+          "quantity": "800 g",
+          "calories": 200,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Pois chiches cuits",
+          "quantity": "500 g (poids égoutté)",
+          "calories": 750,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Lait de coco",
+          "quantity": "400 ml",
+          "calories": 680,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Concentré de tomate",
+          "quantity": "30 g",
+          "calories": 25,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d'olive",
+          "quantity": "10 ml",
+          "calories": 82,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Curry doux",
+          "quantity": "6 g",
+          "calories": 20,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Jus de citron",
+          "quantity": "15 ml",
+          "calories": 4,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Sel",
+          "quantity": "2 g",
+          "calories": 0,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prépare le chou-fleur et le riz",
+          "text": "Détaille 800 g de chou-fleur en petites fleurettes régulières, rince 500 g de pois chiches égouttés et lance 250 g de riz basmati dans une casserole d'eau selon le temps indiqué sur le paquet."
+        },
+        {
+          "title": "Parfume doucement",
+          "text": "Chauffe 10 ml d'huile d'olive dans une grande sauteuse. Ajoute 6 g de curry doux et 30 g de concentré de tomate, puis remue pendant 30 secondes à feu doux afin que les épices ne brûlent pas."
+        },
+        {
+          "title": "Mijote le curry",
+          "text": "Verse 400 ml de lait de coco et 150 ml d'eau dans la sauteuse. Ajoute les 800 g de chou-fleur et 2 g de sel, couvre et laisse cuire 12 minutes à feu moyen-doux. Les fleurettes doivent commencer à s'écraser facilement sous la pointe d'un couteau."
+        },
+        {
+          "title": "Ajoute les pois chiches",
+          "text": "Incorpore les 500 g de pois chiches dans la sauce et poursuis la cuisson 6 à 8 minutes sans couvercle. Ajoute 15 ml de jus de citron à la fin ; si la sauce épaissit trop, détends-la avec 2 à 3 cuillères à soupe d'eau."
+        },
+        {
+          "title": "Sers",
+          "text": "Égoutte les 250 g de riz basmati et répartis-le avec le curry. Écrase quelques pois chiches et fleurettes dans les portions enfants si une texture plus fondante les aide."
         }
       ]
     },
@@ -2947,6 +3513,125 @@
       ]
     },
     {
+      "slug": "galettes-pommes-terre-poireaux-comte-yaourt",
+      "title": "Galettes de pommes de terre, poireaux et comté, sauce au yaourt",
+      "summary": "De petites galettes dorées de pommes de terre et poireaux, avec du comté et une sauce au yaourt. Avant de commencer : râpe les pommes de terre finement et presse-les dans un torchon. Forme des galettes de moins de 1 cm d’épaisseur pour cuire le cœur. Deux grandes poêles permettent de limiter les fournées. Pour 2 adultes + 2 jeunes enfants. Préparation : 25 min ; cuisson : 20 min ; total estimé : 45 min.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "lunch"
+      ],
+      "prep_time_minutes": 25,
+      "cook_time_minutes": 20,
+      "total_time_minutes": 45,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "automne"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 1761,
+        "calories_per_serving": 440,
+        "protein_g": 72.7,
+        "carbs_g": 186.3,
+        "fat_g": 80
+      },
+      "used_in_weeks": [
+        "2026-W47"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Pommes de terre",
+          "quantity": "700 g",
+          "calories": 539,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Poireaux",
+          "quantity": "350 g",
+          "calories": 105,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Comté",
+          "quantity": "100 g",
+          "calories": 410,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Œufs",
+          "quantity": "2 pièces",
+          "calories": 150,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Farine de blé",
+          "quantity": "50 g",
+          "calories": 175,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Yaourt nature",
+          "quantity": "200 g",
+          "calories": 120,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Citron",
+          "quantity": "1 pièce",
+          "calories": 15,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d'olive",
+          "quantity": "30 ml",
+          "calories": 247,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Sel",
+          "quantity": "2 g",
+          "calories": 0,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Eau",
+          "quantity": "40 ml (du robinet)",
+          "calories": 0,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Attendris les poireaux",
+          "text": "Lave et émince très finement 350 g de poireaux. Fais-les fondre avec 5 ml d’huile et 40 ml d’eau pendant 10 à 12 minutes, à couvert puis à découvert pour évaporer le liquide. Laisse tiédir."
+        },
+        {
+          "title": "Prépare les pommes de terre",
+          "text": "Pendant ce temps, épluche 700 g de pommes de terre puis râpe-les finement. Presse fortement dans un torchon propre pour enlever l’eau ; râpe 100 g de comté."
+        },
+        {
+          "title": "Mélange",
+          "text": "Réunis les pommes de terre râpées issues des 700 g, les 350 g de poireaux cuits, 100 g de comté, 2 œufs, 50 g de farine et jusqu’à 2 g de sel. Mélange pour obtenir une pâte qui se tient."
+        },
+        {
+          "title": "Dore les galettes",
+          "text": "Chauffe une partie des 25 ml d’huile restants dans deux poêles. Dépose environ 12 petites galettes, en plusieurs fournées si nécessaire, et aplatis-les à 8 mm. Cuis à feu moyen-doux 5 à 6 minutes de chaque côté ; le centre doit être tendre, sans pomme de terre croquante. Couvre 2 minutes si elles colorent trop vite et garde les premières au chaud."
+        },
+        {
+          "title": "Prépare la sauce",
+          "text": "Mélange 200 g de yaourt avec 1 cuillère à café du jus du citron, puis ajuste doucement selon les goûts. Sers la sauce avec les galettes et les quartiers du citron restant."
+        }
+      ]
+    },
+    {
       "slug": "galettes-semoule-mais-fromage-frais-concombre",
       "title": "Galettes de semoule, maïs et fromage frais, salade de concombre",
       "summary": "Le déjeuner de mercredi, c'était des galettes de semoule, maïs et fromage frais, pensées pour être rapides à faire, faciles à réchauffer et douces pour toute la famille. La semoule précuite donne une base moelleuse, les œufs et la farine aident les galettes à bien se tenir, et la salade de concombre au yaourt reste servie à part pour garder de la fraîcheur.",
@@ -3208,6 +3893,126 @@
       ]
     },
     {
+      "slug": "gaufres-patate-douce-poireaux-creme",
+      "title": "Gaufres salées de patate douce, poireaux à la crème",
+      "summary": "Le déjeuner de samedi, c'était : des gaufres tendres de patate douce avec des poireaux fondants à la crème. Pour éviter le résultat un peu sec déjà rencontré, la purée de patate douce est mélangée encore tiède avec 300 ml de lait et la pâte doit rester épaisse mais coulante. Si elle épaissit en attendant une fournée, ajoute 1 à 2 cuillères à soupe de lait. Sans appareil à gaufres, cuis la même pâte en petits pancakes dans une poêle légèrement huilée. Pour 2 adultes + 2 jeunes enfants. Préparation : 25 min ; cuisson : 20 min ; total estimé : 45 min.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "lunch"
+      ],
+      "prep_time_minutes": 25,
+      "cook_time_minutes": 20,
+      "total_time_minutes": 45,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "automne",
+        "gaufres"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 2431,
+        "calories_per_serving": 608,
+        "protein_g": 91,
+        "carbs_g": 267,
+        "fat_g": 112
+      },
+      "used_in_weeks": [
+        "2026-W48"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Patate douce",
+          "quantity": "600 g",
+          "calories": 516,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Poireaux",
+          "quantity": "400 g",
+          "calories": 120,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Œufs",
+          "quantity": "3 pièces",
+          "calories": 225,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Farine de blé",
+          "quantity": "180 g",
+          "calories": 630,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Lait demi-écrémé",
+          "quantity": "300 ml",
+          "calories": 141,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Crème fraîche entière",
+          "quantity": "150 g",
+          "calories": 450,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Comté râpé",
+          "quantity": "80 g",
+          "calories": 328,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d'olive",
+          "quantity": "10 ml",
+          "calories": 82,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Levure chimique",
+          "quantity": "11 g",
+          "calories": 10,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Sel doux, poivre et muscade",
+          "quantity": "au goût",
+          "calories": 0,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Cuire la patate douce",
+          "text": "Épluche et coupe 600 g de patate douce en petits cubes. Fais cuire les 600 g à la vapeur ou dans une casserole d'eau pendant 12 à 15 minutes, jusqu'à ce qu'ils s'écrasent facilement. Égoutte-les bien puis réduis-les en purée lisse encore tiède."
+        },
+        {
+          "title": "Fondre les poireaux",
+          "text": "Pendant la cuisson, lave et émince finement 400 g de poireaux. Fais chauffer 5 ml d'huile d'olive, ajoute les 400 g de poireaux avec 3 cuillères à soupe d'eau, couvre et cuis 10 minutes à feu doux. Incorpore 150 g de crème fraîche, une pincée de muscade et un peu de sel ; laisse épaissir 3 minutes sans faire bouillir fort. Garde les poireaux chauds."
+        },
+        {
+          "title": "Faire la pâte souple",
+          "text": "Dans un grand saladier, fouette 3 œufs avec 300 ml de lait. Ajoute la purée issue des 600 g de patate douce, 180 g de farine, 11 g de levure chimique, les 80 g de comté râpé, un peu de sel et de poivre. Mélange sans insister : la pâte doit tomber lentement de la cuillère. Si elle paraît compacte, ajoute 15 à 30 ml de lait."
+        },
+        {
+          "title": "Cuire les gaufres",
+          "text": "Préchauffe l'appareil à gaufres et huile très légèrement les plaques avec les 5 ml d'huile restants. Dépose environ 3 cuillères à soupe de pâte par empreinte et cuis 4 à 5 minutes, jusqu'à ce que les gaufres soient dorées dehors et encore moelleuses au centre. Reprends la pâte entre chaque fournée ; ajoute 1 cuillère à soupe de lait si elle a épaissi."
+        },
+        {
+          "title": "Servir sans attendre",
+          "text": "Répartis les gaufres chaudes et les 400 g de poireaux à la crème dans les assiettes. Les enfants peuvent recevoir les poireaux à côté pour garder la gaufre facile à prendre en main."
+        }
+      ]
+    },
+    {
       "slug": "gnocchis-pesto-doux-brocoli-mozzarella",
       "title": "Gnocchis au pesto doux, brocoli et mozzarella",
       "summary": "Le dîner du mercredi, c'est un plat express et réconfortant : des gnocchis dorés, du brocoli bien tendre et une mozzarella fondante, liés par un pesto doux sans ail cru.",
@@ -3386,6 +4191,113 @@
         {
           "title": "Enrober et servir aussitôt",
           "text": "Ajoute les 750 g de gnocchis cuits et égouttés à la sauce aux 600 g d’épinards et 200 g de fromage frais. Mélange délicatement à feu doux pendant 1 minute. Si la sauce épaissit trop, ajoute le reste des 150 ml d’eau de cuisson réservés, une cuillère à soupe à la fois, sans forcément tout utiliser. Sers dès que les gnocchis sont bien enrobés et laisse tiédir les petites portions quelques instants."
+        }
+      ]
+    },
+    {
+      "slug": "gnocchis-potimarron-beurre-sauge",
+      "title": "Gnocchis dorés au potimarron et au beurre de sauge",
+      "summary": "Des gnocchis dorés, du potimarron rôti et un beurre de sauge qui enrobe le tout, avec un peu de comté. Avant de commencer : utilise des gnocchis frais à poêler et coupe le potimarron en dés de 1,5 cm. Vérifie le mode de cuisson des gnocchis choisis ; s’ils nécessitent une précuisson à l’eau, fais-la avant de les dorer. Pour 2 adultes + 2 jeunes enfants. Préparation : 15 min ; cuisson : 25 min ; total estimé : 40 min.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 25,
+      "total_time_minutes": 40,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "automne"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 1959,
+        "calories_per_serving": 490,
+        "protein_g": 51.4,
+        "carbs_g": 280.3,
+        "fat_g": 67.8
+      },
+      "used_in_weeks": [
+        "2026-W47"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Gnocchis frais à poêler",
+          "quantity": "700 g",
+          "calories": 1120,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Potimarron",
+          "quantity": "700 g (chair préparée)",
+          "calories": 245,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Beurre",
+          "quantity": "30 g",
+          "calories": 222,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Sauge fraîche",
+          "quantity": "4 g",
+          "calories": 2,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Comté",
+          "quantity": "60 g",
+          "calories": 246,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d'olive",
+          "quantity": "15 ml",
+          "calories": 124,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Sel",
+          "quantity": "2 g",
+          "calories": 0,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Eau",
+          "quantity": "80 ml (du robinet)",
+          "calories": 0,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Rôtis le potimarron",
+          "text": "Préchauffe le four à 210 °C. Coupe 700 g de chair de potimarron en dés de 1,5 cm. Mélange avec 10 ml d’huile et 1 g de sel, étale sur une plaque puis cuis 25 minutes, en remuant à mi-cuisson. Les dés doivent être tendres."
+        },
+        {
+          "title": "Dore les gnocchis",
+          "text": "Pendant les 10 à 12 dernières minutes au four, chauffe les 5 ml d’huile restants et 10 g de beurre dans une grande sauteuse. Ajoute 700 g de gnocchis à poêler et cuis selon leur paquet, en remuant régulièrement jusqu’à ce qu’ils soient dorés et tendres."
+        },
+        {
+          "title": "Parfume",
+          "text": "Pousse les gnocchis sur le côté de la sauteuse. Fais fondre les 20 g de beurre restants avec 4 g de sauge finement ciselée pendant 1 minute à feu doux, sans laisser noircir."
+        },
+        {
+          "title": "Assemble",
+          "text": "Ajoute le potimarron rôti issu des 700 g de chair, 80 ml d’eau et jusqu’à 1 g de sel. Remue délicatement 1 à 2 minutes pour enrober les gnocchis et garder le plat moelleux."
+        },
+        {
+          "title": "Sers",
+          "text": "Répartis 60 g de comté râpé sur le plat chaud et sers aussitôt. Coupe les gnocchis dans les portions enfants si nécessaire."
         }
       ]
     },
@@ -5609,6 +6521,114 @@
       ]
     },
     {
+      "slug": "gratin-pommes-terre-brocoli-haricots-blancs-cheddar",
+      "title": "Gratin de pommes de terre, brocoli et haricots blancs au cheddar doux",
+      "summary": "Un gratin complet et doux, avec les pommes de terre précuites pour que le centre soit bien fondant sans prolonger inutilement la cuisson. Si le brocoli est très gros, coupe seulement les plus grandes fleurettes : les petits morceaux cuisent facilement dans le même temps.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 20,
+      "cook_time_minutes": 35,
+      "total_time_minutes": 55,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "gratin",
+        "pommes-de-terre"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 2635,
+        "calories_per_serving": 659,
+        "protein_g": 105,
+        "carbs_g": 325,
+        "fat_g": 101
+      },
+      "used_in_weeks": [
+        "2026-W48"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Pommes de terre",
+          "quantity": "1 kg",
+          "calories": 770,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Brocoli",
+          "quantity": "500 g",
+          "calories": 170,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Haricots blancs cuits, égouttés",
+          "quantity": "400 g",
+          "calories": 400,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Crème fraîche entière",
+          "quantity": "250 g",
+          "calories": 750,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Cheddar doux râpé",
+          "quantity": "220 g",
+          "calories": 880,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Moutarde douce",
+          "quantity": "1 c. à soupe",
+          "calories": 15,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Noix de muscade",
+          "quantity": "2 pincées",
+          "calories": 0,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Sel, poivre et huile d'olive",
+          "quantity": "au goût",
+          "calories": 50,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Précuis les pommes de terre",
+          "text": "Épluche puis coupe 1 kg de pommes de terre en rondelles de 4 à 5 mm. Fais-les cuire 12 minutes dans une grande casserole d'eau frémissante salée : elles doivent commencer à s'attendrir mais rester manipulables. Égoutte délicatement les 1 kg de pommes de terre."
+        },
+        {
+          "title": "Attendris le brocoli",
+          "text": "Pendant ce temps, détaille 500 g de brocoli en petites fleurettes et cuis-les 4 minutes à la vapeur ou dans l'eau bouillante. Égoutte les 500 g de brocoli : cette courte précuisson évite des tiges croquantes dans le gratin."
+        },
+        {
+          "title": "Prépare la crème",
+          "text": "Dans un saladier, mélange 250 g de crème fraîche entière, 1 cuillère à soupe de moutarde douce, 2 pincées de muscade, du sel et du poivre. Rince puis égoutte 400 g de haricots blancs cuits."
+        },
+        {
+          "title": "Monte le plat",
+          "text": "Huile légèrement un plat à gratin. Répartis la moitié des 1 kg de pommes de terre, les 500 g de brocoli et les 400 g de haricots blancs. Verse la moitié de la crème, ajoute le reste des pommes de terre et nappe avec le reste de 250 g de crème."
+        },
+        {
+          "title": "Fais gratiner",
+          "text": "Couvre le plat avec les 220 g de cheddar doux râpé. Enfourne à 190 °C pendant 25 à 30 minutes, jusqu'à ce que le fromage soit doré et que la pointe d'un couteau traverse facilement les pommes de terre. Laisse reposer 5 minutes avant de servir."
+        }
+      ]
+    },
+    {
       "slug": "gratin-quinoa-epinards-tomates-comte",
       "title": "Gratin de quinoa, épinards, tomates et comté",
       "summary": "Le plat de jeudi, c'était un gratin familial végétarien au four : du quinoa précuit pour rester tendre, des épinards et des tomates revenus pour éviter l'excès d'eau, puis une crème douce au comté qui gratine sans devenir sèche. La clé est de ne pas enfourner le quinoa cru : il doit déjà être moelleux avant le montage.",
@@ -5885,6 +6905,119 @@
       ]
     },
     {
+      "slug": "lasagnes-epinards-ricotta-tomate",
+      "title": "Lasagnes aux épinards et à la ricotta",
+      "summary": "Des lasagnes moelleuses aux épinards et à la ricotta, avec une sauce tomate et de la mozzarella gratinée. Avant de commencer : choisis des feuilles de lasagnes sans précuisson et un plat d’environ 20 × 25 cm. Égoutte les épinards après cuisson ; garde la sauce tomate assez fluide pour hydrater les pâtes. Le temps total inclut 5 minutes de repos. Pour 2 adultes + 2 jeunes enfants. Préparation : 20 min ; cuisson : 35 min ; total estimé : 60 min.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "lunch"
+      ],
+      "prep_time_minutes": 20,
+      "cook_time_minutes": 35,
+      "total_time_minutes": 60,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "automne"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 1966,
+        "calories_per_serving": 492,
+        "protein_g": 107.9,
+        "carbs_g": 195.5,
+        "fat_g": 76
+      },
+      "used_in_weeks": [
+        "2026-W47"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Feuilles de lasagnes sans précuisson",
+          "quantity": "200 g",
+          "calories": 700,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Épinards hachés surgelés",
+          "quantity": "600 g",
+          "calories": 150,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Ricotta",
+          "quantity": "250 g",
+          "calories": 400,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Passata nature",
+          "quantity": "700 g",
+          "calories": 210,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Lait demi-écrémé",
+          "quantity": "100 ml",
+          "calories": 47,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Mozzarella",
+          "quantity": "150 g",
+          "calories": 375,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d'olive",
+          "quantity": "10 ml",
+          "calories": 82,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Muscade moulue",
+          "quantity": "0,5 g",
+          "calories": 2,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Sel",
+          "quantity": "2 g",
+          "calories": 0,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prépare les épinards",
+          "text": "Préchauffe le four à 190 °C. Cuis 600 g d’épinards surgelés dans une casserole selon le paquet, généralement 8 à 12 minutes. Égoutte-les et presse-les légèrement pour éliminer l’excès d’eau."
+        },
+        {
+          "title": "Prépare les deux garnitures",
+          "text": "Mélange les épinards cuits issus des 600 g avec 250 g de ricotta, 0,5 g de muscade et 1 g de sel. Dans un autre récipient, mélange 700 g de passata avec 100 ml de lait, 10 ml d’huile et le gramme de sel restant."
+        },
+        {
+          "title": "Monte les lasagnes",
+          "text": "Verse une fine couche de sauce au fond du plat. Alterne les 200 g de feuilles de lasagnes, la garniture épinards-ricotta et la sauce tomate. Termine par de la sauce couvrant complètement les pâtes puis 150 g de mozzarella égouttée et déchirée."
+        },
+        {
+          "title": "Fais cuire",
+          "text": "Couvre le plat et enfourne 20 minutes, puis découvre et cuis encore 15 à 20 minutes. Une lame doit traverser facilement les feuilles du centre ; prolonge si elles restent fermes, avec un peu d’eau sur les bords si nécessaire."
+        },
+        {
+          "title": "Laisse reposer",
+          "text": "Attends 5 minutes avant de couper les lasagnes en parts pour que la garniture se tienne."
+        }
+      ]
+    },
+    {
       "slug": "lasagnes-vegetariennes-courgettes-carottes-epinards-ricotta-mozzarella",
       "title": "Lasagnes végétariennes courgettes, carottes, épinards, ricotta et mozzarella",
       "summary": "Le plat de jeudi, c'était une lasagne végétarienne familiale, douce et complète : une sauce tomate aux courgettes, carottes, épinards et lentilles corail, des feuilles de lasagnes bien nappées, puis une couche crémeuse de ricotta et de mozzarella gratinée. Le plat reste dans l'esprit du jeudi, un repas au four généreux, mais avec une vraie lasagne comme demandé.",
@@ -6024,6 +7157,113 @@
         {
           "title": "Gratiner puis laisser reposer",
           "text": "Retire la couverture et poursuis la cuisson des lasagnes aux 200 g de mozzarella égouttée et aux 20 g de comté râpé pendant 12 à 15 minutes, jusqu'à ce que le dessus soit doré et que la lame d'un couteau traverse facilement les 220 g de feuilles de lasagnes. Laisse reposer 8 à 10 minutes avant de servir pour que les couches de sauce, légumes, ricotta et pâtes se tiennent mieux."
+        }
+      ]
+    },
+    {
+      "slug": "nouilles-sautees-tofu-carottes-chou",
+      "title": "Nouilles sautées au tofu, carottes et chou",
+      "summary": "Des nouilles, du tofu doré et des légumes tendres, enrobés de sauce soja douce. Avant de commencer : utilise une grande sauteuse et du tofu ferme bien épongé. Choisis une sauce soja réduite en sel ; ajoute le citron à table selon les goûts. Pour 2 adultes + 2 jeunes enfants. Préparation : 15 min ; cuisson : 20 min ; total estimé : 35 min.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 20,
+      "total_time_minutes": 35,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "automne"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 2066,
+        "calories_per_serving": 516,
+        "protein_g": 107,
+        "carbs_g": 266.5,
+        "fat_g": 58
+      },
+      "used_in_weeks": [
+        "2026-W47"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Nouilles de blé",
+          "quantity": "300 g",
+          "calories": 1050,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Tofu ferme nature",
+          "quantity": "400 g",
+          "calories": 580,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Carottes",
+          "quantity": "350 g",
+          "calories": 140,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Chou blanc",
+          "quantity": "400 g",
+          "calories": 100,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Sauce soja réduite en sel",
+          "quantity": "30 ml",
+          "calories": 16,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d'olive",
+          "quantity": "20 ml",
+          "calories": 165,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Citron",
+          "quantity": "1 pièce",
+          "calories": 15,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Eau",
+          "quantity": "100 ml (du robinet)",
+          "calories": 0,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prépare les ingrédients",
+          "text": "Coupe 400 g de tofu ferme épongé en cubes de 1,5 cm. Râpe grossièrement 350 g de carottes et émince finement 400 g de chou blanc. Coupe 1 citron en quartiers."
+        },
+        {
+          "title": "Dore le tofu",
+          "text": "Chauffe 10 ml d’huile dans une grande sauteuse. Fais dorer les 400 g de tofu pendant 7 à 8 minutes en remuant de temps en temps, puis réserve."
+        },
+        {
+          "title": "Attendris les légumes",
+          "text": "Ajoute les 10 ml d’huile restants, les 350 g de carottes et les 400 g de chou. Fais revenir 3 minutes, ajoute 60 ml d’eau et couvre 7 à 8 minutes. Les légumes doivent être tendres ; prolonge si nécessaire."
+        },
+        {
+          "title": "Cuis les nouilles",
+          "text": "Pendant la cuisson des légumes, cuis 300 g de nouilles selon leur paquet dans une casserole d’eau. Égoutte-les sans les laisser sécher."
+        },
+        {
+          "title": "Assemble",
+          "text": "Ajoute les 300 g de nouilles cuites et les 400 g de tofu doré aux légumes. Verse 30 ml de sauce soja et les 40 ml d’eau restants. Mélange 2 minutes à feu moyen. Sers avec les quartiers du citron ; coupe les nouilles dans les assiettes des enfants si besoin."
         }
       ]
     },
@@ -6985,6 +8225,126 @@
         {
           "title": "Finir avec la feta",
           "text": "Hors du feu, incorpore 120 g de feta émiettée dans l'orzotto d'300 g d'orge perlé, 450 g de poivrons et 500 g de tomates. Laisse reposer 3 minutes pour que 120 g de feta fondent légèrement, puis ajoute les 60 g de feta restants au service avec un peu de basilic ou persil et du poivre doux."
+        }
+      ]
+    },
+    {
+      "slug": "parmentier-lentilles-champignons-carottes",
+      "title": "Parmentier de lentilles aux champignons et carottes",
+      "summary": "Le dîner du dimanche, c'était : un parmentier généreux et doux, dont les lentilles déjà cuites raccourcissent vraiment la préparation. Les pommes de terre sont cuites avant le gratinage : la purée reste moelleuse et le dessus dore sans risque de cœur ferme.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 25,
+      "cook_time_minutes": 30,
+      "total_time_minutes": 55,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "lentilles",
+        "gratin"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 2865,
+        "calories_per_serving": 716,
+        "protein_g": 113,
+        "carbs_g": 383,
+        "fat_g": 101
+      },
+      "used_in_weeks": [
+        "2026-W48"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Pommes de terre à chair farineuse",
+          "quantity": "1,2 kg",
+          "calories": 924,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Lentilles vertes cuites, égouttées",
+          "quantity": "500 g",
+          "calories": 550,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Champignons de Paris",
+          "quantity": "400 g",
+          "calories": 88,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Carottes",
+          "quantity": "350 g",
+          "calories": 144,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Crème fraîche entière",
+          "quantity": "200 g",
+          "calories": 600,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Comté râpé",
+          "quantity": "100 g",
+          "calories": 400,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Beurre",
+          "quantity": "25 g",
+          "calories": 180,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Lait",
+          "quantity": "150 ml",
+          "calories": 70,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d'olive",
+          "quantity": "1 c. à soupe",
+          "calories": 90,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Thym séché, sel, poivre doux",
+          "quantity": "selon le goût",
+          "calories": 19,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Cuire les pommes de terre",
+          "text": "Épluche 1,2 kg de pommes de terre, coupe-les en morceaux de 3 cm et couvre-les d'eau froide légèrement salée. Fais-les cuire 18 à 20 minutes après l'ébullition : une lame doit les traverser sans résistance. Égoutte soigneusement les 1,2 kg de pommes de terre pour éviter une purée aqueuse."
+        },
+        {
+          "title": "Préparer les légumes",
+          "text": "Pendant la cuisson, épluche 350 g de carottes et coupe-les en très petits dés. Brosse ou essuie 400 g de champignons puis coupe-les en petits morceaux. Fais chauffer 1 cuillère à soupe d'huile d'olive dans une grande poêle, ajoute les 350 g de carottes avec 3 cuillères à soupe d'eau, couvre 6 minutes, puis ajoute les 400 g de champignons. Laisse cuire 6 à 8 minutes, jusqu'à ce que l'eau rendue soit presque évaporée."
+        },
+        {
+          "title": "Faire la garniture",
+          "text": "Ajoute 500 g de lentilles vertes cuites et égouttées aux carottes et aux champignons. Verse 100 g de crème fraîche, ajoute 1 cuillère à café de thym séché, une petite pincée de sel et un peu de poivre doux. Mélange 2 minutes : les 500 g de lentilles doivent être bien chaudes et liées, sans baigner dans du liquide. Répartis la garniture dans un plat à gratin d'environ 28 cm."
+        },
+        {
+          "title": "Écraser la purée",
+          "text": "Préchauffe le four à 200 °C. Écrase les 1,2 kg de pommes de terre égouttées avec 25 g de beurre, 150 ml de lait chaud et les 100 g de crème fraîche restants. Sale légèrement. La purée doit tomber lentement de la cuillère ; si elle paraît trop ferme, ajoute 1 à 2 cuillères à soupe d'eau chaude."
+        },
+        {
+          "title": "Monter et gratiner",
+          "text": "Étale la purée sur la garniture de lentilles, dessine quelques sillons avec une fourchette et parsème les 100 g de comté râpé. Enfourne 15 à 18 minutes à 200 °C, jusqu'à ce que les 100 g de comté soient dorés et que la sauce bouillonne légèrement sur les bords. Laisse reposer 5 minutes avant de servir : les parts se tiendront mieux."
         }
       ]
     },
@@ -10218,6 +11578,113 @@
       ]
     },
     {
+      "slug": "pizza-blanche-poireaux-chevre-noix",
+      "title": "Pizza blanche aux poireaux, chèvre et noix",
+      "summary": "Une pizza blanche avec des poireaux fondants, du chèvre et des noix finement concassées. Avant de commencer : prévois deux plaques et une pâte prête à dérouler. Fais bien évaporer l’eau des poireaux ; hache les noix très finement. Avec un four ne prenant qu’une plaque, prévois une seconde fournée. Pour 2 adultes + 2 jeunes enfants. Préparation : 20 min ; cuisson : 25 min ; total estimé : 45 min.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 20,
+      "cook_time_minutes": 25,
+      "total_time_minutes": 45,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "automne"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 2675,
+        "calories_per_serving": 669,
+        "protein_g": 89.9,
+        "carbs_g": 275.4,
+        "fat_g": 131.3
+      },
+      "used_in_weeks": [
+        "2026-W47"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Pâte à pizza",
+          "quantity": "500 g",
+          "calories": 1250,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Poireaux",
+          "quantity": "600 g",
+          "calories": 180,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Crème fraîche",
+          "quantity": "120 g",
+          "calories": 360,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Bûche de chèvre",
+          "quantity": "180 g",
+          "calories": 540,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Cerneaux de noix",
+          "quantity": "40 g",
+          "calories": 260,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d'olive",
+          "quantity": "10 ml",
+          "calories": 82,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Thym séché",
+          "quantity": "1 g",
+          "calories": 3,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Eau",
+          "quantity": "50 ml (du robinet)",
+          "calories": 0,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prépare",
+          "text": "Préchauffe le four à 220 °C chaleur tournante. Lave et émince finement 600 g de poireaux. Coupe 180 g de chèvre en rondelles et hache très finement 40 g de noix."
+        },
+        {
+          "title": "Fais fondre les poireaux",
+          "text": "Chauffe 10 ml d’huile dans une sauteuse, ajoute les 600 g de poireaux et 50 ml d’eau. Couvre et cuis 12 minutes à feu moyen-doux, puis découvre 3 minutes : il ne doit plus rester de jus libre."
+        },
+        {
+          "title": "Garnis",
+          "text": "Répartis 500 g de pâte à pizza sur deux plaques. Étale au total 120 g de crème, puis répartis les 600 g de poireaux cuits, les 180 g de chèvre et 1 g de thym. Ne surcharge pas le centre des pizzas."
+        },
+        {
+          "title": "Enfourne",
+          "text": "Enfourne les deux plaques pendant 15 à 20 minutes, en échangeant leurs positions à mi-cuisson. Ajoute les 40 g de noix finement concassées pour les 5 dernières minutes. Les bords et le dessous doivent être cuits et dorés ; prolonge selon l’épaisseur de la pâte."
+        },
+        {
+          "title": "Sers",
+          "text": "Laisse reposer les deux pizzas 2 minutes puis coupe-les en parts. Répartis le chèvre et les noix sur toute la surface pour faciliter le partage."
+        }
+      ]
+    },
+    {
       "slug": "pizza-blanche-courgettes-tomates-cerises-chevre-frais",
       "title": "Pizza blanche courgettes, tomates cerises et chèvre frais",
       "summary": "Le plat de samedi, c'était : pizza blanche courgettes, tomates cerises et chèvre frais. Une pizza blanche familiale et végétarienne, pensée pour une pâte prête à étaler : une crème au chèvre frais, des courgettes précuites et bien épongées, quelques tomates cerises posées côté coupé vers le haut, puis de la mozzarella fondante. Le résultat reste doux, convivial et moins humide qu'une pizza aux légumes crus. Pour 2 adultes + 2 jeunes enfants. Temps : 18 min de préparation + 22 min de cuisson, soit 40 min environ.",
@@ -10357,6 +11824,7 @@
     {
       "slug": "pizza-brocoli-champignons-mozzarella",
       "title": "Pizza maison au brocoli, champignons et mozzarella",
+      "summary": "Une pizza à la tomate garnie de brocoli tendre, de champignons dorés et de mozzarella. Avant de commencer : égoutte la mozzarella et précuis les champignons pour éviter une pâte détrempée. Prévois deux plaques ; avec un four ne prenant qu’une plaque, ajoute le temps d’une seconde fournée. Pour 2 adultes + 2 jeunes enfants. Préparation : 20 min ; cuisson : 25 min ; total estimé : 45 min.",
       "servings": "2 adultes + 2 jeunes enfants",
       "vegetarian": true,
       "meal_types": [
@@ -10388,49 +11856,48 @@
         "2026-W47"
       ],
       "status": "active",
-      "summary": "Une pizza à la tomate garnie de brocoli tendre, de champignons dorés et de mozzarella. Avant de commencer : égoutte la mozzarella et précuis les champignons pour éviter une pâte détrempée. Prévois deux plaques ; avec un four ne prenant qu’une plaque, ajoute le temps d’une seconde fournée.",
       "ingredients": [
         {
           "name": "Pâte à pizza",
           "quantity": "500 g",
           "calories": 1250,
-          "section": "Frais"
+          "section": "Ingrédients"
         },
         {
           "name": "Passata nature",
           "quantity": "350 g",
           "calories": 105,
-          "section": "Épicerie salée"
+          "section": "Ingrédients"
         },
         {
           "name": "Brocoli",
           "quantity": "450 g",
           "calories": 153,
-          "section": "Fruits et légumes"
+          "section": "Ingrédients"
         },
         {
           "name": "Champignons de Paris",
           "quantity": "350 g",
           "calories": 77,
-          "section": "Fruits et légumes"
+          "section": "Ingrédients"
         },
         {
           "name": "Mozzarella",
           "quantity": "400 g",
           "calories": 1000,
-          "section": "Frais"
+          "section": "Ingrédients"
         },
         {
           "name": "Huile d'olive",
           "quantity": "10 ml",
           "calories": 82,
-          "section": "Épicerie salée"
+          "section": "Ingrédients"
         },
         {
           "name": "Origan séché",
           "quantity": "1 g",
           "calories": 3,
-          "section": "Basiques et épices"
+          "section": "Ingrédients"
         }
       ],
       "steps": [
@@ -10718,6 +12185,114 @@
       ]
     },
     {
+      "slug": "pizza-tomate-potimarron-champignons-mozzarella",
+      "title": "Pizza tomate au potimarron, champignons et mozzarella",
+      "summary": "Une pizza de saison, sur base tomate, dont les légumes sont bien dans la garniture. Avant de commencer, coupe le potimarron en très petits dés : il peut garder sa peau s'il est bien lavé. Deux plaques permettent de cuire les 500 g de pâte à pizza sans la surcharger ; avec une seule plaque, fais deux fournées. Pour 2 adultes + 2 jeunes enfants. Préparation : 20 min ; cuisson : 25 min ; total estimé : 45 min.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 20,
+      "cook_time_minutes": 25,
+      "total_time_minutes": 45,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "automne",
+        "pizza"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 2413,
+        "calories_per_serving": 603,
+        "protein_g": 84,
+        "carbs_g": 318,
+        "fat_g": 86
+      },
+      "used_in_weeks": [
+        "2026-W48"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Pâte à pizza prête",
+          "quantity": "500 g",
+          "calories": 1250,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Coulis de tomate nature",
+          "quantity": "300 g",
+          "calories": 90,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Potimarron",
+          "quantity": "500 g",
+          "calories": 170,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Champignons de Paris",
+          "quantity": "300 g",
+          "calories": 66,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Mozzarella",
+          "quantity": "300 g",
+          "calories": 750,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d'olive",
+          "quantity": "10 ml",
+          "calories": 82,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Origan séché",
+          "quantity": "2 g",
+          "calories": 5,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Sel fin et poivre",
+          "quantity": "au goût",
+          "calories": 0,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Préchauffe et découpe",
+          "text": "Préchauffe le four à 220 °C chaleur tournante. Lave 500 g de potimarron, retire les graines et coupe-le en dés de 8 mm. Essuie et émince 300 g de champignons de Paris."
+        },
+        {
+          "title": "Précuis les légumes",
+          "text": "Mélange les 500 g de dés de potimarron et les 300 g de champignons avec 10 ml d'huile d'olive, un peu de sel et de poivre. Étale-les sur une plaque et enfourne 12 minutes : le potimarron doit commencer à s'attendrir sans se défaire."
+        },
+        {
+          "title": "Garnis les pizzas",
+          "text": "Répartis 500 g de pâte à pizza sur deux plaques. Étale 300 g de coulis de tomate sur les pâtes, en laissant 1 cm de bord. Ajoute les 500 g de potimarron et les 300 g de champignons précuits, puis répartis 300 g de mozzarella déchirée et 2 g d'origan séché."
+        },
+        {
+          "title": "Enfourne",
+          "text": "Fais cuire les deux pizzas 13 à 16 minutes, en inversant les plaques à mi-cuisson. Les bords doivent être dorés et le dessous ferme ; si le centre paraît humide, prolonge de 2 minutes."
+        },
+        {
+          "title": "Partage",
+          "text": "Laisse reposer les pizzas 2 minutes avant de les couper. Pour les plus jeunes, coupe les dés de potimarron les plus gros directement dans l'assiette avec les 300 g de mozzarella fondante."
+        }
+      ]
+    },
+    {
       "slug": "polenta-cremeuse-epinards-fromage-frais",
       "title": "Polenta crémeuse aux épinards et au fromage frais",
       "summary": "Le plat de mercredi soir : une polenta souple et douce, mélangée à des épinards hachés et du fromage frais. Pour 2 adultes et 2 jeunes enfants, compte environ 20 minutes avec une polenta instantanée et des épinards surgelés en petites portions ; les deux cuissons se font en parallèle.",
@@ -10927,6 +12502,202 @@
         {
           "title": "Servir fondant",
           "text": "Répartis la polenta préparée avec 220 g de polenta fine instantanée, 70 cl de lait demi-écrémé, 50 cl d'eau, 20 g de beurre doux et 125 g de mozzarella dans les assiettes. Ajoute dessus les 600 g de tomates mûres et les 500 g de haricots verts, puis termine avec les 125 g de mozzarella égouttée restants. Laisse les 125 g de mozzarella fondre 1 à 2 minutes sur la polenta chaude avant de servir."
+        }
+      ]
+    },
+    {
+      "slug": "quenelles-gratinees-tomate-mozzarella",
+      "title": "Quenelles gratinées à la tomate et mozzarella",
+      "summary": "Le déjeuner très simple du mercredi : des quenelles du commerce déposées dans une sauce tomate, puis gratinées. Avant de commencer, vérifie que les 600 g de quenelles nature sont bien végétariennes et adapte la cuisson à l’indication du paquet ; aucun légume n’est à couper. Pour 2 adultes + 2 jeunes enfants. Préparation : 5 min ; cuisson : 25 min ; total estimé : 30 min.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "lunch"
+      ],
+      "prep_time_minutes": 5,
+      "cook_time_minutes": 25,
+      "total_time_minutes": 30,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "express"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 1900,
+        "calories_per_serving": 475,
+        "protein_g": 77,
+        "carbs_g": 172,
+        "fat_g": 94
+      },
+      "used_in_weeks": [
+        "2026-W48"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Quenelles nature végétariennes",
+          "quantity": "600 g",
+          "calories": 1260,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Coulis de tomate nature",
+          "quantity": "700 g",
+          "calories": 210,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Mozzarella",
+          "quantity": "160 g",
+          "calories": 400,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "5 ml",
+          "calories": 41,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Origan séché",
+          "quantity": "1 g",
+          "calories": 3,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Eau",
+          "quantity": "100 ml",
+          "calories": 0,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Chauffe le four et la sauce",
+          "text": "Préchauffe le four à 200 °C. Verse 700 g de coulis de tomate, 100 ml d’eau, 5 ml d’huile d’olive et 1 g d’origan dans un grand plat à gratin, puis mélange directement dans le plat."
+        },
+        {
+          "title": "Dépose les quenelles",
+          "text": "Pose les 600 g de quenelles nature végétariennes dans la sauce, en les espaçant légèrement pour qu’elles puissent gonfler. Retourne-les une fois avec une cuillère afin de les enrober."
+        },
+        {
+          "title": "Ajoute la mozzarella",
+          "text": "Égoutte puis déchire les 160 g de mozzarella au-dessus des 600 g de quenelles et des 700 g de coulis de tomate. Répartis les morceaux sans chercher à les rendre parfaitement réguliers."
+        },
+        {
+          "title": "Fais gratiner",
+          "text": "Enfourne le plat 22 à 25 minutes, ou le temps conseillé sur le paquet pour les 600 g de quenelles. La sauce doit bouillonner et les quenelles doivent être gonflées et chaudes jusqu’au centre. Couvre seulement si la mozzarella colore trop vite."
+        },
+        {
+          "title": "Sers sans attendre",
+          "text": "Laisse les 600 g de quenelles reposer 2 minutes dans leur sauce, puis coupe-les en morceaux adaptés aux enfants et nappe avec les 700 g de coulis de tomate."
+        }
+      ]
+    },
+    {
+      "slug": "quenelles-tomate-brocoli-mozzarella",
+      "title": "Quenelles nature gratinées à la tomate, brocoli et mozzarella",
+      "summary": "Des quenelles nature moelleuses, du brocoli et une sauce tomate généreuse sous la mozzarella. Avant de commencer : choisis des quenelles nature végétariennes à cuire au four et vérifie leur durée sur le paquet. Utilise un plat assez grand pour les laisser gonfler. Pour 2 adultes + 2 jeunes enfants. Préparation : 10 min ; cuisson : 30 min ; total estimé : 40 min.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "lunch"
+      ],
+      "prep_time_minutes": 10,
+      "cook_time_minutes": 30,
+      "total_time_minutes": 40,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "automne"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 2104,
+        "calories_per_serving": 526,
+        "protein_g": 88.9,
+        "carbs_g": 186.4,
+        "fat_g": 108
+      },
+      "used_in_weeks": [
+        "2026-W47"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Quenelles nature végétariennes",
+          "quantity": "600 g",
+          "calories": 1260,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Brocoli",
+          "quantity": "600 g",
+          "calories": 204,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Passata nature",
+          "quantity": "600 g",
+          "calories": 180,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Mozzarella",
+          "quantity": "150 g",
+          "calories": 375,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d'olive",
+          "quantity": "10 ml",
+          "calories": 82,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Origan séché",
+          "quantity": "1 g",
+          "calories": 3,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Eau",
+          "quantity": "150 ml (du robinet)",
+          "calories": 0,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Précuis le brocoli",
+          "text": "Préchauffe le four à 200 °C. Coupe 600 g de brocoli en petites fleurettes et cuis-les 5 minutes à la vapeur ou à l’eau bouillante ; égoutte-les soigneusement."
+        },
+        {
+          "title": "Prépare la sauce",
+          "text": "Mélange 600 g de passata, 150 ml d’eau, 10 ml d’huile et 1 g d’origan dans le plat à gratin."
+        },
+        {
+          "title": "Assemble",
+          "text": "Dispose 600 g de quenelles dans la sauce en les espaçant. Ajoute les 600 g de brocoli précuits autour. Déchire et répartis 150 g de mozzarella."
+        },
+        {
+          "title": "Cuis",
+          "text": "Enfourne 25 à 30 minutes, ou le temps indiqué pour les 600 g de quenelles choisies. Elles doivent être gonflées et bien chaudes au centre, avec une sauce bouillonnante. Si le dessus dore trop vite, couvre le plat."
+        },
+        {
+          "title": "Sers",
+          "text": "Laisse reposer le gratin 3 minutes. Coupe les quenelles et le brocoli en morceaux adaptés aux enfants et sers avec la sauce tomate."
         }
       ]
     },
@@ -11284,6 +13055,125 @@
         {
           "title": "Découper et servir",
           "text": "Laisse reposer les 4 quesadillas 2 minutes, puis coupe chacune en 4 triangles. Sers 3 à 4 triangles aux adultes et 1 à 2 triangles aux enfants, avec les morceaux les moins grillés si besoin. Les triangles restants se conservent 24 heures au frais et se réchauffent 3 minutes à la poêle douce."
+        }
+      ]
+    },
+    {
+      "slug": "quiche-carottes-chevre-cumin",
+      "title": "Quiche aux carottes, chèvre et cumin",
+      "summary": "Une quiche moelleuse aux carottes râpées, chèvre et cumin doux. Avant de commencer : choisis une pâte brisée prête à dérouler et un moule de 26 à 28 cm. Fais évaporer l’eau des carottes pour que le fond de pâte cuise correctement. Pour 2 adultes + 2 jeunes enfants. Préparation : 20 min ; cuisson : 35 min ; total estimé : 55 min.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 20,
+      "cook_time_minutes": 35,
+      "total_time_minutes": 55,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "automne"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 2409,
+        "calories_per_serving": 602,
+        "protein_g": 76,
+        "carbs_g": 151.3,
+        "fat_g": 161.3
+      },
+      "used_in_weeks": [
+        "2026-W47"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Pâte brisée",
+          "quantity": "230 g",
+          "calories": 874,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Carottes",
+          "quantity": "500 g",
+          "calories": 200,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Œufs",
+          "quantity": "4 pièces",
+          "calories": 300,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Crème fraîche",
+          "quantity": "150 g",
+          "calories": 450,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Lait demi-écrémé",
+          "quantity": "100 ml",
+          "calories": 47,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Bûche de chèvre",
+          "quantity": "150 g",
+          "calories": 450,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d'olive",
+          "quantity": "10 ml",
+          "calories": 82,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Cumin moulu",
+          "quantity": "2 g",
+          "calories": 6,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Sel",
+          "quantity": "1 g",
+          "calories": 0,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Eau",
+          "quantity": "30 ml (du robinet)",
+          "calories": 0,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prépare le four et les carottes",
+          "text": "Préchauffe le four à 190 °C. Râpe 500 g de carottes. Chauffe 10 ml d’huile dans une poêle, ajoute les carottes et 30 ml d’eau, puis cuis 8 à 10 minutes en remuant jusqu’à ce qu’elles soient tendres et sans eau libre."
+        },
+        {
+          "title": "Prépare la garniture",
+          "text": "Dans un saladier, bats 4 œufs avec 150 g de crème, 100 ml de lait, 2 g de cumin et 1 g de sel. Coupe 150 g de chèvre en petits morceaux."
+        },
+        {
+          "title": "Garnis le fond",
+          "text": "Dispose 230 g de pâte brisée dans le moule avec son papier cuisson et pique-la. Répartis les 500 g de carottes précuites puis les 150 g de chèvre. Verse le mélange aux 4 œufs."
+        },
+        {
+          "title": "Enfourne",
+          "text": "Cuis 30 à 35 minutes dans le bas du four à 190 °C. Le centre doit être pris et le bord doré ; prolonge de 5 minutes si le centre reste liquide."
+        },
+        {
+          "title": "Laisse reposer",
+          "text": "Attends 5 minutes avant de découper la quiche en parts. Elle doit se tenir tout en restant moelleuse."
         }
       ]
     },
@@ -11777,6 +13667,115 @@
         {
           "title": "Termine au basilic et sers",
           "text": "Coupe le feu, ajoute 8 à 10 feuilles de basilic doux, environ 5 g, puis laisse reposer les 480 g de ravioles, les 600 g de courgettes, les 200 ml de crème légère 15 % et les 70 g d'emmental doux râpé pendant 1 minute. Sers aussitôt, avec un peu plus de basilic doux dans les assiettes des adultes si besoin."
+        }
+      ]
+    },
+    {
+      "slug": "risotto-poireaux-champignons-comte",
+      "title": "Risotto crémeux aux poireaux, champignons et comté",
+      "summary": "Un risotto doux et crémeux pour le dîner du jeudi : les poireaux fondent avec les champignons, puis le comté apporte une finition rassurante. Prépare le bouillon chaud à côté de la sauteuse : c'est le seul point à anticiper pour une texture souple.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 25,
+      "total_time_minutes": 40,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "risotto",
+        "poireaux",
+        "champignons"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 2910,
+        "calories_per_serving": 728,
+        "protein_g": 87,
+        "carbs_g": 386,
+        "fat_g": 105
+      },
+      "used_in_weeks": [
+        "2026-W48"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Riz arborio",
+          "quantity": "360 g",
+          "calories": 1300,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Poireaux",
+          "quantity": "600 g",
+          "calories": 185,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Champignons de Paris",
+          "quantity": "500 g",
+          "calories": 110,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Crème fraîche épaisse",
+          "quantity": "150 g",
+          "calories": 450,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Comté doux râpé",
+          "quantity": "120 g",
+          "calories": 500,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d'olive",
+          "quantity": "2 c. à soupe (30 ml)",
+          "calories": 240,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Bouillon de légumes doux",
+          "quantity": "1,1 l",
+          "calories": 35,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Thym séché, muscade, poivre doux, sel",
+          "quantity": "selon le goût",
+          "calories": 0,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prépare le bouillon et les légumes",
+          "text": "Fais chauffer 1,1 l de bouillon de légumes doux dans une petite casserole, puis garde-le frémissant à feu très doux. Lave les 600 g de poireaux, fends-les dans la longueur et rince bien entre les feuilles avant de les émincer finement. Essuie puis émince les 500 g de champignons de Paris."
+        },
+        {
+          "title": "Fais fondre les poireaux",
+          "text": "Chauffe 1 c. à soupe (15 ml) d'huile d'olive dans une grande sauteuse. Ajoute les 600 g de poireaux avec une pincée de sel et cuis-les 8 minutes à feu moyen-doux, en remuant souvent. Ils doivent devenir souples et brillants sans colorer ; ajoute 2 c. à soupe d'eau s'ils accrochent."
+        },
+        {
+          "title": "Dore les champignons",
+          "text": "Ajoute 1 c. à soupe (15 ml) d'huile d'olive et les 500 g de champignons aux 600 g de poireaux. Fais cuire 6 à 7 minutes à feu moyen-vif, jusqu'à ce que l'eau rendue se soit évaporée. Assaisonne d'une petite pincée de thym et de muscade ; le mélange doit sentir bon sans être trop marqué pour les enfants."
+        },
+        {
+          "title": "Cuits le riz progressivement",
+          "text": "Verse les 360 g de riz arborio dans la sauteuse et remue 1 minute. Ajoute ensuite le 1,1 l de bouillon de légumes doux chaud, une louche à la fois, en attendant que chaque louche soit presque absorbée avant la suivante. Remue régulièrement pendant 17 à 19 minutes : les 360 g de riz arborio doivent être tendres tout en gardant un léger cœur, avec une sauce encore coulante."
+        },
+        {
+          "title": "Termine le risotto",
+          "text": "Coupe le feu, puis incorpore les 150 g de crème fraîche épaisse et 100 g de comté doux râpé. Laisse reposer 2 minutes à couvert : si le risotto paraît trop ferme, ajoute une petite louche du bouillon chaud restant ; s'il paraît trop fluide, laisse-le reposer 1 minute de plus. Répartis les 20 g de comté doux râpé restants sur les portions et sers sans attendre."
         }
       ]
     },
@@ -18957,6 +20956,113 @@
       ]
     },
     {
+      "slug": "veloute-potimarron-chataignes-tartines-comte",
+      "title": "Velouté de potimarron et châtaignes, tartines au comté",
+      "summary": "Un velouté épais de potimarron et châtaignes, avec des tartines croustillantes au comté. Avant de commencer : utilise des châtaignes déjà cuites en bocal. La peau fine d’un potimarron bien lavé peut rester ; retire les graines. Ajoute le liquide progressivement au mixage pour garder une soupe épaisse. Pour 2 adultes + 2 jeunes enfants. Préparation : 15 min ; cuisson : 25 min ; total estimé : 40 min.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 25,
+      "total_time_minutes": 40,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "automne"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 2042,
+        "calories_per_serving": 510,
+        "protein_g": 65.2,
+        "carbs_g": 278.1,
+        "fat_g": 69.6
+      },
+      "used_in_weeks": [
+        "2026-W47"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Potimarron",
+          "quantity": "900 g (chair préparée)",
+          "calories": 315,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Châtaignes cuites",
+          "quantity": "250 g",
+          "calories": 450,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Crème fraîche",
+          "quantity": "80 g",
+          "calories": 240,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Pain de campagne",
+          "quantity": "250 g",
+          "calories": 625,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Comté",
+          "quantity": "100 g",
+          "calories": 410,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Sel",
+          "quantity": "3 g",
+          "calories": 0,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Muscade moulue",
+          "quantity": "0,5 g",
+          "calories": 2,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Eau",
+          "quantity": "800 ml (du robinet)",
+          "calories": 0,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prépare la soupe",
+          "text": "Coupe 900 g de chair de potimarron en dés de 2 cm. Place-les dans une casserole avec 250 g de châtaignes cuites, 800 ml d’eau et jusqu’à 3 g de sel."
+        },
+        {
+          "title": "Fais cuire",
+          "text": "Porte à ébullition puis cuis à petits frémissements, à couvert, pendant 20 à 25 minutes. Le potimarron doit s’écraser facilement sous une fourchette."
+        },
+        {
+          "title": "Prépare les tartines",
+          "text": "Pendant les 10 dernières minutes de cuisson, chauffe le four à 200 °C. Coupe 250 g de pain en petites tartines et répartis 100 g de comté râpé dessus. Enfourne 7 à 10 minutes en surveillant."
+        },
+        {
+          "title": "Mixe",
+          "text": "Réserve une louche du liquide de cuisson. Ajoute 80 g de crème et 0,5 g de muscade au potimarron et aux châtaignes. Mixe finement, puis remets le liquide réservé selon la consistance souhaitée."
+        },
+        {
+          "title": "Sers",
+          "text": "Répartis le velouté et les tartines au comté. Laisse tiédir les portions enfants avant de les servir."
+        }
+      ]
+    },
+    {
       "slug": "veloute-potimarron-carottes-lentilles-corail-tartines-comte",
       "title": "Velouté de potimarron, carottes et lentilles corail, tartines au comté",
       "summary": "Le plat de dimanche, c'est un velouté doux de potimarron, carottes et lentilles corail, accompagné de tartines au comté gratiné. Les lentilles cuisent directement avec les légumes et les tartines se préparent pendant que la soupe mijote. Pour 2 adultes + 2 jeunes enfants. Temps : 12 min de préparation + 23 min de cuisson et finition, soit environ 35 min, en préparant les tartines pendant la cuisson du velouté. Prévoir quelques minutes de plus si les légumes ne sont pas encore fondants.",
@@ -20042,1005 +22148,6 @@
         {
           "title": "Servir frais",
           "text": "Coupe les 4 wraps houmous, carottes, concombre et feta en deux pour les adultes, et en tronçons plus courts pour les jeunes enfants. Sers tout de suite pour garder les 240 g de wraps souples, les 250 g de carottes râpées juteuses et les 250 g de concombre croquants."
-        }
-      ]
-    },
-    {
-      "slug": "chili-sin-carne-doux-fume-riz",
-      "title": "Chili sin carne doux et fumé, riz",
-      "servings": "2 adultes + 2 jeunes enfants",
-      "vegetarian": true,
-      "meal_types": [
-        "dinner"
-      ],
-      "prep_time_minutes": 15,
-      "cook_time_minutes": 20,
-      "total_time_minutes": 35,
-      "difficulty": "facile",
-      "tags": [
-        "famille",
-        "vegetarien",
-        "automne"
-      ],
-      "raw_alliums": {
-        "garlic": false,
-        "onion": false,
-        "shallot": false
-      },
-      "nutrition": {
-        "calories_total": 2019,
-        "calories_per_serving": 505,
-        "protein_g": 67.4,
-        "carbs_g": 347.1,
-        "fat_g": 23.3
-      },
-      "used_in_weeks": [
-        "2026-W47"
-      ],
-      "status": "active",
-      "summary": "Un chili doux aux haricots rouges, carottes et maïs, parfumé au paprika fumé et servi avec du riz. Avant de commencer : choisis du paprika fumé doux, sans piment. Les poids des haricots et du maïs sont égouttés. Râpe les carottes si tu veux une cuisson particulièrement rapide.",
-      "ingredients": [
-        {
-          "name": "Haricots rouges cuits",
-          "quantity": "500 g (poids égoutté)",
-          "calories": 550,
-          "section": "Épicerie salée"
-        },
-        {
-          "name": "Carottes",
-          "quantity": "400 g",
-          "calories": 160,
-          "section": "Fruits et légumes"
-        },
-        {
-          "name": "Maïs en conserve",
-          "quantity": "150 g (poids égoutté)",
-          "calories": 135,
-          "section": "Épicerie salée"
-        },
-        {
-          "name": "Tomates concassées",
-          "quantity": "600 g",
-          "calories": 150,
-          "section": "Épicerie salée"
-        },
-        {
-          "name": "Riz",
-          "quantity": "250 g",
-          "calories": 888,
-          "section": "Épicerie salée"
-        },
-        {
-          "name": "Huile d'olive",
-          "quantity": "15 ml",
-          "calories": 124,
-          "section": "Épicerie salée"
-        },
-        {
-          "name": "Cumin moulu",
-          "quantity": "2 g",
-          "calories": 6,
-          "section": "Basiques et épices"
-        },
-        {
-          "name": "Paprika fumé doux",
-          "quantity": "2 g",
-          "calories": 6,
-          "section": "Basiques et épices"
-        },
-        {
-          "name": "Sel",
-          "quantity": "2 g",
-          "calories": 0,
-          "section": "Basiques et épices"
-        },
-        {
-          "name": "Eau",
-          "quantity": "150 ml (pour la sauce, hors cuisson du riz)",
-          "calories": 0,
-          "section": "Basiques et épices"
-        }
-      ],
-      "steps": [
-        {
-          "title": "Prépare",
-          "text": "Rince et égoutte 500 g de haricots rouges et 150 g de maïs. Râpe grossièrement 400 g de carottes ou coupe-les en dés de 5 mm."
-        },
-        {
-          "title": "Démarre le chili",
-          "text": "Chauffe 15 ml d’huile dans une sauteuse et fais revenir les 400 g de carottes pendant 4 minutes. Ajoute 2 g de cumin et 2 g de paprika fumé doux, puis remue 30 secondes."
-        },
-        {
-          "title": "Fais mijoter",
-          "text": "Ajoute 600 g de tomates concassées, les 500 g de haricots, les 150 g de maïs, 150 ml d’eau et jusqu’à 2 g de sel. Couvre à moitié et laisse mijoter 15 à 20 minutes ; les carottes doivent être tendres et la sauce épaisse. Ajoute un peu d’eau si elle accroche."
-        },
-        {
-          "title": "Cuis le riz",
-          "text": "Pendant que le chili mijote, fais cuire 250 g de riz dans une casserole d’eau selon le paquet, puis égoutte."
-        },
-        {
-          "title": "Sers",
-          "text": "Répartis le riz et le chili. Écrase légèrement les haricots dans la sauce des portions enfants si nécessaire ; le paprika doit parfumer sans piquer."
-        }
-      ]
-    },
-    {
-      "slug": "galettes-pommes-terre-poireaux-comte-yaourt",
-      "title": "Galettes de pommes de terre, poireaux et comté, sauce au yaourt",
-      "servings": "2 adultes + 2 jeunes enfants",
-      "vegetarian": true,
-      "meal_types": [
-        "lunch"
-      ],
-      "prep_time_minutes": 25,
-      "cook_time_minutes": 20,
-      "total_time_minutes": 45,
-      "difficulty": "facile",
-      "tags": [
-        "famille",
-        "vegetarien",
-        "automne"
-      ],
-      "raw_alliums": {
-        "garlic": false,
-        "onion": false,
-        "shallot": false
-      },
-      "nutrition": {
-        "calories_total": 1761,
-        "calories_per_serving": 440,
-        "protein_g": 72.7,
-        "carbs_g": 186.3,
-        "fat_g": 80.0
-      },
-      "used_in_weeks": [
-        "2026-W47"
-      ],
-      "status": "active",
-      "summary": "De petites galettes dorées de pommes de terre et poireaux, avec du comté et une sauce au yaourt. Avant de commencer : râpe les pommes de terre finement et presse-les dans un torchon. Forme des galettes de moins de 1 cm d’épaisseur pour cuire le cœur. Deux grandes poêles permettent de limiter les fournées.",
-      "ingredients": [
-        {
-          "name": "Pommes de terre",
-          "quantity": "700 g",
-          "calories": 539,
-          "section": "Fruits et légumes"
-        },
-        {
-          "name": "Poireaux",
-          "quantity": "350 g",
-          "calories": 105,
-          "section": "Fruits et légumes"
-        },
-        {
-          "name": "Comté",
-          "quantity": "100 g",
-          "calories": 410,
-          "section": "Frais"
-        },
-        {
-          "name": "Œufs",
-          "quantity": "2 pièces",
-          "calories": 150,
-          "section": "Frais"
-        },
-        {
-          "name": "Farine de blé",
-          "quantity": "50 g",
-          "calories": 175,
-          "section": "Basiques et épices"
-        },
-        {
-          "name": "Yaourt nature",
-          "quantity": "200 g",
-          "calories": 120,
-          "section": "Frais"
-        },
-        {
-          "name": "Citron",
-          "quantity": "1 pièce",
-          "calories": 15,
-          "section": "Fruits et légumes"
-        },
-        {
-          "name": "Huile d'olive",
-          "quantity": "30 ml",
-          "calories": 247,
-          "section": "Épicerie salée"
-        },
-        {
-          "name": "Sel",
-          "quantity": "2 g",
-          "calories": 0,
-          "section": "Basiques et épices"
-        },
-        {
-          "name": "Eau",
-          "quantity": "40 ml (du robinet)",
-          "calories": 0,
-          "section": "Basiques et épices"
-        }
-      ],
-      "steps": [
-        {
-          "title": "Attendris les poireaux",
-          "text": "Lave et émince très finement 350 g de poireaux. Fais-les fondre avec 5 ml d’huile et 40 ml d’eau pendant 10 à 12 minutes, à couvert puis à découvert pour évaporer le liquide. Laisse tiédir."
-        },
-        {
-          "title": "Prépare les pommes de terre",
-          "text": "Pendant ce temps, épluche 700 g de pommes de terre puis râpe-les finement. Presse fortement dans un torchon propre pour enlever l’eau ; râpe 100 g de comté."
-        },
-        {
-          "title": "Mélange",
-          "text": "Réunis les pommes de terre râpées issues des 700 g, les 350 g de poireaux cuits, 100 g de comté, 2 œufs, 50 g de farine et jusqu’à 2 g de sel. Mélange pour obtenir une pâte qui se tient."
-        },
-        {
-          "title": "Dore les galettes",
-          "text": "Chauffe une partie des 25 ml d’huile restants dans deux poêles. Dépose environ 12 petites galettes, en plusieurs fournées si nécessaire, et aplatis-les à 8 mm. Cuis à feu moyen-doux 5 à 6 minutes de chaque côté ; le centre doit être tendre, sans pomme de terre croquante. Couvre 2 minutes si elles colorent trop vite et garde les premières au chaud."
-        },
-        {
-          "title": "Prépare la sauce",
-          "text": "Mélange 200 g de yaourt avec 1 cuillère à café du jus du citron, puis ajuste doucement selon les goûts. Sers la sauce avec les galettes et les quartiers du citron restant."
-        }
-      ]
-    },
-    {
-      "slug": "gnocchis-potimarron-beurre-sauge",
-      "title": "Gnocchis dorés au potimarron et au beurre de sauge",
-      "servings": "2 adultes + 2 jeunes enfants",
-      "vegetarian": true,
-      "meal_types": [
-        "dinner"
-      ],
-      "prep_time_minutes": 15,
-      "cook_time_minutes": 25,
-      "total_time_minutes": 40,
-      "difficulty": "facile",
-      "tags": [
-        "famille",
-        "vegetarien",
-        "automne"
-      ],
-      "raw_alliums": {
-        "garlic": false,
-        "onion": false,
-        "shallot": false
-      },
-      "nutrition": {
-        "calories_total": 1959,
-        "calories_per_serving": 490,
-        "protein_g": 51.4,
-        "carbs_g": 280.3,
-        "fat_g": 67.8
-      },
-      "used_in_weeks": [
-        "2026-W47"
-      ],
-      "status": "active",
-      "summary": "Des gnocchis dorés, du potimarron rôti et un beurre de sauge qui enrobe le tout, avec un peu de comté. Avant de commencer : utilise des gnocchis frais à poêler et coupe le potimarron en dés de 1,5 cm. Vérifie le mode de cuisson des gnocchis choisis ; s’ils nécessitent une précuisson à l’eau, fais-la avant de les dorer.",
-      "ingredients": [
-        {
-          "name": "Gnocchis frais à poêler",
-          "quantity": "700 g",
-          "calories": 1120,
-          "section": "Frais"
-        },
-        {
-          "name": "Potimarron",
-          "quantity": "700 g (chair préparée)",
-          "calories": 245,
-          "section": "Fruits et légumes"
-        },
-        {
-          "name": "Beurre",
-          "quantity": "30 g",
-          "calories": 222,
-          "section": "Frais"
-        },
-        {
-          "name": "Sauge fraîche",
-          "quantity": "4 g",
-          "calories": 2,
-          "section": "Fruits et légumes"
-        },
-        {
-          "name": "Comté",
-          "quantity": "60 g",
-          "calories": 246,
-          "section": "Frais"
-        },
-        {
-          "name": "Huile d'olive",
-          "quantity": "15 ml",
-          "calories": 124,
-          "section": "Épicerie salée"
-        },
-        {
-          "name": "Sel",
-          "quantity": "2 g",
-          "calories": 0,
-          "section": "Basiques et épices"
-        },
-        {
-          "name": "Eau",
-          "quantity": "80 ml (du robinet)",
-          "calories": 0,
-          "section": "Basiques et épices"
-        }
-      ],
-      "steps": [
-        {
-          "title": "Rôtis le potimarron",
-          "text": "Préchauffe le four à 210 °C. Coupe 700 g de chair de potimarron en dés de 1,5 cm. Mélange avec 10 ml d’huile et 1 g de sel, étale sur une plaque puis cuis 25 minutes, en remuant à mi-cuisson. Les dés doivent être tendres."
-        },
-        {
-          "title": "Dore les gnocchis",
-          "text": "Pendant les 10 à 12 dernières minutes au four, chauffe les 5 ml d’huile restants et 10 g de beurre dans une grande sauteuse. Ajoute 700 g de gnocchis à poêler et cuis selon leur paquet, en remuant régulièrement jusqu’à ce qu’ils soient dorés et tendres."
-        },
-        {
-          "title": "Parfume",
-          "text": "Pousse les gnocchis sur le côté de la sauteuse. Fais fondre les 20 g de beurre restants avec 4 g de sauge finement ciselée pendant 1 minute à feu doux, sans laisser noircir."
-        },
-        {
-          "title": "Assemble",
-          "text": "Ajoute le potimarron rôti issu des 700 g de chair, 80 ml d’eau et jusqu’à 1 g de sel. Remue délicatement 1 à 2 minutes pour enrober les gnocchis et garder le plat moelleux."
-        },
-        {
-          "title": "Sers",
-          "text": "Répartis 60 g de comté râpé sur le plat chaud et sers aussitôt. Coupe les gnocchis dans les portions enfants si nécessaire."
-        }
-      ]
-    },
-    {
-      "slug": "lasagnes-epinards-ricotta-tomate",
-      "title": "Lasagnes aux épinards et à la ricotta",
-      "servings": "2 adultes + 2 jeunes enfants",
-      "vegetarian": true,
-      "meal_types": [
-        "lunch"
-      ],
-      "prep_time_minutes": 20,
-      "cook_time_minutes": 35,
-      "total_time_minutes": 60,
-      "difficulty": "facile",
-      "tags": [
-        "famille",
-        "vegetarien",
-        "automne"
-      ],
-      "raw_alliums": {
-        "garlic": false,
-        "onion": false,
-        "shallot": false
-      },
-      "nutrition": {
-        "calories_total": 1966,
-        "calories_per_serving": 492,
-        "protein_g": 107.9,
-        "carbs_g": 195.5,
-        "fat_g": 76.0
-      },
-      "used_in_weeks": [
-        "2026-W47"
-      ],
-      "status": "active",
-      "summary": "Des lasagnes moelleuses aux épinards et à la ricotta, avec une sauce tomate et de la mozzarella gratinée. Avant de commencer : choisis des feuilles de lasagnes sans précuisson et un plat d’environ 20 × 25 cm. Égoutte les épinards après cuisson ; garde la sauce tomate assez fluide pour hydrater les pâtes. Le temps total inclut 5 minutes de repos.",
-      "ingredients": [
-        {
-          "name": "Feuilles de lasagnes sans précuisson",
-          "quantity": "200 g",
-          "calories": 700,
-          "section": "Épicerie salée"
-        },
-        {
-          "name": "Épinards hachés surgelés",
-          "quantity": "600 g",
-          "calories": 150,
-          "section": "Surgelé"
-        },
-        {
-          "name": "Ricotta",
-          "quantity": "250 g",
-          "calories": 400,
-          "section": "Frais"
-        },
-        {
-          "name": "Passata nature",
-          "quantity": "700 g",
-          "calories": 210,
-          "section": "Épicerie salée"
-        },
-        {
-          "name": "Lait demi-écrémé",
-          "quantity": "100 ml",
-          "calories": 47,
-          "section": "Frais"
-        },
-        {
-          "name": "Mozzarella",
-          "quantity": "150 g",
-          "calories": 375,
-          "section": "Frais"
-        },
-        {
-          "name": "Huile d'olive",
-          "quantity": "10 ml",
-          "calories": 82,
-          "section": "Épicerie salée"
-        },
-        {
-          "name": "Muscade moulue",
-          "quantity": "0,5 g",
-          "calories": 2,
-          "section": "Basiques et épices"
-        },
-        {
-          "name": "Sel",
-          "quantity": "2 g",
-          "calories": 0,
-          "section": "Basiques et épices"
-        }
-      ],
-      "steps": [
-        {
-          "title": "Prépare les épinards",
-          "text": "Préchauffe le four à 190 °C. Cuis 600 g d’épinards surgelés dans une casserole selon le paquet, généralement 8 à 12 minutes. Égoutte-les et presse-les légèrement pour éliminer l’excès d’eau."
-        },
-        {
-          "title": "Prépare les deux garnitures",
-          "text": "Mélange les épinards cuits issus des 600 g avec 250 g de ricotta, 0,5 g de muscade et 1 g de sel. Dans un autre récipient, mélange 700 g de passata avec 100 ml de lait, 10 ml d’huile et le gramme de sel restant."
-        },
-        {
-          "title": "Monte les lasagnes",
-          "text": "Verse une fine couche de sauce au fond du plat. Alterne les 200 g de feuilles de lasagnes, la garniture épinards-ricotta et la sauce tomate. Termine par de la sauce couvrant complètement les pâtes puis 150 g de mozzarella égouttée et déchirée."
-        },
-        {
-          "title": "Fais cuire",
-          "text": "Couvre le plat et enfourne 20 minutes, puis découvre et cuis encore 15 à 20 minutes. Une lame doit traverser facilement les feuilles du centre ; prolonge si elles restent fermes, avec un peu d’eau sur les bords si nécessaire."
-        },
-        {
-          "title": "Laisse reposer",
-          "text": "Attends 5 minutes avant de couper les lasagnes en parts pour que la garniture se tienne."
-        }
-      ]
-    },
-    {
-      "slug": "nouilles-sautees-tofu-carottes-chou",
-      "title": "Nouilles sautées au tofu, carottes et chou",
-      "servings": "2 adultes + 2 jeunes enfants",
-      "vegetarian": true,
-      "meal_types": [
-        "dinner"
-      ],
-      "prep_time_minutes": 15,
-      "cook_time_minutes": 20,
-      "total_time_minutes": 35,
-      "difficulty": "facile",
-      "tags": [
-        "famille",
-        "vegetarien",
-        "automne"
-      ],
-      "raw_alliums": {
-        "garlic": false,
-        "onion": false,
-        "shallot": false
-      },
-      "nutrition": {
-        "calories_total": 2066,
-        "calories_per_serving": 516,
-        "protein_g": 107.0,
-        "carbs_g": 266.5,
-        "fat_g": 58.0
-      },
-      "used_in_weeks": [
-        "2026-W47"
-      ],
-      "status": "active",
-      "summary": "Des nouilles, du tofu doré et des légumes tendres, enrobés de sauce soja douce. Avant de commencer : utilise une grande sauteuse et du tofu ferme bien épongé. Choisis une sauce soja réduite en sel ; ajoute le citron à table selon les goûts.",
-      "ingredients": [
-        {
-          "name": "Nouilles de blé",
-          "quantity": "300 g",
-          "calories": 1050,
-          "section": "Épicerie salée"
-        },
-        {
-          "name": "Tofu ferme nature",
-          "quantity": "400 g",
-          "calories": 580,
-          "section": "Frais"
-        },
-        {
-          "name": "Carottes",
-          "quantity": "350 g",
-          "calories": 140,
-          "section": "Fruits et légumes"
-        },
-        {
-          "name": "Chou blanc",
-          "quantity": "400 g",
-          "calories": 100,
-          "section": "Fruits et légumes"
-        },
-        {
-          "name": "Sauce soja réduite en sel",
-          "quantity": "30 ml",
-          "calories": 16,
-          "section": "Épicerie salée"
-        },
-        {
-          "name": "Huile d'olive",
-          "quantity": "20 ml",
-          "calories": 165,
-          "section": "Épicerie salée"
-        },
-        {
-          "name": "Citron",
-          "quantity": "1 pièce",
-          "calories": 15,
-          "section": "Fruits et légumes"
-        },
-        {
-          "name": "Eau",
-          "quantity": "100 ml (du robinet)",
-          "calories": 0,
-          "section": "Basiques et épices"
-        }
-      ],
-      "steps": [
-        {
-          "title": "Prépare les ingrédients",
-          "text": "Coupe 400 g de tofu ferme épongé en cubes de 1,5 cm. Râpe grossièrement 350 g de carottes et émince finement 400 g de chou blanc. Coupe 1 citron en quartiers."
-        },
-        {
-          "title": "Dore le tofu",
-          "text": "Chauffe 10 ml d’huile dans une grande sauteuse. Fais dorer les 400 g de tofu pendant 7 à 8 minutes en remuant de temps en temps, puis réserve."
-        },
-        {
-          "title": "Attendris les légumes",
-          "text": "Ajoute les 10 ml d’huile restants, les 350 g de carottes et les 400 g de chou. Fais revenir 3 minutes, ajoute 60 ml d’eau et couvre 7 à 8 minutes. Les légumes doivent être tendres ; prolonge si nécessaire."
-        },
-        {
-          "title": "Cuis les nouilles",
-          "text": "Pendant la cuisson des légumes, cuis 300 g de nouilles selon leur paquet dans une casserole d’eau. Égoutte-les sans les laisser sécher."
-        },
-        {
-          "title": "Assemble",
-          "text": "Ajoute les 300 g de nouilles cuites et les 400 g de tofu doré aux légumes. Verse 30 ml de sauce soja et les 40 ml d’eau restants. Mélange 2 minutes à feu moyen. Sers avec les quartiers du citron ; coupe les nouilles dans les assiettes des enfants si besoin."
-        }
-      ]
-    },
-    {
-      "slug": "pizza-blanche-poireaux-chevre-noix",
-      "title": "Pizza blanche aux poireaux, chèvre et noix",
-      "servings": "2 adultes + 2 jeunes enfants",
-      "vegetarian": true,
-      "meal_types": [
-        "dinner"
-      ],
-      "prep_time_minutes": 20,
-      "cook_time_minutes": 25,
-      "total_time_minutes": 45,
-      "difficulty": "facile",
-      "tags": [
-        "famille",
-        "vegetarien",
-        "automne"
-      ],
-      "raw_alliums": {
-        "garlic": false,
-        "onion": false,
-        "shallot": false
-      },
-      "nutrition": {
-        "calories_total": 2675,
-        "calories_per_serving": 669,
-        "protein_g": 89.9,
-        "carbs_g": 275.4,
-        "fat_g": 131.3
-      },
-      "used_in_weeks": [
-        "2026-W47"
-      ],
-      "status": "active",
-      "summary": "Une pizza blanche avec des poireaux fondants, du chèvre et des noix finement concassées. Avant de commencer : prévois deux plaques et une pâte prête à dérouler. Fais bien évaporer l’eau des poireaux ; hache les noix très finement. Avec un four ne prenant qu’une plaque, prévois une seconde fournée.",
-      "ingredients": [
-        {
-          "name": "Pâte à pizza",
-          "quantity": "500 g",
-          "calories": 1250,
-          "section": "Frais"
-        },
-        {
-          "name": "Poireaux",
-          "quantity": "600 g",
-          "calories": 180,
-          "section": "Fruits et légumes"
-        },
-        {
-          "name": "Crème fraîche",
-          "quantity": "120 g",
-          "calories": 360,
-          "section": "Frais"
-        },
-        {
-          "name": "Bûche de chèvre",
-          "quantity": "180 g",
-          "calories": 540,
-          "section": "Frais"
-        },
-        {
-          "name": "Cerneaux de noix",
-          "quantity": "40 g",
-          "calories": 260,
-          "section": "Épicerie salée"
-        },
-        {
-          "name": "Huile d'olive",
-          "quantity": "10 ml",
-          "calories": 82,
-          "section": "Épicerie salée"
-        },
-        {
-          "name": "Thym séché",
-          "quantity": "1 g",
-          "calories": 3,
-          "section": "Basiques et épices"
-        },
-        {
-          "name": "Eau",
-          "quantity": "50 ml (du robinet)",
-          "calories": 0,
-          "section": "Basiques et épices"
-        }
-      ],
-      "steps": [
-        {
-          "title": "Prépare",
-          "text": "Préchauffe le four à 220 °C chaleur tournante. Lave et émince finement 600 g de poireaux. Coupe 180 g de chèvre en rondelles et hache très finement 40 g de noix."
-        },
-        {
-          "title": "Fais fondre les poireaux",
-          "text": "Chauffe 10 ml d’huile dans une sauteuse, ajoute les 600 g de poireaux et 50 ml d’eau. Couvre et cuis 12 minutes à feu moyen-doux, puis découvre 3 minutes : il ne doit plus rester de jus libre."
-        },
-        {
-          "title": "Garnis",
-          "text": "Répartis 500 g de pâte à pizza sur deux plaques. Étale au total 120 g de crème, puis répartis les 600 g de poireaux cuits, les 180 g de chèvre et 1 g de thym. Ne surcharge pas le centre des pizzas."
-        },
-        {
-          "title": "Enfourne",
-          "text": "Enfourne les deux plaques pendant 15 à 20 minutes, en échangeant leurs positions à mi-cuisson. Ajoute les 40 g de noix finement concassées pour les 5 dernières minutes. Les bords et le dessous doivent être cuits et dorés ; prolonge selon l’épaisseur de la pâte."
-        },
-        {
-          "title": "Sers",
-          "text": "Laisse reposer les deux pizzas 2 minutes puis coupe-les en parts. Répartis le chèvre et les noix sur toute la surface pour faciliter le partage."
-        }
-      ]
-    },
-    {
-      "slug": "quenelles-tomate-brocoli-mozzarella",
-      "title": "Quenelles nature gratinées à la tomate, brocoli et mozzarella",
-      "servings": "2 adultes + 2 jeunes enfants",
-      "vegetarian": true,
-      "meal_types": [
-        "lunch"
-      ],
-      "prep_time_minutes": 10,
-      "cook_time_minutes": 30,
-      "total_time_minutes": 40,
-      "difficulty": "facile",
-      "tags": [
-        "famille",
-        "vegetarien",
-        "automne"
-      ],
-      "raw_alliums": {
-        "garlic": false,
-        "onion": false,
-        "shallot": false
-      },
-      "nutrition": {
-        "calories_total": 2104,
-        "calories_per_serving": 526,
-        "protein_g": 88.9,
-        "carbs_g": 186.4,
-        "fat_g": 108.0
-      },
-      "used_in_weeks": [
-        "2026-W47"
-      ],
-      "status": "active",
-      "summary": "Des quenelles nature moelleuses, du brocoli et une sauce tomate généreuse sous la mozzarella. Avant de commencer : choisis des quenelles nature végétariennes à cuire au four et vérifie leur durée sur le paquet. Utilise un plat assez grand pour les laisser gonfler.",
-      "ingredients": [
-        {
-          "name": "Quenelles nature végétariennes",
-          "quantity": "600 g",
-          "calories": 1260,
-          "section": "Frais"
-        },
-        {
-          "name": "Brocoli",
-          "quantity": "600 g",
-          "calories": 204,
-          "section": "Fruits et légumes"
-        },
-        {
-          "name": "Passata nature",
-          "quantity": "600 g",
-          "calories": 180,
-          "section": "Épicerie salée"
-        },
-        {
-          "name": "Mozzarella",
-          "quantity": "150 g",
-          "calories": 375,
-          "section": "Frais"
-        },
-        {
-          "name": "Huile d'olive",
-          "quantity": "10 ml",
-          "calories": 82,
-          "section": "Épicerie salée"
-        },
-        {
-          "name": "Origan séché",
-          "quantity": "1 g",
-          "calories": 3,
-          "section": "Basiques et épices"
-        },
-        {
-          "name": "Eau",
-          "quantity": "150 ml (du robinet)",
-          "calories": 0,
-          "section": "Basiques et épices"
-        }
-      ],
-      "steps": [
-        {
-          "title": "Précuis le brocoli",
-          "text": "Préchauffe le four à 200 °C. Coupe 600 g de brocoli en petites fleurettes et cuis-les 5 minutes à la vapeur ou à l’eau bouillante ; égoutte-les soigneusement."
-        },
-        {
-          "title": "Prépare la sauce",
-          "text": "Mélange 600 g de passata, 150 ml d’eau, 10 ml d’huile et 1 g d’origan dans le plat à gratin."
-        },
-        {
-          "title": "Assemble",
-          "text": "Dispose 600 g de quenelles dans la sauce en les espaçant. Ajoute les 600 g de brocoli précuits autour. Déchire et répartis 150 g de mozzarella."
-        },
-        {
-          "title": "Cuis",
-          "text": "Enfourne 25 à 30 minutes, ou le temps indiqué pour les 600 g de quenelles choisies. Elles doivent être gonflées et bien chaudes au centre, avec une sauce bouillonnante. Si le dessus dore trop vite, couvre le plat."
-        },
-        {
-          "title": "Sers",
-          "text": "Laisse reposer le gratin 3 minutes. Coupe les quenelles et le brocoli en morceaux adaptés aux enfants et sers avec la sauce tomate."
-        }
-      ]
-    },
-    {
-      "slug": "quiche-carottes-chevre-cumin",
-      "title": "Quiche aux carottes, chèvre et cumin",
-      "servings": "2 adultes + 2 jeunes enfants",
-      "vegetarian": true,
-      "meal_types": [
-        "dinner"
-      ],
-      "prep_time_minutes": 20,
-      "cook_time_minutes": 35,
-      "total_time_minutes": 55,
-      "difficulty": "facile",
-      "tags": [
-        "famille",
-        "vegetarien",
-        "automne"
-      ],
-      "raw_alliums": {
-        "garlic": false,
-        "onion": false,
-        "shallot": false
-      },
-      "nutrition": {
-        "calories_total": 2409,
-        "calories_per_serving": 602,
-        "protein_g": 76.0,
-        "carbs_g": 151.3,
-        "fat_g": 161.3
-      },
-      "used_in_weeks": [
-        "2026-W47"
-      ],
-      "status": "active",
-      "summary": "Une quiche moelleuse aux carottes râpées, chèvre et cumin doux. Avant de commencer : choisis une pâte brisée prête à dérouler et un moule de 26 à 28 cm. Fais évaporer l’eau des carottes pour que le fond de pâte cuise correctement.",
-      "ingredients": [
-        {
-          "name": "Pâte brisée",
-          "quantity": "230 g",
-          "calories": 874,
-          "section": "Frais"
-        },
-        {
-          "name": "Carottes",
-          "quantity": "500 g",
-          "calories": 200,
-          "section": "Fruits et légumes"
-        },
-        {
-          "name": "Œufs",
-          "quantity": "4 pièces",
-          "calories": 300,
-          "section": "Frais"
-        },
-        {
-          "name": "Crème fraîche",
-          "quantity": "150 g",
-          "calories": 450,
-          "section": "Frais"
-        },
-        {
-          "name": "Lait demi-écrémé",
-          "quantity": "100 ml",
-          "calories": 47,
-          "section": "Frais"
-        },
-        {
-          "name": "Bûche de chèvre",
-          "quantity": "150 g",
-          "calories": 450,
-          "section": "Frais"
-        },
-        {
-          "name": "Huile d'olive",
-          "quantity": "10 ml",
-          "calories": 82,
-          "section": "Épicerie salée"
-        },
-        {
-          "name": "Cumin moulu",
-          "quantity": "2 g",
-          "calories": 6,
-          "section": "Basiques et épices"
-        },
-        {
-          "name": "Sel",
-          "quantity": "1 g",
-          "calories": 0,
-          "section": "Basiques et épices"
-        },
-        {
-          "name": "Eau",
-          "quantity": "30 ml (du robinet)",
-          "calories": 0,
-          "section": "Basiques et épices"
-        }
-      ],
-      "steps": [
-        {
-          "title": "Prépare le four et les carottes",
-          "text": "Préchauffe le four à 190 °C. Râpe 500 g de carottes. Chauffe 10 ml d’huile dans une poêle, ajoute les carottes et 30 ml d’eau, puis cuis 8 à 10 minutes en remuant jusqu’à ce qu’elles soient tendres et sans eau libre."
-        },
-        {
-          "title": "Prépare la garniture",
-          "text": "Dans un saladier, bats 4 œufs avec 150 g de crème, 100 ml de lait, 2 g de cumin et 1 g de sel. Coupe 150 g de chèvre en petits morceaux."
-        },
-        {
-          "title": "Garnis le fond",
-          "text": "Dispose 230 g de pâte brisée dans le moule avec son papier cuisson et pique-la. Répartis les 500 g de carottes précuites puis les 150 g de chèvre. Verse le mélange aux 4 œufs."
-        },
-        {
-          "title": "Enfourne",
-          "text": "Cuis 30 à 35 minutes dans le bas du four à 190 °C. Le centre doit être pris et le bord doré ; prolonge de 5 minutes si le centre reste liquide."
-        },
-        {
-          "title": "Laisse reposer",
-          "text": "Attends 5 minutes avant de découper la quiche en parts. Elle doit se tenir tout en restant moelleuse."
-        }
-      ]
-    },
-    {
-      "slug": "veloute-potimarron-chataignes-tartines-comte",
-      "title": "Velouté de potimarron et châtaignes, tartines au comté",
-      "servings": "2 adultes + 2 jeunes enfants",
-      "vegetarian": true,
-      "meal_types": [
-        "dinner"
-      ],
-      "prep_time_minutes": 15,
-      "cook_time_minutes": 25,
-      "total_time_minutes": 40,
-      "difficulty": "facile",
-      "tags": [
-        "famille",
-        "vegetarien",
-        "automne"
-      ],
-      "raw_alliums": {
-        "garlic": false,
-        "onion": false,
-        "shallot": false
-      },
-      "nutrition": {
-        "calories_total": 2042,
-        "calories_per_serving": 510,
-        "protein_g": 65.2,
-        "carbs_g": 278.1,
-        "fat_g": 69.6
-      },
-      "used_in_weeks": [
-        "2026-W47"
-      ],
-      "status": "active",
-      "summary": "Un velouté épais de potimarron et châtaignes, avec des tartines croustillantes au comté. Avant de commencer : utilise des châtaignes déjà cuites en bocal. La peau fine d’un potimarron bien lavé peut rester ; retire les graines. Ajoute le liquide progressivement au mixage pour garder une soupe épaisse.",
-      "ingredients": [
-        {
-          "name": "Potimarron",
-          "quantity": "900 g (chair préparée)",
-          "calories": 315,
-          "section": "Fruits et légumes"
-        },
-        {
-          "name": "Châtaignes cuites",
-          "quantity": "250 g",
-          "calories": 450,
-          "section": "Épicerie salée"
-        },
-        {
-          "name": "Crème fraîche",
-          "quantity": "80 g",
-          "calories": 240,
-          "section": "Frais"
-        },
-        {
-          "name": "Pain de campagne",
-          "quantity": "250 g",
-          "calories": 625,
-          "section": "Boulangerie"
-        },
-        {
-          "name": "Comté",
-          "quantity": "100 g",
-          "calories": 410,
-          "section": "Frais"
-        },
-        {
-          "name": "Sel",
-          "quantity": "3 g",
-          "calories": 0,
-          "section": "Basiques et épices"
-        },
-        {
-          "name": "Muscade moulue",
-          "quantity": "0,5 g",
-          "calories": 2,
-          "section": "Basiques et épices"
-        },
-        {
-          "name": "Eau",
-          "quantity": "800 ml (du robinet)",
-          "calories": 0,
-          "section": "Basiques et épices"
-        }
-      ],
-      "steps": [
-        {
-          "title": "Prépare la soupe",
-          "text": "Coupe 900 g de chair de potimarron en dés de 2 cm. Place-les dans une casserole avec 250 g de châtaignes cuites, 800 ml d’eau et jusqu’à 3 g de sel."
-        },
-        {
-          "title": "Fais cuire",
-          "text": "Porte à ébullition puis cuis à petits frémissements, à couvert, pendant 20 à 25 minutes. Le potimarron doit s’écraser facilement sous une fourchette."
-        },
-        {
-          "title": "Prépare les tartines",
-          "text": "Pendant les 10 dernières minutes de cuisson, chauffe le four à 200 °C. Coupe 250 g de pain en petites tartines et répartis 100 g de comté râpé dessus. Enfourne 7 à 10 minutes en surveillant."
-        },
-        {
-          "title": "Mixe",
-          "text": "Réserve une louche du liquide de cuisson. Ajoute 80 g de crème et 0,5 g de muscade au potimarron et aux châtaignes. Mixe finement, puis remets le liquide réservé selon la consistance souhaitée."
-        },
-        {
-          "title": "Sers",
-          "text": "Répartis le velouté et les tartines au comté. Laisse tiédir les portions enfants avant de les servir."
         }
       ]
     }
