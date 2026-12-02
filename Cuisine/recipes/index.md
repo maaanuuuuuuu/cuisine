@@ -221,6 +221,19 @@
 - [[lasagnes-epinards-ricotta-tomate|Lasagnes aux épinards et à la ricotta]]
 - [[gnocchis-potimarron-beurre-sauge|Gnocchis dorés au potimarron et au beurre de sauge]]
 
+## Semaine 2026-W49
+
+- [[pates-cremeuses-chou-kale-haricots-blancs-ricotta|Pâtes crémeuses au chou kale, haricots blancs et ricotta]]
+- [[crumble-sale-courge-poireaux-feta|Crumble salé de courge, poireaux et feta]]
+- [[oeufs-cocotte-petits-pois-comte-mouillettes|Œufs cocotte aux petits pois et comté, mouillettes]]
+- [[gnocchis-sauce-tomate-douce-mozzarella|Gnocchis sauce tomate douce et mozzarella]]
+- [[chili-doux-patate-douce-haricots-rouges-mais-riz|Chili doux de patate douce, haricots rouges et maïs, riz]]
+- [[galettes-pois-chiches-carottes-feta-salade|Galettes de pois chiches, carottes et feta, salade croquante]]
+- [[tartines-chaudes-chevre-betterave-noix|Tartines chaudes au chèvre, betterave et noix]]
+- [[pizza-blanche-brocoli-ricotta-citron|Pizza blanche au brocoli, ricotta et citron]]
+- [[salade-tiede-petit-epeautre-carottes-lentilles-feta|Salade tiède de petit épeautre, carottes rôties, lentilles et feta]]
+- [[gratin-ravioles-poireaux-epinards-comte|Gratin de ravioles aux poireaux, épinards et comté]]
+
 ## Variantes remplacées dans la semaine 2026-W38
 
 - [[gratin-brocoli-carottes-haricots-blancs-ricotta-comte|Gratin de brocoli, carottes, haricots blancs, ricotta et comté]]

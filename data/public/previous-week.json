@@ -1,9 +1,16 @@
-{"week":"2026-W47","title":"Semaine 2026-W47","start_date":"2026-11-16","end_date":"2026-11-22","status":"planned","days":[
-{"label":"Lundi 2026-11-16","date":"2026-11-16","meals":[{"type":"dinner","type_label":"Dîner","recipe_slug":"nouilles-sautees-tofu-carottes-chou","recipe_title":"Nouilles sautées au tofu, carottes et chou"}]},
-{"label":"Mardi 2026-11-17","date":"2026-11-17","meals":[{"type":"dinner","type_label":"Dîner","recipe_slug":"pizza-blanche-poireaux-chevre-noix","recipe_title":"Pizza blanche aux poireaux, chèvre et noix"}]},
-{"label":"Mercredi 2026-11-18","date":"2026-11-18","meals":[{"type":"lunch","type_label":"Déjeuner","recipe_slug":"quenelles-tomate-brocoli-mozzarella","recipe_title":"Quenelles nature gratinées à la tomate, brocoli et mozzarella"},{"type":"dinner","type_label":"Dîner","recipe_slug":"chili-sin-carne-doux-fume-riz","recipe_title":"Chili sin carne doux et fumé, riz"}]},
-{"label":"Jeudi 2026-11-19","date":"2026-11-19","meals":[{"type":"dinner","type_label":"Dîner","recipe_slug":"quiche-carottes-chevre-cumin","recipe_title":"Quiche aux carottes, chèvre et cumin"}]},
-{"label":"Vendredi 2026-11-20","date":"2026-11-20","meals":[{"type":"dinner","type_label":"Dîner","recipe_slug":"veloute-potimarron-chataignes-tartines-comte","recipe_title":"Velouté de potimarron et châtaignes, tartines au comté"}]},
-{"label":"Samedi 2026-11-21","date":"2026-11-21","meals":[{"type":"lunch","type_label":"Déjeuner","recipe_slug":"galettes-pommes-terre-poireaux-comte-yaourt","recipe_title":"Galettes de pommes de terre, poireaux et comté, sauce au yaourt"},{"type":"dinner","type_label":"Dîner","recipe_slug":"pizza-brocoli-champignons-mozzarella","recipe_title":"Pizza maison au brocoli, champignons et mozzarella"}]},
-{"label":"Dimanche 2026-11-22","date":"2026-11-22","meals":[{"type":"lunch","type_label":"Déjeuner","recipe_slug":"lasagnes-epinards-ricotta-tomate","recipe_title":"Lasagnes aux épinards et à la ricotta"},{"type":"dinner","type_label":"Dîner","recipe_slug":"gnocchis-potimarron-beurre-sauge","recipe_title":"Gnocchis dorés au potimarron et au beurre de sauge"}]}
-]}
+{
+  "week": "2026-W48",
+  "title": "Semaine 2026-W48",
+  "start_date": "2026-11-23",
+  "end_date": "2026-11-29",
+  "status": "planned",
+  "days": [
+    {"label":"Lundi 2026-11-23","date":"2026-11-23","meals":[{"type":"dinner","type_label":"Dîner","recipe_slug":"curry-doux-chou-fleur-pois-chiches-lait-coco","recipe_title":"Curry doux de chou-fleur et pois chiches au lait de coco"}]},
+    {"label":"Mardi 2026-11-24","date":"2026-11-24","meals":[{"type":"dinner","type_label":"Dîner","recipe_slug":"butternut-farcie-lentilles-champignons-feta","recipe_title":"Butternut farcie aux lentilles, champignons et feta"}]},
+    {"label":"Mercredi 2026-11-25","date":"2026-11-25","meals":[{"type":"lunch","type_label":"Déjeuner","recipe_slug":"quenelles-gratinees-tomate-mozzarella","recipe_title":"Quenelles gratinées à la tomate et mozzarella"},{"type":"dinner","type_label":"Dîner","recipe_slug":"croques-comte-carottes-rapees-salade-douce","recipe_title":"Croques au comté, carottes râpées et salade douce"}]},
+    {"label":"Jeudi 2026-11-26","date":"2026-11-26","meals":[{"type":"dinner","type_label":"Dîner","recipe_slug":"risotto-poireaux-champignons-comte","recipe_title":"Risotto crémeux aux poireaux, champignons et comté"}]},
+    {"label":"Vendredi 2026-11-27","date":"2026-11-27","meals":[{"type":"dinner","type_label":"Dîner","recipe_slug":"gratin-pommes-terre-brocoli-haricots-blancs-cheddar","recipe_title":"Gratin de pommes de terre, brocoli et haricots blancs au cheddar doux"}]},
+    {"label":"Samedi 2026-11-28","date":"2026-11-28","meals":[{"type":"lunch","type_label":"Déjeuner","recipe_slug":"gaufres-patate-douce-poireaux-creme","recipe_title":"Gaufres salées de patate douce, poireaux à la crème"},{"type":"dinner","type_label":"Dîner","recipe_slug":"pizza-tomate-potimarron-champignons-mozzarella","recipe_title":"Pizza tomate au potimarron, champignons et mozzarella"}]},
+    {"label":"Dimanche 2026-11-29","date":"2026-11-29","meals":[{"type":"lunch","type_label":"Déjeuner","recipe_slug":"couscous-vegetarien-carottes-navets-pois-chiches","recipe_title":"Couscous végétarien aux carottes, navets et pois chiches"},{"type":"dinner","type_label":"Dîner","recipe_slug":"parmentier-lentilles-champignons-carottes","recipe_title":"Parmentier de lentilles aux champignons et carottes"}]}
+  ]
+}
