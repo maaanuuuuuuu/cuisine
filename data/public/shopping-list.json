@@ -1,11 +1,197 @@
 {
-  "week": "2026-W49", "title": "Liste de courses 2026-W49", "status": "planned",
+  "week": "2026-W50",
+  "title": "Liste de courses 2026-W50",
+  "status": "planned",
   "sections": [
-    {"name":"Fruits et légumes","items":[{"name":"Chou kale","quantity":"250 g"},{"name":"Poireaux","quantity":"1,1 kg"},{"name":"Courge butternut ou potimarron","quantity":"1,2 kg"},{"name":"Patate douce","quantity":"700 g"},{"name":"Carottes","quantity":"1,1 kg"},{"name":"Betteraves cuites","quantity":"400 g"},{"name":"Brocoli","quantity":"500 g"},{"name":"Salade verte","quantity":"300 g"},{"name":"Mâche","quantity":"100 g"},{"name":"Citrons","quantity":"4"}]},
-    {"name":"Boulangerie","items":[{"name":"Pain de campagne","quantity":"environ 660 g"},{"name":"Pâte à pizza prête à dérouler","quantity":"500 g"}]},
-    {"name":"Épicerie salée","items":[{"name":"Pâtes courtes","quantity":"320 g"},{"name":"Flocons d’avoine","quantity":"120 g"},{"name":"Farine de blé","quantity":"110 g"},{"name":"Chapelure","quantity":"80 g"},{"name":"Riz basmati","quantity":"300 g"},{"name":"Petit épeautre","quantity":"300 g"},{"name":"Haricots blancs cuits","quantity":"480 g égouttés"},{"name":"Haricots rouges cuits","quantity":"480 g égouttés"},{"name":"Pois chiches cuits","quantity":"480 g égouttés"},{"name":"Lentilles vertes cuites","quantity":"500 g égouttées"},{"name":"Maïs doux","quantity":"280 g égoutté"},{"name":"Coulis de tomate nature","quantity":"700 g"},{"name":"Tomates concassées nature","quantity":"800 g"},{"name":"Bouillon de légumes doux","quantity":"400 ml"},{"name":"Noix","quantity":"70 g"}]},
-    {"name":"Surgelé","items":[{"name":"Petits pois surgelés","quantity":"300 g"},{"name":"Épinards hachés surgelés nature","quantity":"400 g"}]},
-    {"name":"Frais","items":[{"name":"Œufs","quantity":"10"},{"name":"Crème fraîche entière","quantity":"environ 770 g"},{"name":"Lait demi-écrémé","quantity":"300 ml"},{"name":"Beurre doux","quantity":"110 g"},{"name":"Ricotta","quantity":"500 g"},{"name":"Mozzarella","quantity":"450 g"},{"name":"Feta","quantity":"580 g"},{"name":"Comté râpé","quantity":"270 g"},{"name":"Parmesan râpé","quantity":"95 g"},{"name":"Chèvre frais","quantity":"200 g"},{"name":"Yaourt nature","quantity":"125 g"},{"name":"Gnocchis frais nature","quantity":"800 g"},{"name":"Ravioles du Dauphiné","quantity":"600 g"}]},
-    {"name":"Basiques et épices","items":[{"name":"Huile d’olive","quantity":"environ 175 ml"},{"name":"Moutarde douce","quantity":"30 g"},{"name":"Miel doux","quantity":"30 g"},{"name":"Sel et poivre","quantity":"vérifier le placard"},{"name":"Thym séché, muscade, basilic séché et origan séché","quantity":"vérifier le placard"},{"name":"Cumin moulu, paprika doux et paprika fumé doux","quantity":"vérifier le placard"}]}
+    {
+      "name": "Fruits et légumes",
+      "items": [
+        {
+          "name": "Betteraves cuites",
+          "quantity": "400 g"
+        },
+        {
+          "name": "Brocoli",
+          "quantity": "400 g"
+        },
+        {
+          "name": "Carottes",
+          "quantity": "650 g"
+        },
+        {
+          "name": "Céleri-rave",
+          "quantity": "450 g de chair"
+        },
+        {
+          "name": "Champignons de Paris",
+          "quantity": "350 g"
+        },
+        {
+          "name": "Courge butternut",
+          "quantity": "1100 g de chair"
+        },
+        {
+          "name": "Panais",
+          "quantity": "500 g"
+        },
+        {
+          "name": "Poireaux",
+          "quantity": "350 g"
+        },
+        {
+          "name": "Pommes de terre",
+          "quantity": "650 g"
+        },
+        {
+          "name": "Pommes",
+          "quantity": "2"
+        },
+        {
+          "name": "Citrons",
+          "quantity": "5"
+        }
+      ]
+    },
+    {
+      "name": "Boulangerie",
+      "items": [
+        {
+          "name": "Pain de campagne",
+          "quantity": "480 g"
+        },
+        {
+          "name": "Pains pita",
+          "quantity": "4"
+        }
+      ]
+    },
+    {
+      "name": "Épicerie salée",
+      "items": [
+        {
+          "name": "Nouilles soba",
+          "quantity": "300 g"
+        },
+        {
+          "name": "Pâtes courtes",
+          "quantity": "320 g"
+        },
+        {
+          "name": "Quinoa",
+          "quantity": "240 g"
+        },
+        {
+          "name": "Riz basmati",
+          "quantity": "260 g"
+        },
+        {
+          "name": "Semoule de couscous",
+          "quantity": "250 g"
+        },
+        {
+          "name": "Passata nature",
+          "quantity": "620 g"
+        },
+        {
+          "name": "Haricots blancs cuits égouttés",
+          "quantity": "680 g"
+        },
+        {
+          "name": "Lentilles vertes cuites égouttées",
+          "quantity": "400 g"
+        },
+        {
+          "name": "Pois chiches cuits égouttés",
+          "quantity": "400 g"
+        },
+        {
+          "name": "Bouillon de légumes",
+          "quantity": "1400 ml"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "11 c. à soupe"
+        },
+        {
+          "name": "Sauce soja réduite en sel",
+          "quantity": "2 c. à soupe"
+        }
+      ]
+    },
+    {
+      "name": "Surgelé",
+      "items": [
+        {
+          "name": "Épinards surgelés",
+          "quantity": "300 g"
+        },
+        {
+          "name": "Petits pois surgelés",
+          "quantity": "450 g"
+        }
+      ]
+    },
+    {
+      "name": "Frais",
+      "items": [
+        {
+          "name": "Œufs",
+          "quantity": "14"
+        },
+        {
+          "name": "Crème fraîche",
+          "quantity": "330 g"
+        },
+        {
+          "name": "Yaourt nature",
+          "quantity": "200 g"
+        },
+        {
+          "name": "Emmental à présure microbienne",
+          "quantity": "280 g"
+        },
+        {
+          "name": "Feta à présure microbienne",
+          "quantity": "150 g"
+        },
+        {
+          "name": "Mozzarella à présure microbienne",
+          "quantity": "180 g"
+        },
+        {
+          "name": "Pâte feuilletée pur beurre",
+          "quantity": "1"
+        },
+        {
+          "name": "Tofu ferme nature",
+          "quantity": "620 g"
+        }
+      ]
+    },
+    {
+      "name": "Basiques et épices",
+      "items": [
+        {
+          "name": "Sel et poivre",
+          "quantity": ""
+        },
+        {
+          "name": "Cumin moulu",
+          "quantity": "1 c. à café"
+        },
+        {
+          "name": "Muscade moulue",
+          "quantity": "1 pincée"
+        },
+        {
+          "name": "Paprika doux",
+          "quantity": "1 c. à café"
+        },
+        {
+          "name": "Thym séché",
+          "quantity": "1 c. à café"
+        }
+      ]
+    }
   ]
 }

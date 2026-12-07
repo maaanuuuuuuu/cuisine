@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-07",
   "recipes": [
     {
       "slug": "assiettes-melon-mozzarella-tomates-pain-grille",
@@ -23284,6 +23284,946 @@
         {
           "title": "Servir frais",
           "text": "Coupe les 4 wraps houmous, carottes, concombre et feta en deux pour les adultes, et en tronçons plus courts pour les jeunes enfants. Sers tout de suite pour garder les 240 g de wraps souples, les 250 g de carottes râpées juteuses et les 250 g de concombre croquants."
+        }
+      ]
+    },
+    {
+      "slug": "gratin-celeri-pommes-de-terre-haricots-blancs",
+      "title": "Gratin de céleri-rave, pommes de terre et haricots blancs",
+      "summary": "Le céleri-rave se fait discret parmi les pommes de terre précuites ; les haricots blancs rendent le gratin complet.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 18,
+      "cook_time_minutes": 32,
+      "total_time_minutes": 50,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "hiver"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 2031,
+        "calories_per_serving": 508,
+        "protein_g": 77,
+        "carbs_g": 200,
+        "fat_g": 76
+      },
+      "used_in_weeks": [
+        "2026-W50"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Céleri-rave (chair)",
+          "quantity": "450 g",
+          "calories": 190,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Pommes de terre",
+          "quantity": "650 g",
+          "calories": 500,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Haricots blancs cuits égouttés",
+          "quantity": "360 g",
+          "calories": 400,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Crème fraîche",
+          "quantity": "180 g",
+          "calories": 520,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Emmental à présure microbienne",
+          "quantity": "100 g",
+          "calories": 420,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Muscade moulue",
+          "quantity": "1 pincée",
+          "calories": 1,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Sel et poivre",
+          "quantity": "au goût",
+          "calories": 0,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Précuis les légumes",
+          "text": "Préchauffe le four à 200 °C. Épluche 650 g de pommes de terre et prépare 450 g de chair de céleri-rave. Coupe le tout en lamelles de 3 à 4 mm. Fais frémir 10 à 12 min dans l’eau salée, jusqu’à ce que les lamelles se plient, puis égoutte bien."
+        },
+        {
+          "title": "Monte le gratin",
+          "text": "Étale les 650 g de pommes de terre et les 450 g de céleri précuits dans un plat, avec 360 g de haricots blancs rincés. Mélange 180 g de crème avec 1 pincée de muscade, du sel et du poivre ; répartis sur le plat et couvre de 100 g de emmental râpé."
+        },
+        {
+          "title": "Fais dorer",
+          "text": "Enfourne le plat 20 à 22 min à 200 °C. Vérifie que le centre est bien chaud et que la lame traverse facilement les légumes. Laisse reposer 5 min avant de servir."
+        }
+      ]
+    },
+    {
+      "slug": "soba-tofu-brocoli-carottes-sauce-douce",
+      "title": "Nouilles soba au tofu, brocoli et carottes",
+      "summary": "Des nouilles de sarrasin et des légumes émincés finement, avec une sauce soja douce sans ail.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "lunch"
+      ],
+      "prep_time_minutes": 12,
+      "cook_time_minutes": 18,
+      "total_time_minutes": 30,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "hiver"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 2001,
+        "calories_per_serving": 500,
+        "protein_g": 77,
+        "carbs_g": 223,
+        "fat_g": 52
+      },
+      "used_in_weeks": [
+        "2026-W50"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Nouilles soba",
+          "quantity": "300 g",
+          "calories": 1050,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Tofu ferme nature",
+          "quantity": "320 g",
+          "calories": 416,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Brocoli",
+          "quantity": "400 g",
+          "calories": 136,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Carottes",
+          "quantity": "300 g",
+          "calories": 123,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Sauce soja réduite en sel",
+          "quantity": "2 c. à soupe",
+          "calories": 20,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "2 c. à soupe",
+          "calories": 240,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Citron",
+          "quantity": "1",
+          "calories": 16,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prépare les légumes",
+          "text": "Détache 400 g de brocoli en petits bouquets et détaille 300 g de carottes en fins bâtonnets. Éponge puis coupe 320 g de tofu en dés."
+        },
+        {
+          "title": "Dore puis attends le tendre",
+          "text": "Dans une grande sauteuse, dore les 320 g de tofu 8 min dans 1 c. à soupe d’huile d’olive et réserve-les. Ajoute 1 c. à soupe d’huile, les 400 g de brocoli et les 300 g de carottes. Fais sauter 6 à 8 min avec un petit trait d’eau si besoin, jusqu’à ce que les légumes soient tendres."
+        },
+        {
+          "title": "Mélange les nouilles",
+          "text": "Cuis 300 g de soba selon le paquet, égoutte et rince brièvement. Remets-les dans la sauteuse avec les 320 g de tofu, 2 c. à soupe de sauce soja et 1 c. à soupe de jus du citron. Réchauffe en remuant 1 min."
+        }
+      ]
+    },
+    {
+      "slug": "omelette-four-champignons-petits-pois",
+      "title": "Omelette au four aux champignons et petits pois, pain grillé",
+      "summary": "Une omelette épaisse à découper en carrés, avec des champignons dorés et des petits pois doux.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 12,
+      "cook_time_minutes": 25,
+      "total_time_minutes": 37,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "hiver"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 1868,
+        "calories_per_serving": 467,
+        "protein_g": 79,
+        "carbs_g": 143,
+        "fat_g": 80
+      },
+      "used_in_weeks": [
+        "2026-W50"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Œufs",
+          "quantity": "8",
+          "calories": 576,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Champignons de Paris",
+          "quantity": "350 g",
+          "calories": 80,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Petits pois surgelés",
+          "quantity": "200 g",
+          "calories": 156,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Emmental à présure microbienne",
+          "quantity": "80 g",
+          "calories": 336,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Pain de campagne",
+          "quantity": "240 g",
+          "calories": 600,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "1 c. à soupe",
+          "calories": 120,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Sel et poivre",
+          "quantity": "au goût",
+          "calories": 0,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Dore les champignons",
+          "text": "Préchauffe le four à 190 °C. Émince 350 g de champignons et cuis-les dans 1 c. à soupe d’huile d’olive, 7 à 8 min à feu assez vif pour évaporer leur eau."
+        },
+        {
+          "title": "Mélange et cuis",
+          "text": "Ajoute 200 g de petits pois surgelés à la poêle et cuis-les 4 min. Bats 8 œufs avec 80 g de emmental râpé, un peu de sel et de poivre. Mélange aux légumes et verse dans un petit plat chemisé. Cuis 15 à 18 min, jusqu’à ce que le centre soit pris."
+        },
+        {
+          "title": "Prépare le pain",
+          "text": "Grille 240 g de pain de campagne en tranches et sers avec les carrés d’omelette."
+        }
+      ]
+    },
+    {
+      "slug": "pates-epinards-citron-tofu-dore",
+      "title": "Pâtes crémeuses aux épinards et au citron, tofu doré",
+      "summary": "Une sauce citronnée toute douce et des dés de tofu croustillants à servir séparément si les enfants préfèrent.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 10,
+      "cook_time_minutes": 20,
+      "total_time_minutes": 30,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "hiver"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 2176,
+        "calories_per_serving": 544,
+        "protein_g": 82,
+        "carbs_g": 245,
+        "fat_g": 65
+      },
+      "used_in_weeks": [
+        "2026-W50"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Pâtes courtes",
+          "quantity": "320 g",
+          "calories": 1140,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Épinards surgelés",
+          "quantity": "300 g",
+          "calories": 75,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Tofu ferme nature",
+          "quantity": "300 g",
+          "calories": 390,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Crème fraîche",
+          "quantity": "150 g",
+          "calories": 435,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Citron",
+          "quantity": "1",
+          "calories": 16,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "1 c. à soupe",
+          "calories": 120,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Sel et poivre",
+          "quantity": "au goût",
+          "calories": 0,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Lance les pâtes",
+          "text": "Fais cuire 320 g de pâtes courtes à l’eau salée selon le paquet. Réserve 100 ml d’eau de cuisson avant d’égoutter."
+        },
+        {
+          "title": "Dore le tofu",
+          "text": "Éponge 300 g de tofu, coupe-le en dés et fais-les dorer 8 à 10 min dans 1 c. à soupe d’huile d’olive, en les retournant."
+        },
+        {
+          "title": "Prépare la sauce",
+          "text": "Dans la casserole, chauffe 300 g d’épinards surgelés à couvert jusqu’à ce qu’ils soient bien chauds, puis laisse l’excès d’eau s’évaporer. Ajoute 150 g de crème, le zeste de ½ citron et 1 c. à soupe de jus du même citron. Sale et poivre légèrement."
+        },
+        {
+          "title": "Mélange et sers",
+          "text": "Ajoute les 320 g de pâtes cuites à la sauce, détends avec 2 à 4 c. à soupe de l’eau réservée et sers avec les 300 g de tofu doré."
+        }
+      ]
+    },
+    {
+      "slug": "pitas-oeufs-carottes-sauce-yaourt",
+      "title": "Pitas aux œufs durs et carottes, sauce au yaourt",
+      "summary": "Un déjeuner à assembler à table : les enfants peuvent garnir leur pita ou manger les ingrédients séparément.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "lunch"
+      ],
+      "prep_time_minutes": 10,
+      "cook_time_minutes": 10,
+      "total_time_minutes": 20,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "hiver"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 1443,
+        "calories_per_serving": 361,
+        "protein_g": 66,
+        "carbs_g": 166,
+        "fat_g": 43
+      },
+      "used_in_weeks": [
+        "2026-W50"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Pains pita",
+          "quantity": "4",
+          "calories": 720,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Œufs",
+          "quantity": "6",
+          "calories": 432,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Carottes",
+          "quantity": "350 g",
+          "calories": 145,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Yaourt nature",
+          "quantity": "200 g",
+          "calories": 130,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Citron",
+          "quantity": "1",
+          "calories": 16,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Sel et poivre",
+          "quantity": "au goût",
+          "calories": 0,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Cuis les œufs",
+          "text": "Plonge 6 œufs dans l’eau frémissante et cuis-les 10 min. Refroidis-les sous l’eau, écale-les, puis coupe-les en quartiers."
+        },
+        {
+          "title": "Prépare la garniture",
+          "text": "Râpe 350 g de carottes. Mélange 200 g de yaourt avec 1 c. à soupe de jus du citron, une pincée de sel et un peu de poivre."
+        },
+        {
+          "title": "Garnis les pitas",
+          "text": "Réchauffe 4 pains pita selon le paquet. Répartis les 6 œufs, les 350 g de carottes râpées et les 200 g de sauce dans les 4 pains, ou sers en bols séparés."
+        }
+      ]
+    },
+    {
+      "slug": "riz-pilaf-courge-lentilles-vertes",
+      "title": "Riz pilaf à la courge rôtie et aux lentilles vertes",
+      "summary": "Un pilaf moelleux avec des dés de courge rôtie et des lentilles déjà cuites pour garder une préparation courte.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 12,
+      "cook_time_minutes": 30,
+      "total_time_minutes": 42,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "hiver"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 1944,
+        "calories_per_serving": 486,
+        "protein_g": 48,
+        "carbs_g": 262,
+        "fat_g": 34
+      },
+      "used_in_weeks": [
+        "2026-W50"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Riz basmati",
+          "quantity": "260 g",
+          "calories": 925,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Courge butternut (chair)",
+          "quantity": "650 g",
+          "calories": 290,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Lentilles vertes cuites égouttées",
+          "quantity": "400 g",
+          "calories": 440,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Bouillon de légumes",
+          "quantity": "500 ml",
+          "calories": 25,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "2 c. à soupe",
+          "calories": 240,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Cumin moulu",
+          "quantity": "1 c. à café",
+          "calories": 8,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Citron",
+          "quantity": "1",
+          "calories": 16,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Sel et poivre",
+          "quantity": "au goût",
+          "calories": 0,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Rôtis la courge",
+          "text": "Préchauffe le four à 210 °C. Coupe 650 g de chair de butternut en dés de 2 cm. Mélange-les avec 1 c. à soupe d’huile d’olive, 1 c. à café de cumin et une pincée de sel. Enfourne 25 à 30 min, jusqu’à ce qu’un couteau traverse les dés."
+        },
+        {
+          "title": "Cuis le pilaf",
+          "text": "Remue 260 g de riz basmati rincé dans 1 c. à soupe d’huile d’olive pendant 1 min. Ajoute 500 ml de bouillon chaud, couvre et cuis à feu doux 12 à 15 min, jusqu’à absorption. Laisse reposer 5 min à couvert."
+        },
+        {
+          "title": "Réunis le tout",
+          "text": "Rince 400 g de lentilles cuites et réchauffe-les avec le riz 3 min. Incorpore les 650 g de courge rôtie sans l’écraser. Ajoute 1 à 2 c. à soupe de jus du citron, puis rectifie sel et poivre."
+        }
+      ]
+    },
+    {
+      "slug": "salade-tiede-quinoa-betteraves-pomme-feta",
+      "title": "Salade tiède de quinoa, betteraves, pomme et feta",
+      "summary": "Des betteraves déjà cuites, une pomme fraîche et du quinoa tiède, avec la feta à ajouter au dernier moment.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "lunch"
+      ],
+      "prep_time_minutes": 12,
+      "cook_time_minutes": 16,
+      "total_time_minutes": 28,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "hiver"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 1891,
+        "calories_per_serving": 473,
+        "protein_g": 53,
+        "carbs_g": 219,
+        "fat_g": 65
+      },
+      "used_in_weeks": [
+        "2026-W50"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Quinoa",
+          "quantity": "240 g",
+          "calories": 890,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Betteraves cuites",
+          "quantity": "400 g",
+          "calories": 170,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Pommes",
+          "quantity": "2",
+          "calories": 175,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Feta à présure microbienne",
+          "quantity": "150 g",
+          "calories": 400,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Citron",
+          "quantity": "1",
+          "calories": 16,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "2 c. à soupe",
+          "calories": 240,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Sel et poivre",
+          "quantity": "au goût",
+          "calories": 0,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Cuis le quinoa",
+          "text": "Rince 240 g de quinoa puis cuis-le dans 480 ml d’eau légèrement salée, environ 14 à 16 min à feu doux. Laisse reposer 5 min à couvert."
+        },
+        {
+          "title": "Coupe la garniture",
+          "text": "Coupe 400 g de betteraves cuites en dés. Coupe 2 pommes en petits dés ou en lamelles fines et arrose-les de 1 c. à soupe de jus du citron."
+        },
+        {
+          "title": "Assaisonne",
+          "text": "Mélange les 240 g de quinoa cuits avec les 400 g de betteraves et les 2 pommes. Ajoute 2 c. à soupe d’huile d’olive et encore 1 c. à soupe de jus du citron, puis émiette 150 g de feta au-dessus. Ajuste le sel et le poivre."
+        }
+      ]
+    },
+    {
+      "slug": "semoule-pois-chiches-petits-pois-tomate",
+      "title": "Semoule aux pois chiches et petits pois, sauce tomate douce",
+      "summary": "Un dîner en vingt minutes avec des ingrédients du placard et du congélateur, sans légume à éplucher.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 5,
+      "cook_time_minutes": 15,
+      "total_time_minutes": 20,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "hiver"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 1931,
+        "calories_per_serving": 483,
+        "protein_g": 61,
+        "carbs_g": 281,
+        "fat_g": 34
+      },
+      "used_in_weeks": [
+        "2026-W50"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Semoule de couscous",
+          "quantity": "250 g",
+          "calories": 900,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Pois chiches cuits égouttés",
+          "quantity": "400 g",
+          "calories": 560,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Petits pois surgelés",
+          "quantity": "250 g",
+          "calories": 195,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Passata nature",
+          "quantity": "500 g",
+          "calories": 150,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "1 c. à soupe",
+          "calories": 120,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Paprika doux",
+          "quantity": "1 c. à café",
+          "calories": 6,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Sel et poivre",
+          "quantity": "au goût",
+          "calories": 0,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Fais mijoter la sauce",
+          "text": "Chauffe 1 c. à soupe d’huile d’olive avec 1 c. à café de paprika doux quelques secondes. Ajoute 500 g de passata et 400 g de pois chiches rincés. Laisse frémir 5 min."
+        },
+        {
+          "title": "Ajoute les petits pois",
+          "text": "Verse 250 g de petits pois encore surgelés dans la sauce et laisse frémir 8 à 10 min, jusqu’à ce qu’ils soient tendres. Ajoute un peu de sel et de poivre."
+        },
+        {
+          "title": "Prépare la semoule",
+          "text": "Verse sur 250 g de semoule la quantité d’eau bouillante indiquée sur le paquet, environ 250 ml. Couvre 5 min, égrène à la fourchette, puis sers avec toute la sauce."
+        }
+      ]
+    },
+    {
+      "slug": "tarte-fine-courge-tomate-mozzarella",
+      "title": "Tarte fine à la courge, tomate et mozzarella",
+      "summary": "Une grande tarte à partager, avec des lamelles de courge déjà tendres et une pâte bien croustillante.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 35,
+      "total_time_minutes": 50,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "hiver"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 1759,
+        "calories_per_serving": 440,
+        "protein_g": 51,
+        "carbs_g": 198,
+        "fat_g": 70
+      },
+      "used_in_weeks": [
+        "2026-W50"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Pâte feuilletée pur beurre",
+          "quantity": "1",
+          "calories": 950,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Courge butternut (chair)",
+          "quantity": "450 g",
+          "calories": 200,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Passata nature",
+          "quantity": "120 g",
+          "calories": 36,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Mozzarella à présure microbienne",
+          "quantity": "180 g",
+          "calories": 450,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "1 c. à soupe",
+          "calories": 120,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Thym séché",
+          "quantity": "1 c. à café",
+          "calories": 3,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Sel et poivre",
+          "quantity": "au goût",
+          "calories": 0,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Précuis la courge",
+          "text": "Chauffe le four à 210 °C. Coupe 450 g de chair de butternut en lamelles de 5 mm. Mélange-les à 1 c. à soupe d’huile d’olive, 1 c. à café de thym et un peu de sel. Fais-les rôtir 15 min, jusqu’à ce qu’elles soient presque tendres."
+        },
+        {
+          "title": "Garnis la pâte",
+          "text": "Déroule 1 pâte feuilletée sur une plaque et pique le centre. Étale 120 g de passata en laissant un bord de 2 cm. Ajoute les 450 g de courge puis 180 g de mozzarella bien égouttée et déchirée. Poivre légèrement."
+        },
+        {
+          "title": "Fais croustiller",
+          "text": "Enfourne 18 à 20 min à 210 °C dans le bas du four, jusqu’à ce que le bord soit bien doré et le dessous cuit. Attends 3 min avant de découper."
+        }
+      ]
+    },
+    {
+      "slug": "veloute-panais-poireaux-haricots-blancs",
+      "title": "Velouté de panais, poireaux et haricots blancs, tartines au emmental",
+      "summary": "Un velouté blanc et doux, épaissi par les haricots plutôt que par une grande quantité de crème.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 25,
+      "total_time_minutes": 40,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "hiver"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 2020,
+        "calories_per_serving": 505,
+        "protein_g": 70,
+        "carbs_g": 206,
+        "fat_g": 62
+      },
+      "used_in_weeks": [
+        "2026-W50"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Panais",
+          "quantity": "500 g",
+          "calories": 375,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Poireaux",
+          "quantity": "350 g",
+          "calories": 110,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Haricots blancs cuits égouttés",
+          "quantity": "320 g",
+          "calories": 350,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Bouillon de légumes",
+          "quantity": "900 ml",
+          "calories": 45,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Pain de campagne",
+          "quantity": "240 g",
+          "calories": 600,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Emmental à présure microbienne",
+          "quantity": "100 g",
+          "calories": 420,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "1 c. à soupe",
+          "calories": 120,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Sel et poivre",
+          "quantity": "au goût",
+          "calories": 0,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Fais fondre les poireaux",
+          "text": "Lave 350 g de poireaux et émince le blanc et le vert tendre. Fais-les revenir 5 min dans 1 c. à soupe d’huile d’olive. Épluche et coupe 500 g de panais en petits dés."
+        },
+        {
+          "title": "Cuis et mixe",
+          "text": "Ajoute les 500 g de panais et 900 ml de bouillon. Laisse frémir 17 à 20 min, jusqu’à tendreté. Incorpore 320 g de haricots blancs rincés et réchauffe 3 min. Mixe, puis sale et poivre légèrement. Pour un velouté plus fluide, ajoute un peu d’eau."
+        },
+        {
+          "title": "Gratine les tartines",
+          "text": "Répartis 100 g de emmental râpé sur 240 g de pain de campagne en tranches. Passe-les 3 à 5 min sous le gril en surveillant et sers avec le velouté."
         }
       ]
     }

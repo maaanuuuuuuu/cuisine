@@ -1,5 +1,18 @@
 # Index des recettes
 
+## Semaine 2026-W50
+
+- [[gratin-celeri-pommes-de-terre-haricots-blancs|Gratin de céleri-rave, pommes de terre et haricots blancs]]
+- [[soba-tofu-brocoli-carottes-sauce-douce|Nouilles soba au tofu, brocoli et carottes]]
+- [[omelette-four-champignons-petits-pois|Omelette au four aux champignons et petits pois, pain grillé]]
+- [[pitas-oeufs-carottes-sauce-yaourt|Pitas aux œufs durs et carottes, sauce au yaourt]]
+- [[pates-epinards-citron-tofu-dore|Pâtes crémeuses aux épinards et au citron, tofu doré]]
+- [[riz-pilaf-courge-lentilles-vertes|Riz pilaf à la courge rôtie et aux lentilles vertes]]
+- [[salade-tiede-quinoa-betteraves-pomme-feta|Salade tiède de quinoa, betteraves, pomme et feta]]
+- [[semoule-pois-chiches-petits-pois-tomate|Semoule aux pois chiches et petits pois, sauce tomate douce]]
+- [[tarte-fine-courge-tomate-mozzarella|Tarte fine à la courge, tomate et mozzarella]]
+- [[veloute-panais-poireaux-haricots-blancs|Velouté de panais, poireaux et haricots blancs, tartines au emmental]]
+
 ## Semaine 2026-W48
 
 - [[butternut-farcie-lentilles-champignons-feta|Butternut farcie aux lentilles, champignons et feta]]
