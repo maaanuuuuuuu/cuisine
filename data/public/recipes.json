@@ -3218,7 +3218,8 @@
         "fat_g": 90
       },
       "used_in_weeks": [
-        "2026-W45"
+        "2026-W45",
+        "2026-W51"
       ],
       "status": "active",
       "ingredients": [
@@ -5286,7 +5287,9 @@
         "carbs_g": 199,
         "fat_g": 102
       },
-      "used_in_weeks": [],
+      "used_in_weeks": [
+        "2026-W51"
+      ],
       "status": "active",
       "ingredients": [
         {
@@ -11539,7 +11542,8 @@
         "fat_g": 76
       },
       "used_in_weeks": [
-        "2026-W46"
+        "2026-W46",
+        "2026-W51"
       ],
       "status": "active",
       "ingredients": [
@@ -13635,7 +13639,8 @@
         "fat_g": 74
       },
       "used_in_weeks": [
-        "2026-W25"
+        "2026-W25",
+        "2026-W51"
       ],
       "status": "active",
       "ingredients": [
@@ -13853,7 +13858,8 @@
       "servings": "2 adultes + 2 jeunes enfants",
       "vegetarian": true,
       "meal_types": [
-        "lunch"
+        "lunch",
+        "dinner"
       ],
       "prep_time_minutes": 15,
       "cook_time_minutes": 10,
@@ -13879,7 +13885,9 @@
         "carbs_g": 372,
         "fat_g": 106
       },
-      "used_in_weeks": [],
+      "used_in_weeks": [
+        "2026-W51"
+      ],
       "status": "active",
       "ingredients": [
         {
@@ -15709,7 +15717,8 @@
         "fat_g": 55
       },
       "used_in_weeks": [
-        "2026-W37"
+        "2026-W37",
+        "2026-W51"
       ],
       "status": "active",
       "ingredients": [
@@ -17340,7 +17349,9 @@
         "carbs_g": 382,
         "fat_g": 127
       },
-      "used_in_weeks": [],
+      "used_in_weeks": [
+        "2026-W51"
+      ],
       "status": "active",
       "ingredients": [
         {
@@ -19267,7 +19278,8 @@
         "fat_g": 79
       },
       "used_in_weeks": [
-        "2026-W41"
+        "2026-W41",
+        "2026-W51"
       ],
       "status": "active",
       "ingredients": [
@@ -21280,7 +21292,8 @@
         "fat_g": 52
       },
       "used_in_weeks": [
-        "2026-W41"
+        "2026-W41",
+        "2026-W51"
       ],
       "status": "active",
       "ingredients": [
@@ -24257,9 +24270,7 @@
         "fat_g": 67,
         "calories_per_serving": 514
       },
-      "used_in_weeks": [
-        "2026-W51"
-      ],
+      "used_in_weeks": [],
       "status": "active",
       "ingredients": [
         {
@@ -24344,9 +24355,7 @@
         "fat_g": 48,
         "calories_per_serving": 450
       },
-      "used_in_weeks": [
-        "2026-W51"
-      ],
+      "used_in_weeks": [],
       "status": "active",
       "ingredients": [
         {
@@ -24431,9 +24440,7 @@
         "fat_g": 51,
         "calories_per_serving": 371
       },
-      "used_in_weeks": [
-        "2026-W51"
-      ],
+      "used_in_weeks": [],
       "status": "active",
       "ingredients": [
         {
@@ -24512,9 +24519,7 @@
         "fat_g": 42,
         "calories_per_serving": 425
       },
-      "used_in_weeks": [
-        "2026-W51"
-      ],
+      "used_in_weeks": [],
       "status": "active",
       "ingredients": [
         {
@@ -24599,9 +24604,7 @@
         "fat_g": 63,
         "calories_per_serving": 378
       },
-      "used_in_weeks": [
-        "2026-W51"
-      ],
+      "used_in_weeks": [],
       "status": "active",
       "ingredients": [
         {
@@ -24686,9 +24689,7 @@
         "fat_g": 54,
         "calories_per_serving": 419
       },
-      "used_in_weeks": [
-        "2026-W51"
-      ],
+      "used_in_weeks": [],
       "status": "active",
       "ingredients": [
         {
@@ -24779,9 +24780,7 @@
         "fat_g": 57,
         "calories_per_serving": 393
       },
-      "used_in_weeks": [
-        "2026-W51"
-      ],
+      "used_in_weeks": [],
       "status": "active",
       "ingredients": [
         {
@@ -24860,9 +24859,7 @@
         "fat_g": 85,
         "calories_per_serving": 569
       },
-      "used_in_weeks": [
-        "2026-W51"
-      ],
+      "used_in_weeks": [],
       "status": "active",
       "ingredients": [
         {
@@ -24947,9 +24944,7 @@
         "fat_g": 39,
         "calories_per_serving": 461
       },
-      "used_in_weeks": [
-        "2026-W51"
-      ],
+      "used_in_weeks": [],
       "status": "active",
       "ingredients": [
         {
@@ -25046,9 +25041,7 @@
         "fat_g": 48,
         "calories_per_serving": 405
       },
-      "used_in_weeks": [
-        "2026-W51"
-      ],
+      "used_in_weeks": [],
       "status": "active",
       "ingredients": [
         {
@@ -25106,6 +25099,104 @@
         {
           "title": "Dore les tartines",
           "text": "Répartis 100 g de chèvre sur 220 g de pain de campagne tranché. Passe sous le gril 3 à 5 min en surveillant ; sers avec le velouté."
+        }
+      ]
+    },
+    {
+      "slug": "tofu-citron-paprika-chou-pommes-de-terre",
+      "title": "Tofu doré au citron et paprika, chou fondant et pommes de terre",
+      "summary": "Un plat d’hiver tout en douceur : pommes de terre rôties et dés de tofu croustillants, avec du chou fondant au citron.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 25,
+      "total_time_minutes": 40,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "tofu",
+        "hiver"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 1460,
+        "calories_per_serving": 365,
+        "protein_g": 72,
+        "carbs_g": 165,
+        "fat_g": 57
+      },
+      "used_in_weeks": [
+        "2026-W51"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Pommes de terre",
+          "quantity": "800 g",
+          "calories": 616,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Chou blanc",
+          "quantity": "400 g",
+          "calories": 100,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Tofu ferme nature",
+          "quantity": "400 g",
+          "calories": 480,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "30 ml",
+          "calories": 243,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Citron",
+          "quantity": "1",
+          "calories": 15,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Paprika doux",
+          "quantity": "1 c. à café",
+          "calories": 6,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Sel et poivre",
+          "quantity": "selon goût",
+          "calories": null,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Rôtir les pommes de terre",
+          "text": "Préchauffe le four à 220 °C. Coupe les 800 g de pommes de terre en dés de 2 cm. Mélange avec 15 ml d’huile d’olive et une pincée de sel. Étale sur une plaque et enfourne 25 minutes, en remuant à mi-cuisson."
+        },
+        {
+          "title": "Faire fondre le chou",
+          "text": "Émince 400 g de chou blanc. Dans une sauteuse, fais-le revenir avec 5 ml d’huile d’olive pendant 2 minutes. Ajoute 60 ml d’eau et couvre 12 à 15 minutes à feu doux. Découvre pour évaporer l’eau restante."
+        },
+        {
+          "title": "Dorer le tofu",
+          "text": "Éponge 400 g de tofu ferme et coupe-le en dés. Fais dorer dans 10 ml d’huile d’olive pendant 8 à 10 minutes en retournant les dés. Ajoute 1 c. à café de paprika doux et le jus d’un demi-citron en fin de cuisson."
+        },
+        {
+          "title": "Servir",
+          "text": "Termine les 400 g de chou avec le jus du demi-citron restant et un peu de poivre. Sers avec les 800 g de pommes de terre rôties et les 400 g de tofu doré. Pour les petits, coupe le chou et le tofu finement si besoin."
         }
       ]
     }

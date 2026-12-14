@@ -20,7 +20,7 @@ nutrition:
   carbs_g: 250
   fat_g: 42
   calories_per_serving: 425
-used_in_weeks: ["2026-W51"]
+used_in_weeks: []
 status: active
 ---
 
@@ -53,6 +53,6 @@ Les haricots blancs accompagnent les gnocchis et deux légumes.
 
 ## Utilisation
 
-- [Semaine 2026-W51](../weeks/2026-W51.md)
+- Recette conservée dans le carnet, sans créneau dans le menu en cours.
 
 Les valeurs nutritionnelles sont des estimations pour l’ensemble du plat, sauf la moyenne par quart de plat.

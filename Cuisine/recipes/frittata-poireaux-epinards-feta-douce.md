@@ -20,7 +20,7 @@ nutrition:
   protein_g: 94
   carbs_g: 126
   fat_g: 90
-used_in_weeks: ["2026-W45"]
+used_in_weeks: ["2026-W45", "2026-W51"]
 status: active
 ---
 
@@ -60,6 +60,7 @@ Les œufs et la feta apportent des protéines, les poireaux et épinards apporte
 
 ## Utilisation
 
+- [Semaine 2026-W51](../weeks/2026-W51.md)
 - Prévue pour le dîner du **vendredi 6 novembre 2026**, semaine **2026-W45**.
 - [[../weeks/2026-W45|2026-W45]]
 

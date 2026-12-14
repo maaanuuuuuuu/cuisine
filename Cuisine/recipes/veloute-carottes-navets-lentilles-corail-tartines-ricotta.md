@@ -20,7 +20,7 @@ nutrition:
   protein_g: 102
   carbs_g: 343
   fat_g: 52
-used_in_weeks: ["2026-W41"]
+used_in_weeks: ["2026-W41", "2026-W51"]
 status: active
 ---
 
@@ -90,6 +90,7 @@ Les **700 g de carottes** et les **350 g de navets doux** donnent une base gén�
 
 ## Utilisation
 
+- [Semaine 2026-W51](../weeks/2026-W51.md)
 - Prévue pour le dîner du **dimanche 11 octobre 2026**, semaine **2026-W41**.
 - [[../weeks/2026-W41|2026-W41]]
 

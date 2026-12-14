@@ -20,7 +20,7 @@ nutrition:
   carbs_g: 215
   fat_g: 48
   calories_per_serving: 405
-used_in_weeks: ["2026-W51"]
+used_in_weeks: []
 status: active
 ---
 
@@ -54,6 +54,6 @@ Le velouté rassemble légumes et légumineuses, les tartines donnent de la tenu
 
 ## Utilisation
 
-- [Semaine 2026-W51](../weeks/2026-W51.md)
+- Recette conservée dans le carnet, sans créneau dans le menu en cours.
 
 Les valeurs nutritionnelles sont des estimations pour l’ensemble du plat, sauf la moyenne par quart de plat.

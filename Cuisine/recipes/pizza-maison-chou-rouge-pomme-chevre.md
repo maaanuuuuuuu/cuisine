@@ -20,7 +20,7 @@ nutrition:
   carbs_g: 230
   fat_g: 85
   calories_per_serving: 569
-used_in_weeks: ["2026-W51"]
+used_in_weeks: []
 status: active
 ---
 
@@ -53,6 +53,6 @@ La pâte rassasie, le chèvre fournit des protéines et le chou apporte du croqu
 
 ## Utilisation
 
-- [Semaine 2026-W51](../weeks/2026-W51.md)
+- Recette conservée dans le carnet, sans créneau dans le menu en cours.
 
 Les valeurs nutritionnelles sont des estimations pour l’ensemble du plat, sauf la moyenne par quart de plat.

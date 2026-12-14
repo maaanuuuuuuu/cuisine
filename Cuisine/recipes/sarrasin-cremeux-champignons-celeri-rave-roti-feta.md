@@ -20,7 +20,7 @@ nutrition:
   protein_g: 99
   carbs_g: 382
   fat_g: 127
-used_in_weeks: []
+used_in_weeks: ["2026-W51"]
 status: active
 ---
 
@@ -64,6 +64,7 @@ Le sarrasin apporte des glucides complexes et des protéines végétales, tandis
 
 ## Utilisation
 
+- [Semaine 2026-W51](../weeks/2026-W51.md)
 
 
 

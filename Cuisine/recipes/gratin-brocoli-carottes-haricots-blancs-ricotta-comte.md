@@ -20,7 +20,7 @@ nutrition:
   protein_g: 131
   carbs_g: 199
   fat_g: 102
-used_in_weeks: []
+used_in_weeks: ["2026-W51"]
 status: active
 ---
 
@@ -71,6 +71,7 @@ Les **650 g de brocoli** et les **450 g de carottes** donnent une vraie base de 
 
 ## Utilisation
 
+- [Semaine 2026-W51](../weeks/2026-W51.md)
 - Recette remplacée dans la semaine **2026-W38** par une lasagne végétarienne.
 - Portions : **2 adultes + 2 jeunes enfants**.
 - Service conseillé hors planning : laisser tiédir quelques minutes pour les enfants ; compléter avec un fruit ou un yaourt nature si les appétits sont grands.

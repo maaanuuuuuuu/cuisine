@@ -2,16 +2,16 @@
 
 ## Semaine 2026-W51
 
-- [[boulgour-chou-fleur-carottes-pois-chiches-yaourt|Bol de boulgour, chou-fleur et carottes rôtis, sauce au yaourt]]
-- [[croques-chevre-pomme-epinards|Croques au chèvre, pomme et épinards]]
-- [[galettes-sarrasin-poireaux-oeuf-emmental|Galettes de sarrasin aux poireaux, œuf et emmental]]
-- [[gnocchis-poelee-courge-epinards-haricots-blancs|Gnocchis poêlés à la courge, épinards et haricots blancs]]
-- [[gratin-pommes-de-terre-chou-fleur-ricotta|Gratin de pommes de terre, chou-fleur et ricotta]]
-- [[shakshuka-douce-poireaux-tomates-pain|Œufs mijotés à la tomate et aux poireaux, pain grillé]]
-- [[orge-perle-poireaux-champignons-tofu-fume|Orge perlé aux champignons, poireaux et tofu fumé]]
-- [[penne-brocoli-petits-pois-citron|Penne crémeuses au brocoli, petits pois et citron]]
-- [[pizza-maison-chou-rouge-pomme-chevre|Pizza blanche au chou rouge, pomme et chèvre]]
-- [[veloute-courge-carottes-haricots-blancs-tartines-chevre|Velouté de courge, carottes et haricots blancs, tartines au chèvre]]
+- [[frittata-poireaux-epinards-feta-douce|Frittata aux poireaux fondants, épinards et feta douce]]
+- [[gratin-brocoli-carottes-haricots-blancs-ricotta-comte|Gratin de brocoli, carottes, haricots blancs, ricotta et comté]]
+- [[pitas-houmous-doux-betterave-feta-pomme|Pitas au houmous doux, betterave, feta et pomme]]
+- [[quenelles-sauce-tomate-carottes-vapeur|Quenelles sauce tomate douce et carottes vapeur]]
+- [[quesadillas-douces-haricots-rouges-mais-carottes-mozzarella|Quesadillas douces aux haricots rouges, maïs, carottes et mozzarella]]
+- [[salade-lentilles-carottes-pomme-chevre-frais|Salade de lentilles, carottes et pomme au chèvre frais]]
+- [[sarrasin-cremeux-champignons-celeri-rave-roti-feta|Sarrasin crémeux aux champignons, céleri-rave rôti et feta douce]]
+- [[tartines-comte-poire-noix-salade-douce|Tartines comté, poire, noix et salade douce]]
+- [[tofu-citron-paprika-chou-pommes-de-terre|Tofu doré au citron et paprika, chou fondant et pommes de terre]]
+- [[veloute-carottes-navets-lentilles-corail-tartines-ricotta|Velouté de carottes, navets doux et lentilles corail, tartines ricotta]]
 
 ## Semaine 2026-W50
 

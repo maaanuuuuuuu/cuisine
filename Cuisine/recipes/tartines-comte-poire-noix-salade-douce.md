@@ -20,7 +20,7 @@ nutrition:
   protein_g: 60
   carbs_g: 183
   fat_g: 79
-used_in_weeks: ["2026-W41"]
+used_in_weeks: ["2026-W41", "2026-W51"]
 status: active
 ---
 
@@ -86,6 +86,7 @@ Les **260 g de pain de campagne** apportent les glucides du déjeuner, tandis qu
 
 ## Utilisation
 
+- [Semaine 2026-W51](../weeks/2026-W51.md)
 - Semaine : **2026-W41**
 - Repas : **dimanche 11 octobre 2026, déjeuner**
 - Brief : **2026-W41-dimanche-lunch**

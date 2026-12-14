@@ -20,7 +20,7 @@ nutrition:
   protein_g: 63
   carbs_g: 217
   fat_g: 76
-used_in_weeks: ["2026-W46"]
+used_in_weeks: ["2026-W46", "2026-W51"]
 status: active
 ---
 
@@ -70,6 +70,7 @@ Les pitas apportent l'énergie du repas, tandis que le houmous et la feta fourni
 
 ## Utilisation
 
+- [Semaine 2026-W51](../weeks/2026-W51.md)
 - Prévue pour le déjeuner du **samedi 14 novembre 2026**, semaine **2026-W46**.
 - [[../weeks/2026-W46|2026-W46]]
 

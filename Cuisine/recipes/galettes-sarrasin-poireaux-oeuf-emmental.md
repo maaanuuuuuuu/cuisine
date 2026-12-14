@@ -20,7 +20,7 @@ nutrition:
   carbs_g: 169
   fat_g: 57
   calories_per_serving: 393
-used_in_weeks: ["2026-W51"]
+used_in_weeks: []
 status: active
 ---
 
@@ -52,6 +52,6 @@ Le sarrasin et les poireaux accompagnent les protéines des œufs et du fromage.
 
 ## Utilisation
 
-- [Semaine 2026-W51](../weeks/2026-W51.md)
+- Recette conservée dans le carnet, sans créneau dans le menu en cours.
 
 Les valeurs nutritionnelles sont des estimations pour l’ensemble du plat, sauf la moyenne par quart de plat.

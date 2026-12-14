@@ -12,8 +12,8 @@
         {
           "type": "dinner",
           "type_label": "Dîner",
-          "recipe_slug": "penne-brocoli-petits-pois-citron",
-          "recipe_title": "Penne crémeuses au brocoli, petits pois et citron"
+          "recipe_slug": "quesadillas-douces-haricots-rouges-mais-carottes-mozzarella",
+          "recipe_title": "Quesadillas douces aux haricots rouges, maïs, carottes et mozzarella"
         }
       ]
     },
@@ -24,8 +24,8 @@
         {
           "type": "dinner",
           "type_label": "Dîner",
-          "recipe_slug": "orge-perle-poireaux-champignons-tofu-fume",
-          "recipe_title": "Orge perlé aux champignons, poireaux et tofu fumé"
+          "recipe_slug": "sarrasin-cremeux-champignons-celeri-rave-roti-feta",
+          "recipe_title": "Sarrasin crémeux aux champignons, céleri-rave rôti et feta douce"
         }
       ]
     },
@@ -36,14 +36,14 @@
         {
           "type": "lunch",
           "type_label": "Déjeuner",
-          "recipe_slug": "croques-chevre-pomme-epinards",
-          "recipe_title": "Croques au chèvre, pomme et épinards"
+          "recipe_slug": "pitas-houmous-doux-betterave-feta-pomme",
+          "recipe_title": "Pitas au houmous doux, betterave, feta et pomme"
         },
         {
           "type": "dinner",
           "type_label": "Dîner",
-          "recipe_slug": "gnocchis-poelee-courge-epinards-haricots-blancs",
-          "recipe_title": "Gnocchis poêlés à la courge, épinards et haricots blancs"
+          "recipe_slug": "quenelles-sauce-tomate-carottes-vapeur",
+          "recipe_title": "Quenelles sauce tomate douce et carottes vapeur"
         }
       ]
     },
@@ -54,8 +54,8 @@
         {
           "type": "dinner",
           "type_label": "Dîner",
-          "recipe_slug": "gratin-pommes-de-terre-chou-fleur-ricotta",
-          "recipe_title": "Gratin de pommes de terre, chou-fleur et ricotta"
+          "recipe_slug": "frittata-poireaux-epinards-feta-douce",
+          "recipe_title": "Frittata aux poireaux fondants, épinards et feta douce"
         }
       ]
     },
@@ -66,8 +66,8 @@
         {
           "type": "dinner",
           "type_label": "Dîner",
-          "recipe_slug": "shakshuka-douce-poireaux-tomates-pain",
-          "recipe_title": "Œufs mijotés à la tomate et aux poireaux, pain grillé"
+          "recipe_slug": "veloute-carottes-navets-lentilles-corail-tartines-ricotta",
+          "recipe_title": "Velouté de carottes, navets doux et lentilles corail, tartines ricotta"
         }
       ]
     },
@@ -78,14 +78,14 @@
         {
           "type": "lunch",
           "type_label": "Déjeuner",
-          "recipe_slug": "galettes-sarrasin-poireaux-oeuf-emmental",
-          "recipe_title": "Galettes de sarrasin aux poireaux, œuf et emmental"
+          "recipe_slug": "salade-lentilles-carottes-pomme-chevre-frais",
+          "recipe_title": "Salade de lentilles, carottes et pomme au chèvre frais"
         },
         {
           "type": "dinner",
           "type_label": "Dîner",
-          "recipe_slug": "pizza-maison-chou-rouge-pomme-chevre",
-          "recipe_title": "Pizza blanche au chou rouge, pomme et chèvre"
+          "recipe_slug": "gratin-brocoli-carottes-haricots-blancs-ricotta-comte",
+          "recipe_title": "Gratin de brocoli, carottes, haricots blancs, ricotta et comté"
         }
       ]
     },
@@ -96,14 +96,14 @@
         {
           "type": "lunch",
           "type_label": "Déjeuner",
-          "recipe_slug": "boulgour-chou-fleur-carottes-pois-chiches-yaourt",
-          "recipe_title": "Bol de boulgour, chou-fleur et carottes rôtis, sauce au yaourt"
+          "recipe_slug": "tartines-comte-poire-noix-salade-douce",
+          "recipe_title": "Tartines comté, poire, noix et salade douce"
         },
         {
           "type": "dinner",
           "type_label": "Dîner",
-          "recipe_slug": "veloute-courge-carottes-haricots-blancs-tartines-chevre",
-          "recipe_title": "Velouté de courge, carottes et haricots blancs, tartines au chèvre"
+          "recipe_slug": "tofu-citron-paprika-chou-pommes-de-terre",
+          "recipe_title": "Tofu doré au citron et paprika, chou fondant et pommes de terre"
         }
       ]
     }

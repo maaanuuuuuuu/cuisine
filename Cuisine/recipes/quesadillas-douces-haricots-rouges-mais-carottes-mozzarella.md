@@ -4,7 +4,7 @@ slug: quesadillas-douces-haricots-rouges-mais-carottes-mozzarella
 title: "Quesadillas douces aux haricots rouges, maïs, carottes et mozzarella"
 servings: "2 adultes + 2 jeunes enfants"
 vegetarian: true
-meal_types: ["lunch"]
+meal_types: ["lunch", "dinner"]
 prep_time_minutes: 15
 cook_time_minutes: 10
 total_time_minutes: 25
@@ -20,7 +20,7 @@ nutrition:
   protein_g: 122
   carbs_g: 372
   fat_g: 106
-used_in_weeks: []
+used_in_weeks: ["2026-W51"]
 status: active
 ---
 
@@ -68,6 +68,7 @@ Les tortillas apportent l'énergie du repas, tandis que les **480 g de haricots 
 
 ## Utilisation
 
+- [Semaine 2026-W51](../weeks/2026-W51.md)
 
 
 

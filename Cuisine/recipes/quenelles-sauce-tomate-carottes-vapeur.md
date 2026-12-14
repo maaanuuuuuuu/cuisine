@@ -20,7 +20,7 @@ nutrition:
   protein_g: 57
   carbs_g: 260
   fat_g: 74
-used_in_weeks: ["2026-W25"]
+used_in_weeks: ["2026-W25", "2026-W51"]
 status: active
 ---
 
@@ -81,6 +81,7 @@ Les quenelles apportent une base douce et rassasiante, la semoule complète l'ap
 
 ## Utilisation
 
+- [Semaine 2026-W51](../weeks/2026-W51.md)
 - Semaine : **2026-W25**
 - Repas : **mercredi 17 juin 2026, dîner**
 - Brief : **2026-W25-mercredi-dinner**
