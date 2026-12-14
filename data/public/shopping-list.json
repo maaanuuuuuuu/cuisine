@@ -1,42 +1,34 @@
 {
-  "week": "2026-W50",
-  "title": "Liste de courses 2026-W50",
+  "week": "2026-W51",
+  "title": "Liste de courses 2026-W51",
   "status": "planned",
   "sections": [
     {
       "name": "Fruits et légumes",
       "items": [
         {
-          "name": "Betteraves cuites",
-          "quantity": "400 g"
-        },
-        {
           "name": "Brocoli",
-          "quantity": "400 g"
+          "quantity": "450 g"
         },
         {
           "name": "Carottes",
-          "quantity": "650 g"
-        },
-        {
-          "name": "Céleri-rave",
-          "quantity": "450 g de chair"
+          "quantity": "700 g"
         },
         {
           "name": "Champignons de Paris",
           "quantity": "350 g"
         },
         {
-          "name": "Courge butternut",
-          "quantity": "1100 g de chair"
+          "name": "Chou rouge",
+          "quantity": "330 g"
         },
         {
-          "name": "Panais",
-          "quantity": "500 g"
+          "name": "Chou-fleur",
+          "quantity": "1150 g"
         },
         {
           "name": "Poireaux",
-          "quantity": "350 g"
+          "quantity": "1000 g"
         },
         {
           "name": "Pommes de terre",
@@ -44,11 +36,11 @@
         },
         {
           "name": "Pommes",
-          "quantity": "2"
+          "quantity": "4"
         },
         {
-          "name": "Citrons",
-          "quantity": "5"
+          "name": "Citron",
+          "quantity": "2"
         }
       ]
     },
@@ -57,11 +49,7 @@
       "items": [
         {
           "name": "Pain de campagne",
-          "quantity": "480 g"
-        },
-        {
-          "name": "Pains pita",
-          "quantity": "4"
+          "quantity": "780 g"
         }
       ]
     },
@@ -69,52 +57,32 @@
       "name": "Épicerie salée",
       "items": [
         {
-          "name": "Nouilles soba",
-          "quantity": "300 g"
-        },
-        {
-          "name": "Pâtes courtes",
-          "quantity": "320 g"
-        },
-        {
-          "name": "Quinoa",
+          "name": "Boulgour sec",
           "quantity": "240 g"
         },
         {
-          "name": "Riz basmati",
-          "quantity": "260 g"
+          "name": "Orge perlé sec",
+          "quantity": "280 g"
         },
         {
-          "name": "Semoule de couscous",
-          "quantity": "250 g"
+          "name": "Penne sèches",
+          "quantity": "320 g"
         },
         {
-          "name": "Passata nature",
-          "quantity": "620 g"
+          "name": "Tomates concassées",
+          "quantity": "400 g"
         },
         {
           "name": "Haricots blancs cuits égouttés",
-          "quantity": "680 g"
-        },
-        {
-          "name": "Lentilles vertes cuites égouttées",
-          "quantity": "400 g"
+          "quantity": "480 g"
         },
         {
           "name": "Pois chiches cuits égouttés",
-          "quantity": "400 g"
-        },
-        {
-          "name": "Bouillon de légumes",
-          "quantity": "1400 ml"
+          "quantity": "540 g"
         },
         {
           "name": "Huile d’olive",
-          "quantity": "11 c. à soupe"
-        },
-        {
-          "name": "Sauce soja réduite en sel",
-          "quantity": "2 c. à soupe"
+          "quantity": "10 c. à soupe"
         }
       ]
     },
@@ -122,12 +90,16 @@
       "name": "Surgelé",
       "items": [
         {
+          "name": "Courge en dés surgelée",
+          "quantity": "950 g"
+        },
+        {
           "name": "Épinards surgelés",
-          "quantity": "300 g"
+          "quantity": "350 g"
         },
         {
           "name": "Petits pois surgelés",
-          "quantity": "450 g"
+          "quantity": "200 g"
         }
       ]
     },
@@ -136,35 +108,47 @@
       "items": [
         {
           "name": "Œufs",
-          "quantity": "14"
+          "quantity": "10"
         },
         {
           "name": "Crème fraîche",
-          "quantity": "330 g"
-        },
-        {
-          "name": "Yaourt nature",
           "quantity": "200 g"
         },
         {
-          "name": "Emmental à présure microbienne",
-          "quantity": "280 g"
+          "name": "Lait",
+          "quantity": "150 ml"
         },
         {
-          "name": "Feta à présure microbienne",
+          "name": "Yaourt nature",
           "quantity": "150 g"
         },
         {
-          "name": "Mozzarella à présure microbienne",
-          "quantity": "180 g"
+          "name": "Chèvre en bûche à présure microbienne",
+          "quantity": "360 g"
         },
         {
-          "name": "Pâte feuilletée pur beurre",
-          "quantity": "1"
+          "name": "Emmental à présure microbienne",
+          "quantity": "310 g"
         },
         {
-          "name": "Tofu ferme nature",
-          "quantity": "620 g"
+          "name": "Ricotta",
+          "quantity": "250 g"
+        },
+        {
+          "name": "Galettes de sarrasin prêtes à garnir",
+          "quantity": "6"
+        },
+        {
+          "name": "Gnocchis frais",
+          "quantity": "600 g"
+        },
+        {
+          "name": "Pâte à pizza fraîche",
+          "quantity": "500 g"
+        },
+        {
+          "name": "Tofu fumé",
+          "quantity": "240 g"
         }
       ]
     },
@@ -172,8 +156,12 @@
       "name": "Basiques et épices",
       "items": [
         {
-          "name": "Sel et poivre",
-          "quantity": ""
+          "name": "Poivre",
+          "quantity": "au goût"
+        },
+        {
+          "name": "Sel",
+          "quantity": "au goût"
         },
         {
           "name": "Cumin moulu",
@@ -188,8 +176,8 @@
           "quantity": "1 c. à café"
         },
         {
-          "name": "Thym séché",
-          "quantity": "1 c. à café"
+          "name": "Bouillon de légumes",
+          "quantity": "1500 ml"
         }
       ]
     }

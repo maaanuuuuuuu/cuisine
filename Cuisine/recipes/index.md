@@ -1,5 +1,18 @@
 # Index des recettes
 
+## Semaine 2026-W51
+
+- [[boulgour-chou-fleur-carottes-pois-chiches-yaourt|Bol de boulgour, chou-fleur et carottes rôtis, sauce au yaourt]]
+- [[croques-chevre-pomme-epinards|Croques au chèvre, pomme et épinards]]
+- [[galettes-sarrasin-poireaux-oeuf-emmental|Galettes de sarrasin aux poireaux, œuf et emmental]]
+- [[gnocchis-poelee-courge-epinards-haricots-blancs|Gnocchis poêlés à la courge, épinards et haricots blancs]]
+- [[gratin-pommes-de-terre-chou-fleur-ricotta|Gratin de pommes de terre, chou-fleur et ricotta]]
+- [[shakshuka-douce-poireaux-tomates-pain|Œufs mijotés à la tomate et aux poireaux, pain grillé]]
+- [[orge-perle-poireaux-champignons-tofu-fume|Orge perlé aux champignons, poireaux et tofu fumé]]
+- [[penne-brocoli-petits-pois-citron|Penne crémeuses au brocoli, petits pois et citron]]
+- [[pizza-maison-chou-rouge-pomme-chevre|Pizza blanche au chou rouge, pomme et chèvre]]
+- [[veloute-courge-carottes-haricots-blancs-tartines-chevre|Velouté de courge, carottes et haricots blancs, tartines au chèvre]]
+
 ## Semaine 2026-W50
 
 - [[gratin-celeri-pommes-de-terre-haricots-blancs|Gratin de céleri-rave, pommes de terre et haricots blancs]]

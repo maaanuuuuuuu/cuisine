@@ -1,109 +1,109 @@
 {
-  "week": "2026-W50",
-  "title": "Semaine 2026-W50",
-  "start_date": "2026-12-07",
-  "end_date": "2026-12-13",
+  "week": "2026-W51",
+  "title": "Semaine 2026-W51",
+  "start_date": "2026-12-14",
+  "end_date": "2026-12-20",
   "status": "planned",
   "days": [
     {
-      "label": "Lundi 2026-12-07",
-      "date": "2026-12-07",
+      "label": "Lundi 2026-12-14",
+      "date": "2026-12-14",
       "meals": [
         {
           "type": "dinner",
           "type_label": "Dîner",
-          "recipe_slug": "pates-epinards-citron-tofu-dore",
-          "recipe_title": "Pâtes crémeuses aux épinards et au citron, tofu doré"
+          "recipe_slug": "penne-brocoli-petits-pois-citron",
+          "recipe_title": "Penne crémeuses au brocoli, petits pois et citron"
         }
       ]
     },
     {
-      "label": "Mardi 2026-12-08",
-      "date": "2026-12-08",
+      "label": "Mardi 2026-12-15",
+      "date": "2026-12-15",
       "meals": [
         {
           "type": "dinner",
           "type_label": "Dîner",
-          "recipe_slug": "riz-pilaf-courge-lentilles-vertes",
-          "recipe_title": "Riz pilaf à la courge rôtie et aux lentilles vertes"
+          "recipe_slug": "orge-perle-poireaux-champignons-tofu-fume",
+          "recipe_title": "Orge perlé aux champignons, poireaux et tofu fumé"
         }
       ]
     },
     {
-      "label": "Mercredi 2026-12-09",
-      "date": "2026-12-09",
+      "label": "Mercredi 2026-12-16",
+      "date": "2026-12-16",
       "meals": [
         {
           "type": "lunch",
           "type_label": "Déjeuner",
-          "recipe_slug": "pitas-oeufs-carottes-sauce-yaourt",
-          "recipe_title": "Pitas aux œufs durs et carottes, sauce au yaourt"
+          "recipe_slug": "croques-chevre-pomme-epinards",
+          "recipe_title": "Croques au chèvre, pomme et épinards"
         },
         {
           "type": "dinner",
           "type_label": "Dîner",
-          "recipe_slug": "semoule-pois-chiches-petits-pois-tomate",
-          "recipe_title": "Semoule aux pois chiches et petits pois, sauce tomate douce"
+          "recipe_slug": "gnocchis-poelee-courge-epinards-haricots-blancs",
+          "recipe_title": "Gnocchis poêlés à la courge, épinards et haricots blancs"
         }
       ]
     },
     {
-      "label": "Jeudi 2026-12-10",
-      "date": "2026-12-10",
+      "label": "Jeudi 2026-12-17",
+      "date": "2026-12-17",
       "meals": [
         {
           "type": "dinner",
           "type_label": "Dîner",
-          "recipe_slug": "gratin-celeri-pommes-de-terre-haricots-blancs",
-          "recipe_title": "Gratin de céleri-rave, pommes de terre et haricots blancs"
+          "recipe_slug": "gratin-pommes-de-terre-chou-fleur-ricotta",
+          "recipe_title": "Gratin de pommes de terre, chou-fleur et ricotta"
         }
       ]
     },
     {
-      "label": "Vendredi 2026-12-11",
-      "date": "2026-12-11",
+      "label": "Vendredi 2026-12-18",
+      "date": "2026-12-18",
       "meals": [
         {
           "type": "dinner",
           "type_label": "Dîner",
-          "recipe_slug": "omelette-four-champignons-petits-pois",
-          "recipe_title": "Omelette au four aux champignons et petits pois, pain grillé"
+          "recipe_slug": "shakshuka-douce-poireaux-tomates-pain",
+          "recipe_title": "Œufs mijotés à la tomate et aux poireaux, pain grillé"
         }
       ]
     },
     {
-      "label": "Samedi 2026-12-12",
-      "date": "2026-12-12",
+      "label": "Samedi 2026-12-19",
+      "date": "2026-12-19",
       "meals": [
         {
           "type": "lunch",
           "type_label": "Déjeuner",
-          "recipe_slug": "salade-tiede-quinoa-betteraves-pomme-feta",
-          "recipe_title": "Salade tiède de quinoa, betteraves, pomme et feta"
+          "recipe_slug": "galettes-sarrasin-poireaux-oeuf-emmental",
+          "recipe_title": "Galettes de sarrasin aux poireaux, œuf et emmental"
         },
         {
           "type": "dinner",
           "type_label": "Dîner",
-          "recipe_slug": "tarte-fine-courge-tomate-mozzarella",
-          "recipe_title": "Tarte fine à la courge, tomate et mozzarella"
+          "recipe_slug": "pizza-maison-chou-rouge-pomme-chevre",
+          "recipe_title": "Pizza blanche au chou rouge, pomme et chèvre"
         }
       ]
     },
     {
-      "label": "Dimanche 2026-12-13",
-      "date": "2026-12-13",
+      "label": "Dimanche 2026-12-20",
+      "date": "2026-12-20",
       "meals": [
         {
           "type": "lunch",
           "type_label": "Déjeuner",
-          "recipe_slug": "soba-tofu-brocoli-carottes-sauce-douce",
-          "recipe_title": "Nouilles soba au tofu, brocoli et carottes"
+          "recipe_slug": "boulgour-chou-fleur-carottes-pois-chiches-yaourt",
+          "recipe_title": "Bol de boulgour, chou-fleur et carottes rôtis, sauce au yaourt"
         },
         {
           "type": "dinner",
           "type_label": "Dîner",
-          "recipe_slug": "veloute-panais-poireaux-haricots-blancs",
-          "recipe_title": "Velouté de panais, poireaux et haricots blancs, tartines au emmental"
+          "recipe_slug": "veloute-courge-carottes-haricots-blancs-tartines-chevre",
+          "recipe_title": "Velouté de courge, carottes et haricots blancs, tartines au chèvre"
         }
       ]
     }

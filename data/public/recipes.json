@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-14T07:04:04.711Z",
   "recipes": [
     {
       "slug": "assiettes-melon-mozzarella-tomates-pain-grille",
@@ -24224,6 +24224,888 @@
         {
           "title": "Gratine les tartines",
           "text": "Répartis 100 g de emmental râpé sur 240 g de pain de campagne en tranches. Passe-les 3 à 5 min sous le gril en surveillant et sers avec le velouté."
+        }
+      ]
+    },
+    {
+      "slug": "penne-brocoli-petits-pois-citron",
+      "title": "Penne crémeuses au brocoli, petits pois et citron",
+      "summary": "Une sauce crémeuse légère au citron enrobe le brocoli et les petits pois.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 12,
+      "cook_time_minutes": 18,
+      "total_time_minutes": 30,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "hiver"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 2057,
+        "protein_g": 70,
+        "carbs_g": 278,
+        "fat_g": 67,
+        "calories_per_serving": 514
+      },
+      "used_in_weeks": [
+        "2026-W51"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Penne sèches",
+          "quantity": "320 g",
+          "calories": 1120,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Brocoli",
+          "quantity": "450 g",
+          "calories": 153,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Petits pois surgelés",
+          "quantity": "200 g",
+          "calories": 160,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Crème fraîche",
+          "quantity": "120 g",
+          "calories": 346,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Emmental à présure microbienne",
+          "quantity": "70 g",
+          "calories": 266,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Citron",
+          "quantity": "1",
+          "calories": 12,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prépare le brocoli",
+          "text": "Coupe 450 g de brocoli en petits bouquets et émince le pied pelé."
+        },
+        {
+          "title": "Cuis le tout",
+          "text": "Fais cuire 320 g de penne dans de l’eau salée selon le paquet. Ajoute les 450 g de brocoli et 200 g de petits pois 5 min avant la fin. Réserve 100 ml d’eau de cuisson avant d’égoutter."
+        },
+        {
+          "title": "Lie la sauce",
+          "text": "Remets le tout sur feu doux avec 120 g de crème et 70 g d’emmental râpé. Ajoute l’eau réservée par cuillerées, puis le zeste et le jus d’un demi-citron non traité. Goûte et ajoute le reste du citron si nécessaire."
+        }
+      ]
+    },
+    {
+      "slug": "orge-perle-poireaux-champignons-tofu-fume",
+      "title": "Orge perlé aux champignons, poireaux et tofu fumé",
+      "summary": "L’orge reste moelleux et les dés de tofu fumé sont dorés à part.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 14,
+      "cook_time_minutes": 32,
+      "total_time_minutes": 46,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "hiver"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 1800,
+        "protein_g": 76,
+        "carbs_g": 236,
+        "fat_g": 48,
+        "calories_per_serving": 450
+      },
+      "used_in_weeks": [
+        "2026-W51"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Orge perlé sec",
+          "quantity": "280 g",
+          "calories": 980,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Champignons de Paris",
+          "quantity": "350 g",
+          "calories": 77,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Poireaux",
+          "quantity": "300 g",
+          "calories": 93,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Tofu fumé",
+          "quantity": "240 g",
+          "calories": 380,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "2 c. à soupe",
+          "calories": 240,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Bouillon de légumes",
+          "quantity": "750 ml",
+          "calories": 30,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Lance l’orge",
+          "text": "Rince 280 g d’orge et fais-le frémir dans 750 ml de bouillon selon le paquet, environ 25 à 30 min. Égoutte l’éventuel excédent quand les grains sont tendres."
+        },
+        {
+          "title": "Dore la garniture",
+          "text": "Émince 300 g de poireaux et 350 g de champignons. Fais dorer 240 g de tofu fumé en dés dans 1 c. à soupe d’huile, puis réserve. Dans la même poêle, fais revenir les poireaux et champignons avec 1 c. à soupe d’huile environ 12 min, jusqu’à évaporation de l’eau."
+        },
+        {
+          "title": "Assemble",
+          "text": "Mélange l’orge cuit avec les poireaux et les champignons et le tofu doré. Poivre légèrement et sers chaud."
+        }
+      ]
+    },
+    {
+      "slug": "croques-chevre-pomme-epinards",
+      "title": "Croques au chèvre, pomme et épinards",
+      "summary": "De fines tranches de pomme apportent du croquant au chèvre doux.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "lunch"
+      ],
+      "prep_time_minutes": 10,
+      "cook_time_minutes": 10,
+      "total_time_minutes": 20,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "hiver"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 1485,
+        "protein_g": 57,
+        "carbs_g": 148,
+        "fat_g": 51,
+        "calories_per_serving": 371
+      },
+      "used_in_weeks": [
+        "2026-W51"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Pain de campagne",
+          "quantity": "320 g",
+          "calories": 800,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Chèvre en bûche à présure microbienne",
+          "quantity": "120 g",
+          "calories": 355,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Pommes",
+          "quantity": "2",
+          "calories": 160,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Épinards surgelés",
+          "quantity": "200 g",
+          "calories": 50,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "1 c. à soupe",
+          "calories": 120,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prépare la garniture",
+          "text": "Fais chauffer 200 g d’épinards dans une poêle et laisse leur eau s’évaporer. Coupe 2 pommes en tranches fines et 120 g de chèvre en rondelles."
+        },
+        {
+          "title": "Monte les croques",
+          "text": "Répartis les épinards, les 2 pommes et les 120 g de chèvre entre 8 tranches tirées des 320 g de pain. Badigeonne l’extérieur avec 1 c. à soupe d’huile au total."
+        },
+        {
+          "title": "Fais dorer",
+          "text": "Cuis les 4 croques à feu moyen environ 3 min par face, jusqu’à ce que le fromage soit chaud. Coupe en triangles et laisse tiédir."
+        }
+      ]
+    },
+    {
+      "slug": "gnocchis-poelee-courge-epinards-haricots-blancs",
+      "title": "Gnocchis poêlés à la courge, épinards et haricots blancs",
+      "summary": "Une poêle et des légumes déjà découpés pour un dîner express.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 8,
+      "cook_time_minutes": 17,
+      "total_time_minutes": 25,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "hiver"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 1698,
+        "protein_g": 52,
+        "carbs_g": 250,
+        "fat_g": 42,
+        "calories_per_serving": 425
+      },
+      "used_in_weeks": [
+        "2026-W51"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Gnocchis frais",
+          "quantity": "600 g",
+          "calories": 930,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Courge en dés surgelée",
+          "quantity": "400 g",
+          "calories": 160,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Épinards surgelés",
+          "quantity": "150 g",
+          "calories": 38,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Haricots blancs cuits égouttés",
+          "quantity": "240 g",
+          "calories": 260,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Emmental à présure microbienne",
+          "quantity": "50 g",
+          "calories": 190,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "1 c. à soupe",
+          "calories": 120,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Cuis les légumes",
+          "text": "Mets 400 g de courge et 150 g d’épinards surgelés dans une grande poêle avec 50 ml d’eau. Couvre 8 à 10 min, puis découvre pour faire évaporer l’eau. La courge doit se laisser percer facilement. Réserve."
+        },
+        {
+          "title": "Dore les gnocchis",
+          "text": "Dans la même poêle, fais cuire 600 g de gnocchis compatibles avec la cuisson à la poêle dans 1 c. à soupe d’huile, selon le paquet. À défaut, cuis-les brièvement à l’eau puis égoutte-les avant de les dorer."
+        },
+        {
+          "title": "Réunis le tout",
+          "text": "Remets les légumes, ajoute 240 g de haricots rincés et réchauffe 3 min. Termine avec 50 g d’emmental râpé, sel et poivre."
+        }
+      ]
+    },
+    {
+      "slug": "gratin-pommes-de-terre-chou-fleur-ricotta",
+      "title": "Gratin de pommes de terre, chou-fleur et ricotta",
+      "summary": "Pommes de terre précuites et chou-fleur tendre, nappés de ricotta et gratinés.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 18,
+      "cook_time_minutes": 35,
+      "total_time_minutes": 53,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "hiver"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 1511,
+        "protein_g": 73,
+        "carbs_g": 167,
+        "fat_g": 63,
+        "calories_per_serving": 378
+      },
+      "used_in_weeks": [
+        "2026-W51"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Pommes de terre",
+          "quantity": "650 g",
+          "calories": 500,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Chou-fleur",
+          "quantity": "650 g",
+          "calories": 163,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Ricotta",
+          "quantity": "250 g",
+          "calories": 435,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Lait",
+          "quantity": "150 ml",
+          "calories": 70,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Emmental à présure microbienne",
+          "quantity": "90 g",
+          "calories": 342,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Muscade moulue",
+          "quantity": "1 pincée",
+          "calories": 1,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Précuis les légumes",
+          "text": "Préchauffe le four à 200 °C. Coupe 650 g de pommes de terre en lamelles de 4 mm. Fais-les frémir 9 min dans de l’eau salée, en ajoutant 650 g de chou-fleur en petits bouquets pour les 5 dernières minutes. Égoutte bien."
+        },
+        {
+          "title": "Prépare la sauce",
+          "text": "Fouette 250 g de ricotta avec 150 ml de lait, 1 pincée de muscade et un peu de sel et de poivre."
+        },
+        {
+          "title": "Fais gratiner",
+          "text": "Mets les pommes de terre et le chou-fleur dans un plat, répartis la sauce et parsème 90 g d’emmental. Enfourne environ 25 min : un couteau doit traverser une lamelle sans résistance."
+        }
+      ]
+    },
+    {
+      "slug": "shakshuka-douce-poireaux-tomates-pain",
+      "title": "Œufs mijotés à la tomate et aux poireaux, pain grillé",
+      "summary": "Des œufs pris dans une sauce douce aux tomates et poireaux.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 12,
+      "cook_time_minutes": 22,
+      "total_time_minutes": 34,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "hiver"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 1676,
+        "protein_g": 73,
+        "carbs_g": 182,
+        "fat_g": 54,
+        "calories_per_serving": 419
+      },
+      "used_in_weeks": [
+        "2026-W51"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Œufs",
+          "quantity": "6",
+          "calories": 432,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Poireaux",
+          "quantity": "300 g",
+          "calories": 93,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Tomates concassées",
+          "quantity": "400 g",
+          "calories": 104,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Pois chiches cuits égouttés",
+          "quantity": "240 g",
+          "calories": 320,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Pain de campagne",
+          "quantity": "240 g",
+          "calories": 600,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "1 c. à soupe",
+          "calories": 120,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Paprika doux",
+          "quantity": "1 c. à café",
+          "calories": 7,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prépare la sauce",
+          "text": "Émince 300 g de poireaux. Fais-les fondre 7 min dans 1 c. à soupe d’huile. Ajoute 400 g de tomates, 240 g de pois chiches rincés et 1 c. à café de paprika doux. Laisse épaissir 8 min à découvert."
+        },
+        {
+          "title": "Cuis les œufs",
+          "text": "Fais 6 creux dans la sauce et casse 1 œuf dans chacun. Couvre et cuis doucement 6 à 10 min, jusqu’à ce que blancs et jaunes soient pris pour les enfants."
+        },
+        {
+          "title": "Sers",
+          "text": "Fais griller 240 g de pain de campagne et sers avec la sauce et les 6 œufs."
+        }
+      ]
+    },
+    {
+      "slug": "galettes-sarrasin-poireaux-oeuf-emmental",
+      "title": "Galettes de sarrasin aux poireaux, œuf et emmental",
+      "summary": "Des galettes déjà prêtes, garnies de poireaux fondants.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "lunch"
+      ],
+      "prep_time_minutes": 13,
+      "cook_time_minutes": 18,
+      "total_time_minutes": 31,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "hiver"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 1572,
+        "protein_g": 61,
+        "carbs_g": 169,
+        "fat_g": 57,
+        "calories_per_serving": 393
+      },
+      "used_in_weeks": [
+        "2026-W51"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Galettes de sarrasin prêtes à garnir",
+          "quantity": "6",
+          "calories": 660,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Poireaux",
+          "quantity": "400 g",
+          "calories": 124,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Œufs",
+          "quantity": "4",
+          "calories": 288,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Emmental à présure microbienne",
+          "quantity": "100 g",
+          "calories": 380,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "1 c. à soupe",
+          "calories": 120,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Fais fondre les poireaux",
+          "text": "Lave et émince 400 g de poireaux. Fais-les revenir dans 1 c. à soupe d’huile, puis couvre 10 min à feu doux avec 2 c. à soupe d’eau. Découvre si de l’eau reste."
+        },
+        {
+          "title": "Cuis les œufs",
+          "text": "Bats 4 œufs et cuis-les en omelette fine, jusqu’à ce qu’elle soit prise. Coupe en six bandes."
+        },
+        {
+          "title": "Garnis les galettes",
+          "text": "Réchauffe les 6 galettes par deux si possible. Répartis les poireaux, les 6 bandes d’omelette et 100 g d’emmental râpé. Replie et réchauffe 1 à 2 min, le temps de faire fondre le fromage."
+        }
+      ]
+    },
+    {
+      "slug": "pizza-maison-chou-rouge-pomme-chevre",
+      "title": "Pizza blanche au chou rouge, pomme et chèvre",
+      "summary": "Une garniture douce et colorée, avec du chou précuit pour éviter qu’il sèche au four.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 18,
+      "cook_time_minutes": 25,
+      "total_time_minutes": 43,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "hiver"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 2275,
+        "protein_g": 73,
+        "carbs_g": 230,
+        "fat_g": 85,
+        "calories_per_serving": 569
+      },
+      "used_in_weeks": [
+        "2026-W51"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Pâte à pizza fraîche",
+          "quantity": "500 g",
+          "calories": 1250,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Chou rouge",
+          "quantity": "330 g",
+          "calories": 102,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Pommes",
+          "quantity": "2",
+          "calories": 160,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Chèvre en bûche à présure microbienne",
+          "quantity": "140 g",
+          "calories": 413,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Crème fraîche",
+          "quantity": "80 g",
+          "calories": 230,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "1 c. à soupe",
+          "calories": 120,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Précuis le chou",
+          "text": "Préchauffe le four à 220 °C. Émince 330 g de chou rouge et fais-le revenir avec 1 c. à soupe d’huile et 2 c. à soupe d’eau. Couvre 8 min, puis laisse l’eau s’évaporer."
+        },
+        {
+          "title": "Garnis la pizza",
+          "text": "Étale 500 g de pâte en un grand rectangle. Répartis 80 g de crème, le chou, 2 pommes finement tranchées et 140 g de chèvre en rondelles."
+        },
+        {
+          "title": "Cuis",
+          "text": "Enfourne environ 15 min à 220 °C, jusqu’à ce que le bord soit doré et le dessous ferme. Laisse reposer 2 min avant de découper."
+        }
+      ]
+    },
+    {
+      "slug": "boulgour-chou-fleur-carottes-pois-chiches-yaourt",
+      "title": "Bol de boulgour, chou-fleur et carottes rôtis, sauce au yaourt",
+      "summary": "Légumes dorés, pois chiches et sauce fraîche au yaourt citronné.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "lunch"
+      ],
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 28,
+      "total_time_minutes": 43,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "hiver"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 1844,
+        "protein_g": 63,
+        "carbs_g": 252,
+        "fat_g": 39,
+        "calories_per_serving": 461
+      },
+      "used_in_weeks": [
+        "2026-W51"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Boulgour sec",
+          "quantity": "240 g",
+          "calories": 820,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Chou-fleur",
+          "quantity": "500 g",
+          "calories": 125,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Carottes",
+          "quantity": "350 g",
+          "calories": 144,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Pois chiches cuits égouttés",
+          "quantity": "300 g",
+          "calories": 400,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Yaourt nature",
+          "quantity": "150 g",
+          "calories": 95,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Citron",
+          "quantity": "1",
+          "calories": 12,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "2 c. à soupe",
+          "calories": 240,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Cumin moulu",
+          "quantity": "1 c. à café",
+          "calories": 8,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Rôtis les légumes",
+          "text": "Chauffe le four à 210 °C. Coupe 500 g de chou-fleur en bouquets et 350 g de carottes en bâtonnets fins. Mélange avec 2 c. à soupe d’huile et 1 c. à café de cumin. Rôtis 25 min ; ajoute 300 g de pois chiches rincés après 15 min."
+        },
+        {
+          "title": "Cuis le boulgour",
+          "text": "Fais cuire 240 g de boulgour dans de l’eau salée selon le paquet, puis égraine-le à la fourchette."
+        },
+        {
+          "title": "Prépare la sauce",
+          "text": "Mélange 150 g de yaourt avec le jus d’un demi-citron, sel et poivre. Sers le boulgour et les légumes tièdes. Propose le reste du citron à table."
+        }
+      ]
+    },
+    {
+      "slug": "veloute-courge-carottes-haricots-blancs-tartines-chevre",
+      "title": "Velouté de courge, carottes et haricots blancs, tartines au chèvre",
+      "summary": "Les haricots blancs donnent du corps au velouté, sans ajouter de crème.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 13,
+      "cook_time_minutes": 25,
+      "total_time_minutes": 38,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "hiver"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 1619,
+        "protein_g": 62,
+        "carbs_g": 215,
+        "fat_g": 48,
+        "calories_per_serving": 405
+      },
+      "used_in_weeks": [
+        "2026-W51"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Courge en dés surgelée",
+          "quantity": "550 g",
+          "calories": 220,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Carottes",
+          "quantity": "350 g",
+          "calories": 144,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Haricots blancs cuits égouttés",
+          "quantity": "240 g",
+          "calories": 260,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Bouillon de légumes",
+          "quantity": "750 ml",
+          "calories": 30,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Pain de campagne",
+          "quantity": "220 g",
+          "calories": 550,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Chèvre en bûche à présure microbienne",
+          "quantity": "100 g",
+          "calories": 295,
+          "section": "Ingrédients"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "1 c. à soupe",
+          "calories": 120,
+          "section": "Ingrédients"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Cuis les légumes",
+          "text": "Épluche et coupe 350 g de carottes en rondelles fines. Fais-les revenir 3 min dans 1 c. à soupe d’huile. Ajoute 550 g de courge et 750 ml de bouillon ; laisse frémir 18 à 20 min."
+        },
+        {
+          "title": "Mixe le velouté",
+          "text": "Quand les carottes cèdent sous la pointe d’un couteau, ajoute 240 g de haricots blancs rincés, réchauffe 2 min puis mixe. Ajuste sel, poivre et consistance avec un peu d’eau si besoin."
+        },
+        {
+          "title": "Dore les tartines",
+          "text": "Répartis 100 g de chèvre sur 220 g de pain de campagne tranché. Passe sous le gril 3 à 5 min en surveillant ; sers avec le velouté."
         }
       ]
     }
