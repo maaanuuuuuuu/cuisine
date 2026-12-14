@@ -47,7 +47,7 @@ Do not produce:
 
 - Keep all meals vegetarian.
 - Use French recipe titles and user-facing meal names.
-- Prioritize variety across successive weeks, not only within one week. Follow the review window, discovery rate and repetition preferences in `Cuisine/preferences.md`.
+- Prioritize variety across successive weeks, not only within one week. Compare the last four published weeks when available and follow the rotation rules in `Cuisine/preferences.md`. Do not mistake a new recipe title or a single ingredient swap for a different dinner family.
 - Keep meals simple across the week; no day has a mandatory dish family.
 - Favor seasonal, family-practical meals: not too spicy, not too many complex dishes, and easy to shop for.
 - Balance the week globally across vegetables, grains/starches, legumes, eggs, dairy/cheese, and lighter meals.

@@ -12,19 +12,12 @@
 - Les repas doivent être adaptés aux enfants, pas trop compliqués à faire, et autant que possible de saison.
 - Tous les repas n'ont pas besoin d'être équilibrés individuellement, mais la semaine doit être équilibrée globalement.
 
-## Modèle de semaine préféré
+## Variété des dîners
 
-Le planificateur doit garder un genre de plat similaire pour les mêmes jours, sans répéter exactement les mêmes recettes.
-
-| Jour | Genre attendu |
-| --- | --- |
-| Lundi | Pâtes crémeuses ou plat de pâtes réconfortant avec un légume vert mélangé. |
-| Mardi | Risotto de céréale, pilaf ou plat mijoté autour d'une céréale, souvent avec champignons ou légume rôti de saison. |
-| Mercredi | Repas très simple, facile et réconfortant. Le mercredi soir doit être explicitement prévu. |
-| Jeudi | Gratin familial ou plat au four avec légumes, pommes de terre ou verdure, et fromage doux. |
-| Vendredi | Œufs + légumes, type frittata ou plat complet simple. |
-| Samedi | Pizza maison, tarte salée, flatbread ou repas convivial personnalisable. |
-| Dimanche | Soupe, velouté ou repas léger réconfortant avec tartines gratinées. |
+- Aucun jour n’a de type de plat attitré. Garder le mercredi soir simple, sans réserver ce jour à une famille de plats.
+- Comparer chaque nouveau menu avec les quatre dernières semaines publiées, ou toutes celles disponibles s’il y en a moins. Faire tourner les types de plats, les sauces, les modes de cuisson et les protéines principales. Changer seulement un légume ou un fromage ne suffit pas.
+- Éviter de remettre le même type de plat le même soir deux semaines de suite ; ne pas le programmer trois semaines de suite. Les plats favoris peuvent revenir, sans occuper un jour fixe.
+- Les pâtes crémeuses restent possibles, mais ne sont pas un dîner par défaut le lundi ni un autre soir.
 
 ## Format des recettes
 

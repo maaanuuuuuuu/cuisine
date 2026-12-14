@@ -43,6 +43,7 @@ Workflow obligatoire :
    - Valide que le JSON est parseable.
    - Valide qu'il contient 7 dîners et 3 déjeuners mercredi/samedi/dimanche.
    - Valide que le mercredi soir est présent.
+   - Compare les nouveaux dîners avec les quatre dernières semaines publiées selon `Cuisine/preferences.md`. N’utilise aucun modèle par jour ; si deux plats n’ont que leur légume ou leur fromage de différent, compte-les comme le même type.
    - Valide que chaque meal avec `recipe_needed: true` a exactement un `recipe_brief` correspondant.
 
 4. Écris ou mets à jour la note de semaine `Cuisine/weeks/YYYY-WNN.md` à partir de `Cuisine/templates/week.md`.
@@ -106,6 +107,7 @@ Workflow obligatoire :
    - `npm test`
    - `npm run validate:current` (bloque les dates périmées ou incohérentes avant publication)
    - `npm run site:build`
+   - Avant toute nouvelle publication, lance `npm run validate:variety`. Si le contrôle échoue, choisis un autre type de plat pour les nouveaux dîners concernés, synchronise les recettes, courses et données publiques, puis relance les vérifications. Si le dîner signalé était déjà décidé et doit rester inchangé, ne l’écrase pas et signale le blocage. Ne lance pas ce contrôle bloquant sur une semaine déjà complète et inchangée.
 
 10. Si tout passe, commit avec un message clair et push si un remote GitHub est configuré.
     - Si un remote GitHub est configuré, tenter le push sans demander confirmation.
