@@ -1,5 +1,18 @@
 # Index des recettes
 
+## Semaine 2026-W52
+
+- [[chaussons-lentilles-poireaux-carottes|Chaussons aux lentilles, poireaux fondants et carottes]]
+- [[chou-fleur-roti-lentilles-boulgour-yaourt-citron|Chou-fleur rôti, lentilles et boulgour au yaourt citronné]]
+- [[croques-champignons-epinards-emmental-doux|Croques aux champignons et épinards à l’emmental doux]]
+- [[dal-doux-epinards-lait-coco-riz-basmati|Dal doux aux épinards et au lait de coco, riz basmati]]
+- [[gnocchis-dores-petits-pois-brocoli-emmental|Gnocchis dorés aux petits pois et brocoli, emmental doux]]
+- [[nouilles-riz-sautees-tofu-chou-orange|Nouilles de riz sautées, tofu doré et chou à l’orange]]
+- [[pommes-terre-vapeur-oeufs-durs-haricots-verts-citron|Pommes de terre vapeur, œufs durs et haricots verts au citron]]
+- [[rostis-pommes-terre-carottes-yaourt-citron|Röstis de pommes de terre et carottes, yaourt au citron]]
+- [[salade-haricots-blancs-betterave-pomme-pain-grille|Salade de haricots blancs, betterave et pomme avec pain grillé]]
+- [[seitan-poele-pommes-moutarde-douce-orge|Seitan poêlé aux pommes, sauce moutarde douce et orge]]
+
 ## Semaine 2026-W51
 
 - [[frittata-poireaux-epinards-feta-douce|Frittata aux poireaux fondants, épinards et feta douce]]

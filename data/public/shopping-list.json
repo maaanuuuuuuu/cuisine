@@ -1,70 +1,54 @@
 {
-  "week": "2026-W51",
-  "title": "Liste de courses 2026-W51",
+  "week": "2026-W52",
+  "title": "Liste de courses 2026-W52",
   "status": "planned",
   "sections": [
     {
       "name": "Fruits et légumes",
       "items": [
         {
-          "name": "Jeunes pousses d’épinards",
-          "quantity": "100 g"
-        },
-        {
-          "name": "Épinards à cuire",
-          "quantity": "250 g"
-        },
-        {
-          "name": "Salade douce",
-          "quantity": "180 g"
-        },
-        {
           "name": "Betteraves cuites",
           "quantity": "300 g"
         },
         {
           "name": "Brocoli",
-          "quantity": "650 g"
+          "quantity": "500 g"
         },
         {
           "name": "Carottes",
-          "quantity": "2,4 kg"
-        },
-        {
-          "name": "Céleri-rave",
-          "quantity": "600 g"
+          "quantity": "1,4 kg"
         },
         {
           "name": "Champignons de Paris",
-          "quantity": "500 g"
+          "quantity": "350 g"
         },
         {
           "name": "Chou blanc",
-          "quantity": "400 g"
+          "quantity": "350 g"
         },
         {
-          "name": "Navets doux",
-          "quantity": "450 g"
+          "name": "Chou-fleur",
+          "quantity": "750 g"
         },
         {
           "name": "Poireaux",
-          "quantity": "500 g"
+          "quantity": "350 g"
         },
         {
           "name": "Pommes de terre",
-          "quantity": "800 g"
+          "quantity": "1,4 kg"
         },
         {
           "name": "Pommes",
-          "quantity": "500 g (environ 3)"
-        },
-        {
-          "name": "Poires",
-          "quantity": "300 g (environ 2)"
+          "quantity": "4"
         },
         {
           "name": "Citrons",
-          "quantity": "3"
+          "quantity": "5"
+        },
+        {
+          "name": "Oranges",
+          "quantity": "2"
         }
       ]
     },
@@ -72,16 +56,8 @@
       "name": "Boulangerie",
       "items": [
         {
-          "name": "Pain complet",
-          "quantity": "540 g"
-        },
-        {
           "name": "Pain de campagne",
           "quantity": "560 g"
-        },
-        {
-          "name": "Pains pitas",
-          "quantity": "4 moyens (240 g)"
         }
       ]
     },
@@ -89,60 +65,65 @@
       "name": "Épicerie salée",
       "items": [
         {
-          "name": "Sarrasin décortiqué",
-          "quantity": "320 g"
+          "name": "Boulgour",
+          "quantity": "180 g"
         },
         {
-          "name": "Semoule moyenne",
-          "quantity": "160 g"
+          "name": "Nouilles de riz",
+          "quantity": "240 g"
         },
         {
-          "name": "Maïs doux égoutté",
+          "name": "Orge perlé",
           "quantity": "200 g"
         },
         {
-          "name": "Passata",
-          "quantity": "500 g"
+          "name": "Riz basmati",
+          "quantity": "200 g"
         },
         {
-          "name": "Concentré de tomate",
-          "quantity": "40 g"
+          "name": "Lait de coco",
+          "quantity": "200 ml"
         },
         {
-          "name": "Haricots blancs cuits égouttés",
-          "quantity": "420 g"
-        },
-        {
-          "name": "Haricots rouges cuits égouttés",
+          "name": "Haricots blancs cuits (poids égoutté)",
           "quantity": "480 g"
         },
         {
-          "name": "Lentilles vertes cuites égouttées",
-          "quantity": "500 g"
+          "name": "Lentilles corail sèches",
+          "quantity": "230 g"
         },
         {
-          "name": "Lentilles corail sèches",
-          "quantity": "160 g"
+          "name": "Lentilles vertes sèches",
+          "quantity": "320 g"
         },
         {
           "name": "Huile d’olive",
-          "quantity": "environ 180 ml"
+          "quantity": "185 ml"
         },
         {
           "name": "Moutarde douce",
-          "quantity": "13 g"
+          "quantity": "10 g"
         },
         {
-          "name": "Vinaigre de cidre",
-          "quantity": "15 ml"
+          "name": "Sauce soja réduite en sel",
+          "quantity": "20 ml"
+        }
+      ]
+    },
+    {
+      "name": "Surgelé",
+      "items": [
+        {
+          "name": "Épinards hachés surgelés",
+          "quantity": "500 g"
         },
         {
-          "name": "Noix",
-          "quantity": "20 g (facultatif)"
+          "name": "Haricots verts surgelés",
+          "quantity": "500 g"
         },
         {
-          "name": "Tortillas de blé",
-          "quantity": "8 petites (environ 400 g)"
+          "name": "Petits pois surgelés",
+          "quantity": "300 g"
         }
       ]
     },
@@ -151,59 +132,27 @@
       "items": [
         {
           "name": "Œufs",
-          "quantity": "12"
+          "quantity": "9"
         },
         {
-          "name": "Yaourt grec nature",
-          "quantity": "100 g"
+          "name": "Yaourt nature",
+          "quantity": "530 g"
         },
         {
-          "name": "Crème légère",
-          "quantity": "200 ml"
+          "name": "Emmental à coagulant microbien",
+          "quantity": "200 g"
         },
         {
-          "name": "Crème fraîche",
-          "quantity": "60 g"
+          "name": "Gnocchis à poêler (frais, végétariens)",
+          "quantity": "600 g"
         },
         {
-          "name": "Lait demi-écrémé",
-          "quantity": "250 ml"
+          "name": "Pâte brisée végétarienne",
+          "quantity": "460 g"
         },
         {
-          "name": "Beurre doux",
-          "quantity": "15 g"
-        },
-        {
-          "name": "Mozzarella à coagulant microbien",
-          "quantity": "300 g"
-        },
-        {
-          "name": "Feta douce à coagulant microbien",
-          "quantity": "540 g"
-        },
-        {
-          "name": "Chèvre frais à coagulant microbien",
-          "quantity": "150 g"
-        },
-        {
-          "name": "Ricotta",
-          "quantity": "500 g"
-        },
-        {
-          "name": "Fromage doux à râper à coagulant microbien (type comté)",
-          "quantity": "220 g"
-        },
-        {
-          "name": "Fromage dur râpé végétarien (type parmesan)",
-          "quantity": "60 g"
-        },
-        {
-          "name": "Quenelles nature végétariennes",
-          "quantity": "4 (environ 320 g)"
-        },
-        {
-          "name": "Houmous doux sans ail cru",
-          "quantity": "260 g"
+          "name": "Seitan nature",
+          "quantity": "360 g"
         },
         {
           "name": "Tofu ferme nature",
@@ -215,40 +164,24 @@
       "name": "Basiques et épices",
       "items": [
         {
-          "name": "Sel",
-          "quantity": null
-        },
-        {
-          "name": "Poivre",
-          "quantity": null
-        },
-        {
-          "name": "Cumin doux",
-          "quantity": null
-        },
-        {
-          "name": "Herbes de Provence",
-          "quantity": "1 c. à café"
-        },
-        {
-          "name": "Muscade moulue",
-          "quantity": null
+          "name": "Curry doux sans piment",
+          "quantity": "4 g"
         },
         {
           "name": "Paprika doux",
-          "quantity": "1 c. à café, plus une pincée"
+          "quantity": "2 g"
         },
         {
           "name": "Thym séché",
-          "quantity": "1 c. à café"
+          "quantity": "2 g"
         },
         {
-          "name": "Chapelure fine",
-          "quantity": "35 g"
+          "name": "Farine de pois chiches",
+          "quantity": "70 g"
         },
         {
-          "name": "Bouillon de légumes doux",
-          "quantity": "2,1 l préparé"
+          "name": "Fécule de maïs",
+          "quantity": "8 g"
         }
       ]
     }

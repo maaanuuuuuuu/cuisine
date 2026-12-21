@@ -1,109 +1,109 @@
 {
-  "week": "2026-W51",
-  "title": "Semaine 2026-W51",
-  "start_date": "2026-12-14",
-  "end_date": "2026-12-20",
+  "week": "2026-W52",
+  "title": "Semaine 2026-W52",
+  "start_date": "2026-12-21",
+  "end_date": "2026-12-27",
   "status": "planned",
   "days": [
     {
-      "label": "Lundi 2026-12-14",
-      "date": "2026-12-14",
+      "label": "Lundi 2026-12-21",
+      "date": "2026-12-21",
       "meals": [
         {
           "type": "dinner",
           "type_label": "Dîner",
-          "recipe_slug": "quesadillas-douces-haricots-rouges-mais-carottes-mozzarella",
-          "recipe_title": "Quesadillas douces aux haricots rouges, maïs, carottes et mozzarella"
+          "recipe_slug": "chou-fleur-roti-lentilles-boulgour-yaourt-citron",
+          "recipe_title": "Chou-fleur rôti, lentilles et boulgour au yaourt citronné"
         }
       ]
     },
     {
-      "label": "Mardi 2026-12-15",
-      "date": "2026-12-15",
+      "label": "Mardi 2026-12-22",
+      "date": "2026-12-22",
       "meals": [
         {
           "type": "dinner",
           "type_label": "Dîner",
-          "recipe_slug": "sarrasin-cremeux-champignons-celeri-rave-roti-feta",
-          "recipe_title": "Sarrasin crémeux aux champignons, céleri-rave rôti et feta douce"
+          "recipe_slug": "nouilles-riz-sautees-tofu-chou-orange",
+          "recipe_title": "Nouilles de riz sautées, tofu doré et chou à l’orange"
         }
       ]
     },
     {
-      "label": "Mercredi 2026-12-16",
-      "date": "2026-12-16",
+      "label": "Mercredi 2026-12-23",
+      "date": "2026-12-23",
       "meals": [
         {
           "type": "lunch",
           "type_label": "Déjeuner",
-          "recipe_slug": "pitas-houmous-doux-betterave-feta-pomme",
-          "recipe_title": "Pitas au houmous doux, betterave, feta et pomme"
+          "recipe_slug": "salade-haricots-blancs-betterave-pomme-pain-grille",
+          "recipe_title": "Salade de haricots blancs, betterave et pomme avec pain grillé"
         },
         {
           "type": "dinner",
           "type_label": "Dîner",
-          "recipe_slug": "quenelles-sauce-tomate-carottes-vapeur",
-          "recipe_title": "Quenelles sauce tomate douce et carottes vapeur"
+          "recipe_slug": "pommes-terre-vapeur-oeufs-durs-haricots-verts-citron",
+          "recipe_title": "Pommes de terre vapeur, œufs durs et haricots verts au citron"
         }
       ]
     },
     {
-      "label": "Jeudi 2026-12-17",
-      "date": "2026-12-17",
+      "label": "Jeudi 2026-12-24",
+      "date": "2026-12-24",
       "meals": [
         {
           "type": "dinner",
           "type_label": "Dîner",
-          "recipe_slug": "frittata-poireaux-epinards-feta-douce",
-          "recipe_title": "Frittata aux poireaux fondants, épinards et feta douce"
+          "recipe_slug": "dal-doux-epinards-lait-coco-riz-basmati",
+          "recipe_title": "Dal doux aux épinards et au lait de coco, riz basmati"
         }
       ]
     },
     {
-      "label": "Vendredi 2026-12-18",
-      "date": "2026-12-18",
+      "label": "Vendredi 2026-12-25",
+      "date": "2026-12-25",
       "meals": [
         {
           "type": "dinner",
           "type_label": "Dîner",
-          "recipe_slug": "veloute-carottes-navets-lentilles-corail-tartines-ricotta",
-          "recipe_title": "Velouté de carottes, navets doux et lentilles corail, tartines ricotta"
+          "recipe_slug": "seitan-poele-pommes-moutarde-douce-orge",
+          "recipe_title": "Seitan poêlé aux pommes, sauce moutarde douce et orge"
         }
       ]
     },
     {
-      "label": "Samedi 2026-12-19",
-      "date": "2026-12-19",
+      "label": "Samedi 2026-12-26",
+      "date": "2026-12-26",
       "meals": [
         {
           "type": "lunch",
           "type_label": "Déjeuner",
-          "recipe_slug": "salade-lentilles-carottes-pomme-chevre-frais",
-          "recipe_title": "Salade de lentilles, carottes et pomme au chèvre frais"
+          "recipe_slug": "rostis-pommes-terre-carottes-yaourt-citron",
+          "recipe_title": "Röstis de pommes de terre et carottes, yaourt au citron"
         },
         {
           "type": "dinner",
           "type_label": "Dîner",
-          "recipe_slug": "gratin-brocoli-carottes-haricots-blancs-ricotta-comte",
-          "recipe_title": "Gratin de brocoli, carottes, haricots blancs, ricotta et comté"
+          "recipe_slug": "gnocchis-dores-petits-pois-brocoli-emmental",
+          "recipe_title": "Gnocchis dorés aux petits pois et brocoli, emmental doux"
         }
       ]
     },
     {
-      "label": "Dimanche 2026-12-20",
-      "date": "2026-12-20",
+      "label": "Dimanche 2026-12-27",
+      "date": "2026-12-27",
       "meals": [
         {
           "type": "lunch",
           "type_label": "Déjeuner",
-          "recipe_slug": "tartines-comte-poire-noix-salade-douce",
-          "recipe_title": "Tartines comté, poire, noix et salade douce"
+          "recipe_slug": "croques-champignons-epinards-emmental-doux",
+          "recipe_title": "Croques aux champignons et épinards à l’emmental doux"
         },
         {
           "type": "dinner",
           "type_label": "Dîner",
-          "recipe_slug": "tofu-citron-paprika-chou-pommes-de-terre",
-          "recipe_title": "Tofu doré au citron et paprika, chou fondant et pommes de terre"
+          "recipe_slug": "chaussons-lentilles-poireaux-carottes",
+          "recipe_title": "Chaussons aux lentilles, poireaux fondants et carottes"
         }
       ]
     }

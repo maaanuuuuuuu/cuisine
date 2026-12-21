@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T07:04:04.711Z",
+  "updated_at": "2026-12-21T07:00:42.193Z",
   "recipes": [
     {
       "slug": "assiettes-melon-mozzarella-tomates-pain-grille",
@@ -25199,6 +25199,936 @@
           "text": "Termine les 400 g de chou avec le jus du demi-citron restant et un peu de poivre. Sers avec les 800 g de pommes de terre rôties et les 400 g de tofu doré. Pour les petits, coupe le chou et le tofu finement si besoin."
         }
       ]
+    },
+    {
+      "slug": "chou-fleur-roti-lentilles-boulgour-yaourt-citron",
+      "title": "Chou-fleur rôti, lentilles et boulgour au yaourt citronné",
+      "summary": "Assiette tiède avec du chou-fleur doré et une cuillerée de yaourt citronné.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 25,
+      "total_time_minutes": 40,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "hiver",
+        "roti"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 1665,
+        "calories_per_serving": 416,
+        "protein_g": 82,
+        "carbs_g": 258,
+        "fat_g": 34
+      },
+      "used_in_weeks": [
+        "2026-W52"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Chou-fleur",
+          "quantity": "750 g",
+          "calories": 188,
+          "section": "Fruits et légumes"
+        },
+        {
+          "name": "Lentilles vertes sèches",
+          "quantity": "160 g",
+          "calories": 560,
+          "section": "Épicerie salée"
+        },
+        {
+          "name": "Boulgour",
+          "quantity": "180 g",
+          "calories": 616,
+          "section": "Épicerie salée"
+        },
+        {
+          "name": "Yaourt nature",
+          "quantity": "120 g",
+          "calories": 78,
+          "section": "Frais"
+        },
+        {
+          "name": "Citrons",
+          "quantity": "1 pièce",
+          "calories": 12,
+          "section": "Fruits et légumes"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "25 ml",
+          "calories": 205,
+          "section": "Épicerie salée"
+        },
+        {
+          "name": "Paprika doux",
+          "quantity": "2 g",
+          "calories": 6,
+          "section": "Basiques et épices"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Rôtir le chou-fleur",
+          "text": "Mélange 750 g de chou-fleur en bouquets avec 20 ml d’huile d’olive et 2 g de paprika doux. Étale sur une plaque et cuis à 220 °C pendant 22 à 25 min, jusqu’à ce que les bords dorent et que la tige soit tendre."
+        },
+        {
+          "title": "Cuire les céréales et les lentilles",
+          "text": "Rince 160 g de lentilles vertes et cuis-les 20 à 25 min dans une casserole d’eau frémissante. Fais cuire séparément 180 g de boulgour dans de l’eau selon le paquet, puis égoutte le boulgour et les lentilles."
+        },
+        {
+          "title": "Mélanger la sauce",
+          "text": "Mélange 120 g de yaourt nature avec le jus d’un demi-citron. Mélange les 180 g de boulgour et les 160 g de lentilles cuits avec 5 ml d’huile d’olive et le jus de l’autre demi-citron. Sers avec les 750 g de chou-fleur rôti et le yaourt à part."
+        }
+      ],
+      "balance_explanation": "Lentilles et boulgour apportent protéines et fibres ; le chou-fleur et le citron donnent du relief sans épices fortes."
+    },
+    {
+      "slug": "nouilles-riz-sautees-tofu-chou-orange",
+      "title": "Nouilles de riz sautées, tofu doré et chou à l’orange",
+      "summary": "Un sauté doux avec des lanières de chou et du tofu glacé à l’orange.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 15,
+      "total_time_minutes": 30,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "hiver",
+        "saute"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 1950,
+        "calories_per_serving": 488,
+        "protein_g": 84,
+        "carbs_g": 287,
+        "fat_g": 54
+      },
+      "used_in_weeks": [
+        "2026-W52"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Nouilles de riz",
+          "quantity": "240 g",
+          "calories": 852,
+          "section": "Épicerie salée"
+        },
+        {
+          "name": "Tofu ferme nature",
+          "quantity": "400 g",
+          "calories": 580,
+          "section": "Frais"
+        },
+        {
+          "name": "Chou blanc",
+          "quantity": "350 g",
+          "calories": 88,
+          "section": "Fruits et légumes"
+        },
+        {
+          "name": "Carottes",
+          "quantity": "250 g",
+          "calories": 103,
+          "section": "Fruits et légumes"
+        },
+        {
+          "name": "Oranges",
+          "quantity": "2 pièces",
+          "calories": 124,
+          "section": "Fruits et légumes"
+        },
+        {
+          "name": "Sauce soja réduite en sel",
+          "quantity": "20 ml",
+          "calories": 10,
+          "section": "Épicerie salée"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "20 ml",
+          "calories": 164,
+          "section": "Épicerie salée"
+        },
+        {
+          "name": "Fécule de maïs",
+          "quantity": "8 g",
+          "calories": 29,
+          "section": "Basiques et épices"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Préparer les nouilles et la sauce",
+          "text": "Réhydrate 240 g de nouilles de riz selon le paquet, en arrêtant la cuisson dès qu’elles sont souples. Presse 2 oranges et mélange le jus avec 20 ml de sauce soja réduite en sel et 8 g de fécule de maïs."
+        },
+        {
+          "title": "Dorer le tofu",
+          "text": "Éponge 400 g de tofu ferme, coupe-le en dés et fais-les dorer dans 10 ml d’huile d’olive pendant 6 à 8 min. Réserve les 400 g de tofu."
+        },
+        {
+          "title": "Sauter les légumes",
+          "text": "Émince 350 g de chou blanc et taille 250 g de carottes en fins bâtonnets. Fais sauter les 350 g de chou et les 250 g de carottes dans 10 ml d’huile d’olive pendant 5 à 7 min ; ajoute un filet d’eau si nécessaire pour les attendrir."
+        },
+        {
+          "title": "Glacer et servir",
+          "text": "Remue la sauce aux 2 oranges et aux 8 g de fécule, puis verse-la dans la poêle. Laisse épaissir 1 min à petits bouillons. Ajoute les 240 g de nouilles réhydratées et les 400 g de tofu doré ; mélange juste assez pour les réchauffer."
+        }
+      ],
+      "balance_explanation": "Le tofu apporte les protéines, les nouilles donnent de l’énergie et le chou reste souple sous la sauce fruitée."
+    },
+    {
+      "slug": "salade-haricots-blancs-betterave-pomme-pain-grille",
+      "title": "Salade de haricots blancs, betterave et pomme avec pain grillé",
+      "summary": "Une salade sans cuisson, rapide à assembler avec des légumes déjà cuits.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "lunch"
+      ],
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 3,
+      "total_time_minutes": 18,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "hiver",
+        "salade"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 1575,
+        "calories_per_serving": 394,
+        "protein_g": 61,
+        "carbs_g": 272,
+        "fat_g": 30
+      },
+      "used_in_weeks": [
+        "2026-W52"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Haricots blancs cuits (poids égoutté)",
+          "quantity": "480 g",
+          "calories": 499,
+          "section": "Épicerie salée"
+        },
+        {
+          "name": "Betteraves cuites",
+          "quantity": "300 g",
+          "calories": 132,
+          "section": "Fruits et légumes"
+        },
+        {
+          "name": "Pommes",
+          "quantity": "2 pièces",
+          "calories": 156,
+          "section": "Fruits et légumes"
+        },
+        {
+          "name": "Pain de campagne",
+          "quantity": "240 g",
+          "calories": 612,
+          "section": "Boulangerie"
+        },
+        {
+          "name": "Citrons",
+          "quantity": "1 pièce",
+          "calories": 12,
+          "section": "Fruits et légumes"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "20 ml",
+          "calories": 164,
+          "section": "Épicerie salée"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Couper les garnitures",
+          "text": "Rince et égoutte 480 g de haricots blancs cuits. Coupe 300 g de betteraves cuites en petits dés. Épépine 2 pommes, coupe-les en dés fins et arrose-les du jus d’un demi-citron."
+        },
+        {
+          "title": "Assaisonner la salade",
+          "text": "Mélange les 480 g de haricots, les 300 g de betteraves et les 2 pommes avec 20 ml d’huile d’olive et le jus du demi-citron restant. Écrase légèrement les haricots pour les enfants qui les préfèrent ainsi."
+        },
+        {
+          "title": "Griller le pain",
+          "text": "Fais griller 240 g de pain de campagne, puis sers-le avec la salade de 480 g de haricots, 300 g de betteraves et 2 pommes."
+        }
+      ],
+      "balance_explanation": "Les haricots apportent fibres et protéines, le pain complète le déjeuner et la pomme apporte un peu de croquant."
+    },
+    {
+      "slug": "pommes-terre-vapeur-oeufs-durs-haricots-verts-citron",
+      "title": "Pommes de terre vapeur, œufs durs et haricots verts au citron",
+      "summary": "Trois préparations simples, servies avec un yaourt citronné à part.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 8,
+      "cook_time_minutes": 18,
+      "total_time_minutes": 26,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "hiver",
+        "vapeur"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 1414,
+        "calories_per_serving": 354,
+        "protein_g": 68,
+        "carbs_g": 175,
+        "fat_g": 50
+      },
+      "used_in_weeks": [
+        "2026-W52"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Pommes de terre",
+          "quantity": "750 g",
+          "calories": 578,
+          "section": "Fruits et légumes"
+        },
+        {
+          "name": "Œufs",
+          "quantity": "6 pièces",
+          "calories": 438,
+          "section": "Frais"
+        },
+        {
+          "name": "Haricots verts surgelés",
+          "quantity": "500 g",
+          "calories": 165,
+          "section": "Surgelé"
+        },
+        {
+          "name": "Yaourt nature",
+          "quantity": "150 g",
+          "calories": 98,
+          "section": "Frais"
+        },
+        {
+          "name": "Citrons",
+          "quantity": "1 pièce",
+          "calories": 12,
+          "section": "Fruits et légumes"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "15 ml",
+          "calories": 123,
+          "section": "Épicerie salée"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Lancer les pommes de terre",
+          "text": "Coupe 750 g de pommes de terre en cubes de 2 cm. Fais-les cuire à la vapeur 15 à 18 min, jusqu’à ce qu’une fourchette entre sans résistance."
+        },
+        {
+          "title": "Cuire les œufs et les haricots",
+          "text": "Fais cuire 6 œufs 10 min dans l’eau frémissante, refroidis-les sous l’eau et écale-les. En parallèle, cuis les 500 g de haricots verts surgelés à couvert selon le paquet, jusqu’à ce qu’ils soient tendres, puis égoutte-les."
+        },
+        {
+          "title": "Servir en trois tas",
+          "text": "Mélange 150 g de yaourt nature et le jus d’un demi-citron. Assaisonne les 500 g de haricots avec 15 ml d’huile d’olive et le reste du citron et sers avec les 750 g de pommes de terre et les 6 œufs durs coupés en quartiers."
+        }
+      ],
+      "balance_explanation": "Œufs pour les protéines, pommes de terre pour l’énergie et haricots verts pour les fibres."
+    },
+    {
+      "slug": "dal-doux-epinards-lait-coco-riz-basmati",
+      "title": "Dal doux aux épinards et au lait de coco, riz basmati",
+      "summary": "Un dal onctueux et doux, accompagné de riz nature.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 10,
+      "cook_time_minutes": 25,
+      "total_time_minutes": 35,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "hiver",
+        "mijote"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 2127,
+        "calories_per_serving": 532,
+        "protein_g": 89,
+        "carbs_g": 317,
+        "fat_g": 54
+      },
+      "used_in_weeks": [
+        "2026-W52"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Lentilles corail sèches",
+          "quantity": "230 g",
+          "calories": 805,
+          "section": "Épicerie salée"
+        },
+        {
+          "name": "Riz basmati",
+          "quantity": "200 g",
+          "calories": 710,
+          "section": "Épicerie salée"
+        },
+        {
+          "name": "Épinards hachés surgelés",
+          "quantity": "300 g",
+          "calories": 75,
+          "section": "Surgelé"
+        },
+        {
+          "name": "Carottes",
+          "quantity": "200 g",
+          "calories": 82,
+          "section": "Fruits et légumes"
+        },
+        {
+          "name": "Lait de coco",
+          "quantity": "200 ml",
+          "calories": 360,
+          "section": "Épicerie salée"
+        },
+        {
+          "name": "Curry doux sans piment",
+          "quantity": "4 g",
+          "calories": 13,
+          "section": "Basiques et épices"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "10 ml",
+          "calories": 82,
+          "section": "Épicerie salée"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Mettre le riz et les légumes en route",
+          "text": "Rince 200 g de riz basmati et cuis-le selon le paquet. Râpe 200 g de carottes et fais-les revenir 3 min dans 10 ml d’huile d’olive avec 4 g de curry doux sans piment."
+        },
+        {
+          "title": "Mijoter les lentilles",
+          "text": "Rince 230 g de lentilles corail et ajoute-les aux 200 g de carottes avec 500 ml d’eau. Laisse frémir 15 min à couvert en remuant de temps en temps."
+        },
+        {
+          "title": "Finir le dal",
+          "text": "Ajoute 300 g d’épinards hachés surgelés et 200 ml de lait de coco. Laisse cuire encore 7 à 10 min, selon le paquet des épinards, jusqu’à ce que les 230 g de lentilles s’écrasent facilement. Allonge d’un peu d’eau si nécessaire et sers avec les 200 g de riz cuit."
+        }
+      ],
+      "balance_explanation": "Les lentilles et le riz se complètent ; les épinards et les carottes enrichissent le plat sans le rendre fort."
+    },
+    {
+      "slug": "seitan-poele-pommes-moutarde-douce-orge",
+      "title": "Seitan poêlé aux pommes, sauce moutarde douce et orge",
+      "summary": "Une poêlée hivernale sucrée-salée, avec des carottes et de l’orge perlé.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 30,
+      "total_time_minutes": 45,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "hiver",
+        "poelee"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 1821,
+        "calories_per_serving": 455,
+        "protein_g": 116,
+        "carbs_g": 268,
+        "fat_g": 34
+      },
+      "used_in_weeks": [
+        "2026-W52"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Seitan nature",
+          "quantity": "360 g",
+          "calories": 540,
+          "section": "Frais"
+        },
+        {
+          "name": "Pommes",
+          "quantity": "2 pièces",
+          "calories": 156,
+          "section": "Fruits et légumes"
+        },
+        {
+          "name": "Carottes",
+          "quantity": "450 g",
+          "calories": 185,
+          "section": "Fruits et légumes"
+        },
+        {
+          "name": "Orge perlé",
+          "quantity": "200 g",
+          "calories": 700,
+          "section": "Épicerie salée"
+        },
+        {
+          "name": "Yaourt nature",
+          "quantity": "100 g",
+          "calories": 65,
+          "section": "Frais"
+        },
+        {
+          "name": "Moutarde douce",
+          "quantity": "10 g",
+          "calories": 11,
+          "section": "Épicerie salée"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "20 ml",
+          "calories": 164,
+          "section": "Épicerie salée"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Lancer l’orge",
+          "text": "Rince 200 g d’orge perlé et cuis-le dans une grande casserole d’eau selon le paquet, normalement 25 à 30 min. Égoutte l’orge quand les grains sont tendres."
+        },
+        {
+          "title": "Attendrir les carottes et les pommes",
+          "text": "Coupe 450 g de carottes en demi-rondelles fines. Fais-les revenir dans 10 ml d’huile d’olive, ajoute 50 ml d’eau et couvre 8 min. Ajoute 2 pommes en quartiers fins, découvre et cuis encore 5 min, jusqu’à ce que les carottes soient tendres."
+        },
+        {
+          "title": "Dorer le seitan et finir la sauce",
+          "text": "Émince 360 g de seitan nature et fais-le dorer dans 10 ml d’huile d’olive 5 min. Hors du feu mélange 100 g de yaourt et 10 g de moutarde douce. Sers la sauce à part avec l’orge, les 360 g de seitan, les 450 g de carottes et les 2 pommes."
+        }
+      ],
+      "balance_explanation": "Le seitan apporte les protéines ; l’orge et les carottes rendent le plat complet sans sauce lourde."
+    },
+    {
+      "slug": "rostis-pommes-terre-carottes-yaourt-citron",
+      "title": "Röstis de pommes de terre et carottes, yaourt au citron",
+      "summary": "De petites galettes dorées à la poêle, liées à la farine de pois chiches.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "lunch"
+      ],
+      "prep_time_minutes": 20,
+      "cook_time_minutes": 18,
+      "total_time_minutes": 38,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "hiver",
+        "galettes"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 1326,
+        "calories_per_serving": 332,
+        "protein_g": 50,
+        "carbs_g": 187,
+        "fat_g": 43
+      },
+      "used_in_weeks": [
+        "2026-W52"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Pommes de terre",
+          "quantity": "650 g",
+          "calories": 501,
+          "section": "Fruits et légumes"
+        },
+        {
+          "name": "Carottes",
+          "quantity": "250 g",
+          "calories": 103,
+          "section": "Fruits et légumes"
+        },
+        {
+          "name": "Farine de pois chiches",
+          "quantity": "70 g",
+          "calories": 255,
+          "section": "Basiques et épices"
+        },
+        {
+          "name": "Œufs",
+          "quantity": "2 pièces",
+          "calories": 146,
+          "section": "Frais"
+        },
+        {
+          "name": "Yaourt nature",
+          "quantity": "160 g",
+          "calories": 104,
+          "section": "Frais"
+        },
+        {
+          "name": "Citrons",
+          "quantity": "1 pièce",
+          "calories": 12,
+          "section": "Fruits et légumes"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "25 ml",
+          "calories": 205,
+          "section": "Épicerie salée"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Préparer les légumes",
+          "text": "Râpe finement 650 g de pommes de terre et 250 g de carottes. Presse le mélange dans un torchon propre pour enlever l’excès d’eau."
+        },
+        {
+          "title": "Former et cuire les röstis",
+          "text": "Mélange les 650 g de pommes de terre et les 250 g de carottes râpées avec 2 œufs et 70 g de farine de pois chiches. Chauffe 25 ml d’huile d’olive au total dans deux poêles ou en deux fournées. Dépose la pâte en 8 petites galettes, aplatis à 1 cm et cuis à feu moyen 4 à 5 min par face ; elles doivent être tendres au centre."
+        },
+        {
+          "title": "Mélanger le yaourt",
+          "text": "Mélange 160 g de yaourt nature avec le jus d’un demi-citron à un citron entier, selon le goût, et sers avec les 8 röstis."
+        }
+      ],
+      "balance_explanation": "Carottes et pommes de terre forment la base ; farine de pois chiches, œufs et yaourt ajoutent des protéines."
+    },
+    {
+      "slug": "gnocchis-dores-petits-pois-brocoli-emmental",
+      "title": "Gnocchis dorés aux petits pois et brocoli, emmental doux",
+      "summary": "Des gnocchis poêlés plutôt qu’un gratin, avec du brocoli tendre et du fromage doux.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 12,
+      "cook_time_minutes": 16,
+      "total_time_minutes": 28,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "hiver",
+        "poelee"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 1851,
+        "calories_per_serving": 463,
+        "protein_g": 75,
+        "carbs_g": 284,
+        "fat_g": 51
+      },
+      "used_in_weeks": [
+        "2026-W52"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Gnocchis à poêler (frais, végétariens)",
+          "quantity": "600 g",
+          "calories": 990,
+          "section": "Frais"
+        },
+        {
+          "name": "Brocoli",
+          "quantity": "500 g",
+          "calories": 170,
+          "section": "Fruits et légumes"
+        },
+        {
+          "name": "Petits pois surgelés",
+          "quantity": "300 g",
+          "calories": 225,
+          "section": "Surgelé"
+        },
+        {
+          "name": "Emmental à coagulant microbien",
+          "quantity": "80 g",
+          "calories": 290,
+          "section": "Frais"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "20 ml",
+          "calories": 164,
+          "section": "Épicerie salée"
+        },
+        {
+          "name": "Citrons",
+          "quantity": "1 pièce",
+          "calories": 12,
+          "section": "Fruits et légumes"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Cuire les légumes",
+          "text": "Coupe 500 g de brocoli en petits bouquets et cuis-les 6 à 8 min à la vapeur. Ajoute 300 g de petits pois surgelés pour les 4 à 5 dernières minutes, ou suis la durée du paquet. Égoutte s’il reste de l’eau."
+        },
+        {
+          "title": "Dorer les gnocchis",
+          "text": "Fais revenir 600 g de gnocchis à poêler dans 20 ml d’huile d’olive, en deux lots si besoin, selon le paquet. Ils doivent être dorés et moelleux au centre."
+        },
+        {
+          "title": "Assembler sans gratiner",
+          "text": "Mélange les 600 g de gnocchis, les 500 g de brocoli et les 300 g de petits pois avec le jus d’un demi-citron. Râpe 80 g d’emmental à coagulant microbien et ajoute-le hors du feu. Sers avec le reste du citron à part."
+        }
+      ],
+      "balance_explanation": "Les petits pois et l’emmental complètent les gnocchis, tandis que le brocoli apporte un légume bien distinct."
+    },
+    {
+      "slug": "croques-champignons-epinards-emmental-doux",
+      "title": "Croques aux champignons et épinards à l’emmental doux",
+      "summary": "Des croques à la poêle, bien dorés et garnis de champignons fondants.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "lunch"
+      ],
+      "prep_time_minutes": 12,
+      "cook_time_minutes": 15,
+      "total_time_minutes": 27,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "hiver",
+        "croques"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 1502,
+        "calories_per_serving": 376,
+        "protein_g": 75,
+        "carbs_g": 173,
+        "fat_g": 58
+      },
+      "used_in_weeks": [
+        "2026-W52"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Pain de campagne",
+          "quantity": "320 g",
+          "calories": 816,
+          "section": "Boulangerie"
+        },
+        {
+          "name": "Champignons de Paris",
+          "quantity": "350 g",
+          "calories": 77,
+          "section": "Fruits et légumes"
+        },
+        {
+          "name": "Épinards hachés surgelés",
+          "quantity": "200 g",
+          "calories": 50,
+          "section": "Surgelé"
+        },
+        {
+          "name": "Emmental à coagulant microbien",
+          "quantity": "120 g",
+          "calories": 436,
+          "section": "Frais"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "15 ml",
+          "calories": 123,
+          "section": "Épicerie salée"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Cuire la garniture",
+          "text": "Émince 350 g de champignons et fais-les sauter dans 10 ml d’huile d’olive 7 min, jusqu’à évaporation de leur eau. Ajoute 200 g d’épinards hachés surgelés et poursuis la cuisson selon le paquet, jusqu’à ce que le mélange soit sec."
+        },
+        {
+          "title": "Monter quatre croques",
+          "text": "Répartis les 350 g de champignons et les 200 g d’épinards cuits sur la moitié de 320 g de pain de campagne tranché. Ajoute 120 g d’emmental à coagulant microbien râpé, puis ferme avec les tranches restantes."
+        },
+        {
+          "title": "Dorer à la poêle",
+          "text": "Répartis 5 ml d’huile d’olive dans une poêle et cuis les 4 croques à feu moyen environ 3 min par face, jusqu’à ce que les 120 g d’emmental fondent."
+        }
+      ],
+      "balance_explanation": "Le fromage donne les protéines et le fondant ; champignons et épinards apportent des légumes au déjeuner."
+    },
+    {
+      "slug": "chaussons-lentilles-poireaux-carottes",
+      "title": "Chaussons aux lentilles, poireaux fondants et carottes",
+      "summary": "Des chaussons dorés dont la garniture de légumes et lentilles ne détrempe pas la pâte.",
+      "servings": "2 adultes + 2 jeunes enfants",
+      "vegetarian": true,
+      "meal_types": [
+        "dinner"
+      ],
+      "prep_time_minutes": 20,
+      "cook_time_minutes": 35,
+      "total_time_minutes": 55,
+      "difficulty": "facile",
+      "tags": [
+        "famille",
+        "vegetarien",
+        "hiver",
+        "four"
+      ],
+      "raw_alliums": {
+        "garlic": false,
+        "onion": false,
+        "shallot": false
+      },
+      "nutrition": {
+        "calories_total": 2768,
+        "calories_per_serving": 692,
+        "protein_g": 77,
+        "carbs_g": 335,
+        "fat_g": 125
+      },
+      "used_in_weeks": [
+        "2026-W52"
+      ],
+      "status": "active",
+      "ingredients": [
+        {
+          "name": "Pâte brisée végétarienne",
+          "quantity": "460 g",
+          "calories": 1794,
+          "section": "Frais"
+        },
+        {
+          "name": "Lentilles vertes sèches",
+          "quantity": "160 g",
+          "calories": 560,
+          "section": "Épicerie salée"
+        },
+        {
+          "name": "Poireaux",
+          "quantity": "350 g",
+          "calories": 109,
+          "section": "Fruits et légumes"
+        },
+        {
+          "name": "Carottes",
+          "quantity": "250 g",
+          "calories": 103,
+          "section": "Fruits et légumes"
+        },
+        {
+          "name": "Œufs",
+          "quantity": "1 pièce",
+          "calories": 73,
+          "section": "Frais"
+        },
+        {
+          "name": "Huile d’olive",
+          "quantity": "15 ml",
+          "calories": 123,
+          "section": "Épicerie salée"
+        },
+        {
+          "name": "Thym séché",
+          "quantity": "2 g",
+          "calories": 6,
+          "section": "Basiques et épices"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Cuire les lentilles et préparer le four",
+          "text": "Rince 160 g de lentilles vertes et cuis-les 20 à 25 min dans l’eau frémissante. Égoutte-les bien. Préchauffe le four à 200 °C."
+        },
+        {
+          "title": "Préparer une garniture sèche",
+          "text": "Émince 350 g de poireaux bien lavés et râpe 250 g de carottes. Fais-les fondre dans 15 ml d’huile d’olive avec 2 g de thym séché, 10 à 12 min à feu moyen, jusqu’à évaporation du jus. Incorpore les 160 g de lentilles cuites et laisse tiédir."
+        },
+        {
+          "title": "Former et dorer les chaussons",
+          "text": "Vérifie que les 460 g de pâte brisée (2 rouleaux) sont préparés sans saindoux, puis coupe chaque disque en quatre. Répartis la garniture aux 160 g de lentilles, 350 g de poireaux et 250 g de carottes sur les 8 morceaux. Replie, soude les bords à la fourchette, dore avec 1 œuf battu et enfourne 20 à 24 min, jusqu’à ce que le dessous soit bien cuit."
+        }
+      ],
+      "balance_explanation": "Les lentilles donnent une garniture nourrissante avec des protéines et des fibres, sans avoir besoin de fromage."
     }
   ]
 }
